@@ -1,0 +1,154 @@
+---
+title: "Foreign shares, RSUs and ESPP tax in India for tax year 2026-27: vesting, the 24-month rule, US withholding and Schedule FA"
+description: "How Indian residents are taxed on US and other foreign shares, employer RSUs and ESPP under the Income-tax Act 2025: perquisite tax at vesting through salary TDS, cost basis and holding period, 12.5% long-term gains after 24 months under section 197, slab-rate short-term gains, dividends with 25% US withholding, foreign tax credit, and reporting in Schedule FA."
+slug: foreign-shares-rsu-espp-tax-india
+hub: tax
+category: capital-gains
+subcategory: foreign-shares-and-rsus
+tags:
+  - rsu
+  - espp
+  - foreign-shares
+  - us-stocks
+  - section-197
+  - schedule-fa
+  - foreign-tax-credit
+  - salary-perquisite
+type: supporting
+tldr: "RSUs are taxed twice in India: as salary when they vest (the market value on the vesting date, converted to rupees, is a perquisite your employer adds to Form 130 and deducts TDS on), and again as capital gains when you sell. Your cost for the sale is that vesting-date value. Foreign shares are not 'listed' in India, so they need 24 months to become long-term; then gains pay 12.5% under section 197 (no 1.25 lakh exemption); sold sooner, gains are added to income at slab rate. ESPP works the same way, with the discount taxed as a perquisite at purchase. US dividends suffer 25% US withholding with a W-8BEN and are taxed again in India with credit for the US tax. Every year you are ROR and hold them, list them in Schedule FA."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://egazette.gov.in/WriteReadData/2025/265620.pdf
+  - https://www.incometaxindia.gov.in/en/sale-of-shares
+  - https://www.incometaxindia.gov.in/documents/20117/43138/new-income-tax-bill-2025-navigator.pdf/8df3eecc-8a0d-e28d-85c7-4db6310a52dd
+  - https://www.indiabudget.gov.in/doc/memo.pdf
+  - https://www.irs.gov/individuals/international-taxpayers/tax-treaties
+  - https://www.irs.gov/forms-pubs/about-form-w-8-ben
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+Employer stock is now a normal part of pay at Indian offices of global companies. It is also one of the most mis-filed items in Indian returns. People forget the second tax at sale, use the wrong cost, assume the Indian 12-month rule applies, or leave the shares out of Schedule FA.
+
+This post covers the Indian tax on RSUs, ESPP and directly bought foreign shares for a resident. It supports the [capital gains guide](/blog/capital-gains-tax-india-2026-27/) and pairs with [Schedule FA and the Black Money Act](/blog/schedule-fa-foreign-assets-black-money-act/).
+
+## RSUs: two taxable moments
+
+### Moment 1: vesting
+
+When RSUs vest, you receive shares without paying for them. Indian law treats the value of the shares on the vesting date as a **perquisite** under the salary head [LIKELY: section 17 of the 2025 Act carries the perquisite rule; we have not quoted its exact sub-clause].
+
+- The value is the fair market value on the vesting date, converted to rupees.
+- Your Indian employer adds it to your salary, deducts TDS under section 392 at your average rate, and shows it in **Form 130** (formerly Form 16).
+- Many companies "sell to cover": they sell part of the vested shares to pay the TDS. Those sold shares still count as vested income, and their sale is a separate capital gains event, usually with a tiny gain or loss.
+
+**Example.** 100 RSUs vest on 15 March 2027 at 400 dollars each. At 85 rupees a dollar, the perquisite is 34,00,000. At a 30% slab plus cess, salary TDS on it is about 10.6 lakh.
+
+### Moment 2: sale
+
+When you later sell, the gain is the sale value minus your **cost**, which is the **vesting-date value used for the perquisite**. You do not pay tax twice on the same rupee: the vesting value was taxed as salary; only growth after vesting is a capital gain.
+
+## Holding period: 24 months, not 12
+
+Indian law gives the 12-month long-term period only to shares listed on a recognised Indian stock exchange and certain equity fund units. The department's "sale of shares" page puts other shares at **24 months**. Foreign shares, including Nasdaq or NYSE stocks, are not listed on an Indian exchange.
+
+| Sold after vesting or purchase | Tax in India | Section |
+| --- | --- | --- |
+| 24 months or less | Short-term: added to income, taxed at slab rate | Normal slabs (202 or old regime) |
+| More than 24 months | Long-term: 12.5%, plus surcharge and cess | 197 |
+| 1.25 lakh exemption? | No: it applies only to section 198 (Indian listed equity) | — |
+
+Because they are not section 196 or 198 gains, short-term gains on foreign shares are taxed at slab rate, not the 20% rate for Indian listed equity.
+
+<Chart
+  spec={{
+    type: "bar",
+    title: "Indian tax on a 10 lakh gain from foreign shares, 30% slab, with 4% cess",
+    xLabel: "Holding period",
+    yLabel: "Tax, rupees",
+    data: [
+      { x: "Up to 24 months", y: 312000 },
+      { x: "Over 24 months", y: 130000 }
+    ]
+  }}
+/>
+
+Waiting past the 24-month mark cuts the Indian tax on this gain from 3.12 lakh to 1.3 lakh. For employer stock, that is a real planning lever, but concentration risk in one company is the bigger question.
+
+## ESPP
+
+Under an employee stock purchase plan, you buy shares at a discount, often 15% below market.
+
+- **At purchase:** the discount (market value on the purchase date minus what you paid) is a salary perquisite, taxed through payroll.
+- **Cost for sale:** the market value on the purchase date.
+- **Holding period:** starts on the purchase date; 24-month rule as above.
+
+## Shares you buy yourself
+
+Shares bought through an international broker under LRS follow the same capital gains rules, with your purchase price as cost. The remittance itself may carry 20% TCS above 10 lakh in a year; see [TCS on LRS](/blog/tcs-on-lrs-tax-year-2026-27/). The TCS is a credit, not a cost.
+
+## Currency conversion
+
+Two conversions matter:
+
+- **Perquisite at vesting:** converted at the rate your employer uses under the salary rules (SBI telegraphic transfer buying rate on the specified date has been the usual rule [LIKELY]).
+- **Capital gains on sale:** under the 1961 Act rules, gains on foreign shares were computed by converting the sale value and the cost at the rate on the relevant dates [LIKELY to continue]. A falling rupee therefore increases your rupee gain even if the dollar price stayed flat.
+
+Keep the broker's lot-wise report, with dates and dollar values, and the exchange rate for each date.
+
+## Dividends and US withholding
+
+US companies pay dividends after US withholding.
+
+- With a valid **W-8BEN** claiming the India–US treaty, US withholding on dividends is generally **25%** [LIKELY; check the treaty article]. Without it, 30%.
+- In India, the gross dividend is taxed at slab rate under "income from other sources".
+- You claim credit for the US tax under section 159 (treaty relief), limited to the Indian tax on that dividend. Under the 1961 Act this needed Form 67 filed before the return; the 2025 Act form number is not yet confirmed.
+
+**Example.** A 1,000 dollar dividend (85,000 rupees). US withholds 21,250. Indian tax at 31.2% is 26,520. You claim 21,250 as credit and pay 5,270 more in India.
+
+## Schedule FA and the forms
+
+- Every year you are ROR and hold any of these shares, or a foreign brokerage account, list them in **Schedule FA**, using calendar-year figures. This applies even in years you sold nothing.
+- Use **ITR-2** (or ITR-3 if you also have business income). ITR-1 and ITR-4 do not allow foreign assets.
+- Budget 2026's FAST-DS 2026 scheme names "ESOPs or RSUs" from foreign employment as a typical legacy non-disclosure. If you have missed Schedule FA for past years, see the [Schedule FA guide](/blog/schedule-fa-foreign-assets-black-money-act/).
+
+```mermaid
+flowchart TD
+  A[RSUs vest] --> B[Perquisite = FMV x shares x rate; salary TDS via Form 130]
+  B --> C[Hold the shares]
+  C --> D[List in Schedule FA each ROR year]
+  C --> E{Sold?}
+  E -- Within 24 months --> F[Gain over vesting value at slab rate]
+  E -- After 24 months --> G[Gain over vesting value at 12.5% under section 197]
+  C --> H[Dividends: 25% US withholding; Indian slab tax with credit]
+```
+
+## Common mistakes
+
+1. **Using zero cost.** The cost is the vesting value already taxed as salary. Zero cost doubles your tax.
+2. **Applying the 12-month rule.** Foreign shares need 24 months.
+3. **Claiming the 1.25 lakh exemption.** It does not apply to foreign shares.
+4. **Forgetting sell-to-cover lots.** Each sale, even automatic, belongs in Schedule CG.
+5. **Skipping Schedule FA** because nothing was sold.
+6. **Missing the foreign tax credit** on dividends, and paying tax twice.
+
+## If you return from or move to the US
+
+A person who vested RSUs while a US resident and moved to India may have US tax on the same award and a different cost basis in each country. RNOR years in India keep foreign income outside Indian tax in many cases. Get cross-border advice for the move year.
+
+<ToolLink app="money" tool="capital-gains" />
+
+## Sources and how we checked
+
+- Income-tax Act 2025 (Gazette Act No. 30 of 2025): sections 159, 196, 197, 198, 263(1)(a)(ix) and 392.
+- The department's "sale of shares" page for the 12-month and 24-month holding periods, and the official navigator for the section mapping.
+- Finance Bill 2026 memorandum: FAST-DS 2026 and its mention of ESOPs and RSUs.
+- IRS tax treaty pages and Form W-8BEN instructions.
+
+Perquisite sub-clauses, conversion rules and the foreign tax credit form number under the 2025 Act are tagged [LIKELY] where we did not read the text. Last checked on 11 December 2026.
