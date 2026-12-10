@@ -3,9 +3,10 @@
   "generated": "2026-12-11",
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
-    "pending": 91,
-    "merged": 23,
-    "migrated": 4
+    "pending": 75,
+    "merged": 29,
+    "migrated": 14,
+    "other": 0
   },
   "items": [
     {
@@ -343,98 +344,98 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/personal-finance/emergency-funds/01-emergency-fund-sizing.md",
       "old_url_guess": "https://oriz.in/money-finance/personal-finance/emergency-fund-sizing/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "emergency-fund-india",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/emergency-fund-sizing.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "emergency-fund-india",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/emergency-funds/01-emergency-fund-sizing.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/01-zero-based-budgeting-india.md",
       "old_url_guess": "https://oriz.in/money-finance/personal-finance/zero-based-budgeting-india/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "zero-based-budgeting-india",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/zero-based-budgeting-india.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "zero-based-budgeting-india",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/money-foundations/01-zero-based-budgeting-india.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/02-salary-arrivals-splitting-the-first-10000.md",
       "old_url_guess": "https://oriz.in/money-finance/personal-finance/salary-arrivals-splitting-the-first-10000/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "zero-based-budgeting-india",
+      "status": "merged",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/salary-arrivals-splitting-the-first-10000.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "zero-based-budgeting-india",
+      "status": "merged",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/money-foundations/02-salary-arrivals-splitting-the-first-10000.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/03-inflation-the-real-number.md",
       "old_url_guess": "https://oriz.in/money-finance/personal-finance/inflation-the-real-number/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "inflation-and-real-returns-india",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/inflation-the-real-number.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "inflation-and-real-returns-india",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/money-foundations/03-inflation-the-real-number.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/04-sinking-funds-irregular-expenses.md",
       "old_url_guess": "https://oriz.in/money-finance/personal-finance/sinking-funds-irregular-expenses/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "sinking-funds-irregular-expenses",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/sinking-funds-irregular-expenses.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "sinking-funds-irregular-expenses",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/money-foundations/04-sinking-funds-irregular-expenses.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/05-money-blueprint-monthly-review-ritual.md",
       "old_url_guess": "https://oriz.in/money-finance/personal-finance/money-blueprint-monthly-review-ritual/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/money-blueprint-monthly-review-ritual.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/money-foundations/05-money-blueprint-monthly-review-ritual.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/06-compound-interest-guide.md",
       "old_url_guess": "https://oriz.in/money-finance/personal-finance/compound-interest-guide/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
       "hub": "invest"
     },
     {
@@ -485,15 +486,15 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/04-retirement-corpus-25x-30x-rule-india.md",
       "old_url_guess": "https://oriz.in/money-finance/retirement/retirement-corpus-25x-30x-rule-india/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "retirement-corpus-25x-30x-india",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/retirement-corpus-25x-30x-rule-india.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "retirement-corpus-25x-30x-india",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/04-retirement-corpus-25x-30x-rule-india.md"
     },
@@ -878,10 +879,10 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-17-complete-passive-investment-stack.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-17-complete-passive-investment-stack/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); passive stack folded into the asset allocation section; P2P and options parts dropped"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-18-asset-allocation-simulator.mdx",
