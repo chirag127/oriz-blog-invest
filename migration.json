@@ -3,9 +3,9 @@
   "generated": "2026-12-11",
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
-    "pending": 75,
+    "pending": 67,
     "merged": 29,
-    "migrated": 14,
+    "migrated": 22,
     "other": 0
   },
   "items": [
@@ -441,45 +441,45 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/01-epf-withdrawal-rules-and-taxes.md",
       "old_url_guess": "https://oriz.in/money-finance/retirement/epf-withdrawal-rules-and-taxes/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "epf-vpf-withdrawal-rules-india",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/epf-withdrawal-rules-and-taxes.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "epf-vpf-withdrawal-rules-india",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/01-epf-withdrawal-rules-and-taxes.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/02-nps-tier-1-vs-tier-2-decoded.md",
       "old_url_guess": "https://oriz.in/money-finance/retirement/nps-tier-1-vs-tier-2-decoded/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "nps-tier-1-tier-2-exit-rules",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/nps-tier-1-vs-tier-2-decoded.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "nps-tier-1-tier-2-exit-rules",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/02-nps-tier-1-vs-tier-2-decoded.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/03-ppf-vs-elss-15-year-licence.md",
       "old_url_guess": "https://oriz.in/money-finance/retirement/ppf-vs-elss-15-year-licence/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "ppf-rules-extension-vs-elss",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/ppf-vs-elss-15-year-licence.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "ppf-rules-extension-vs-elss",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/03-ppf-vs-elss-15-year-licence.md"
     },
@@ -501,17 +501,18 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/05-annuity-options-lic-of-utility.md",
       "old_url_guess": "https://oriz.in/money-finance/retirement/annuity-options-lic-of-utility/",
-      "new_slug": null,
-      "status": "pending",
-      "hub": "invest"
+      "new_slug": "annuities-vs-swp-retirement-income-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "rewritten without naming insurers"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/annuity-options-lic-of-utility.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "annuities-vs-swp-retirement-income-india",
+      "status": "migrated",
       "hub": "invest",
-      "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/05-annuity-options-lic-of-utility.md"
+      "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/05-annuity-options-lic-of-utility.md; rewritten without naming insurers"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/06-vrs-and-gratuity-tax-treatment.md",
