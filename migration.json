@@ -3,9 +3,9 @@
   "generated": "2026-12-11",
   "scope": "Every old item that belongs to the tax hub, from oriz-site src/content/library, oriz-site content/blog and personal-finance-encyclopedia legacy. Old repos were read only; nothing was deleted.",
   "counts": {
-    "merged": 31,
-    "pending": 9,
-    "migrated": 14,
+    "merged": 32,
+    "pending": 6,
+    "migrated": 16,
     "total": 54
   },
   "items": [
@@ -30,8 +30,8 @@
       "old_path": "src/content/library/money-finance/tax/income-tax/03-advance-tax-instalment-schedule.md",
       "old_url_guess": "https://oriz.in/money-finance/tax/advance-tax-instalment-schedule/",
       "new_slug": "advance-tax-tax-year-2026-27",
-      "status": "pending",
-      "note": "Planned for itr-filing/advance-tax-and-interest; new interest section numbers not yet confirmed. Dates are in the pillar."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
@@ -254,8 +254,8 @@
       "old_path": "content/blog/income-tax-saving-india/part-9-itr-filing.mdx",
       "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-9-itr-filing/",
       "new_slug": "itr-forms-who-files-tax-year-2026-27",
-      "status": "pending",
-      "note": "Planned for itr-filing/itr-forms-and-who-files; dates already in the pillar."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
@@ -278,8 +278,8 @@
       "old_path": "legacy/rupee-realism/articles/advance-tax-instalment-schedule.md",
       "old_url_guess": null,
       "new_slug": "advance-tax-tax-year-2026-27",
-      "status": "pending",
-      "note": "Duplicate of the oriz-site library article advance-tax-instalment-schedule; follows its status."
+      "status": "merged",
+      "note": "Duplicate of the oriz-site twin; follows its status."
     },
     {
       "old_repo": "personal-finance-encyclopedia",
