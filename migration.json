@@ -3,8 +3,8 @@
   "generated": "2026-12-11",
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
-    "pending": 16,
-    "merged": 58,
+    "pending": 0,
+    "merged": 74,
     "migrated": 44,
     "other": 0
   },
@@ -645,10 +645,10 @@
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india/part-3-platform-reviews.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india/part-3-platform-reviews/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "named platform reviews; needs the product-naming policy (taxonomy question: never name products vs neutral data tables)"
+      "note": "Merged into the platform due-diligence post. Per the no-product-naming rule, named reviews and NPA figures were replaced by platform types, a registration check, how to read NPA/vintage data and a fill-in comparison table."
     },
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india/part-4-npa-risk-analysis.mdx",
@@ -681,74 +681,74 @@
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india-directory/index.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+      "note": "Directory merged into the platform due-diligence post. Per the no-product-naming rule, the named list and unaudited AUM/NPA figures were dropped; kept: licensed platform vs partner app distinction, platform types (mass-market, manual marketplace, short-term merchant, social impact, new entrants), young-book zero-NPA warning and RBI registration check."
     },
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-1-giants.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-1-giants/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+      "note": "Directory merged into the platform due-diligence post. Per the no-product-naming rule, the named list and unaudited AUM/NPA figures were dropped; kept: licensed platform vs partner app distinction, platform types (mass-market, manual marketplace, short-term merchant, social impact, new entrants), young-book zero-NPA warning and RBI registration check."
     },
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-2-high-yield.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-2-high-yield/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+      "note": "Directory merged into the platform due-diligence post. Per the no-product-naming rule, the named list and unaudited AUM/NPA figures were dropped; kept: licensed platform vs partner app distinction, platform types (mass-market, manual marketplace, short-term merchant, social impact, new entrants), young-book zero-NPA warning and RBI registration check."
     },
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-3-specialized.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-3-specialized/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+      "note": "Directory merged into the platform due-diligence post. Per the no-product-naming rule, the named list and unaudited AUM/NPA figures were dropped; kept: licensed platform vs partner app distinction, platform types (mass-market, manual marketplace, short-term merchant, social impact, new entrants), young-book zero-NPA warning and RBI registration check."
     },
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-4-social-impact.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-4-social-impact/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+      "note": "Directory merged into the platform due-diligence post. Per the no-product-naming rule, the named list and unaudited AUM/NPA figures were dropped; kept: licensed platform vs partner app distinction, platform types (mass-market, manual marketplace, short-term merchant, social impact, new entrants), young-book zero-NPA warning and RBI registration check."
     },
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-5-new-entrants.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-5-new-entrants/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+      "note": "Directory merged into the platform due-diligence post. Per the no-product-naming rule, the named list and unaudited AUM/NPA figures were dropped; kept: licensed platform vs partner app distinction, platform types (mass-market, manual marketplace, short-term merchant, social impact, new entrants), young-book zero-NPA warning and RBI registration check."
     },
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-6-investment-apps.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-6-investment-apps/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+      "note": "Directory merged into the platform due-diligence post. Per the no-product-naming rule, the named list and unaudited AUM/NPA figures were dropped; kept: licensed platform vs partner app distinction, platform types (mass-market, manual marketplace, short-term merchant, social impact, new entrants), young-book zero-NPA warning and RBI registration check."
     },
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-7-performance-analysis.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-7-performance-analysis/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+      "note": "Directory merged into the platform due-diligence post. Per the no-product-naming rule, the named list and unaudited AUM/NPA figures were dropped; kept: licensed platform vs partner app distinction, platform types (mass-market, manual marketplace, short-term merchant, social impact, new entrants), young-book zero-NPA warning and RBI registration check."
     },
     {
       "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-8-master-list.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-8-master-list/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+      "note": "Directory merged into the platform due-diligence post. Per the no-product-naming rule, the named list and unaudited AUM/NPA figures were dropped; kept: licensed platform vs partner app distinction, platform types (mass-market, manual marketplace, short-term merchant, social impact, new entrants), young-book zero-NPA warning and RBI registration check."
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/index.mdx",
@@ -761,10 +761,10 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-01-multi-income-developer-stack.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-01-multi-income-developer-stack/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "side-income-investing-plan-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: careers or business hub"
+      "note": "Investing side merged into the side-income plan (salary as base, side income for step-ups, P2P kept small, option selling removed as an income layer). Freelance and micro-SaaS building belongs to the Business hub (global-saas-from-india-payments-tax-stack). Named funds, REITs and platforms dropped."
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-02-trading-prerequisites-syllabus.mdx",
@@ -809,10 +809,10 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-07-turso-edge-db-architecture.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-07-turso-edge-db-architecture/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "retail-algo-trading-rules-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: tech hub"
+      "note": "Order audit-trail idea (one row per order, daily capital snapshot, reconcile with contract notes) merged into the algo rules post. Database and SQL code are tech-hub material; vendor names dropped."
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-08-python-paper-trading-engine.mdx",
@@ -841,10 +841,10 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-11-active-income-freelance-saas.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-11-active-income-freelance-saas/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "side-income-investing-plan-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: business hub"
+      "note": "Investing and tax-reserve side merged into the side-income plan. The Business hub already merged the freelance and micro-SaaS content into global-saas-from-india-payments-tax-stack."
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-13-directional-options-buying-momentum.mdx",
@@ -873,10 +873,10 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-16-compliance-adsense-launch-checklist.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-16-compliance-adsense-launch-checklist/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "retail-algo-trading-rules-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: business hub"
+      "note": "Paper-to-live launch checklist rewritten as a strategy-free safety checklist in the algo rules post. The AdSense and disclaimer part is merged in the Business hub (blog-newsletter-adsense-monetisation-india)."
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-17-complete-passive-investment-stack.mdx",
@@ -897,18 +897,18 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-19-sovereign-developer-income-roadmap.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-19-sovereign-developer-income-roadmap/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "side-income-investing-plan-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: careers or business hub"
+      "note": "Roadmap merged into the side-income plan: FIRE number corrected to an inflated 30x-33x multiple, do-not-quit-early tests kept; named brokers, banks and REITs and option-selling income projections dropped."
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/verylongprompt.md",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/verylongprompt/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "retail-algo-trading-rules-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: not an article (a writing prompt); keep until owner review"
+      "note": "Writing prompt, not an article. Its reusable points (same code for backtest and paper trading, net-of-cost metrics, drawdown, secrets handling) merged into the algo rules post; broker, API and LLM vendor names dropped. Source file stays in oriz-site until the owner deletes it."
     }
   ]
 }

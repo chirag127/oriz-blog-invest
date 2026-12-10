@@ -122,6 +122,37 @@ Many platforms advertise backtested returns. Backtests are useful for testing wh
 
 A **paper-trading** period (running the algo on live prices without real money) before going live catches some of these problems, but not all.
 
+### What an honest backtest report shows
+
+If you build or evaluate an algo, ask for these numbers, all after costs:
+
+| Metric | Why it matters |
+| --- | --- |
+| Net profit after brokerage, STT, other charges, slippage and tax | Gross profit hides the costs that decide the outcome |
+| Number of trades | Few trades mean the result may be luck |
+| Maximum drawdown | The worst fall from a peak; can you live through it? |
+| Worst single day and worst month | Short-option strategies can lose months of gains in one move |
+| Results split by year and market phase | A strategy that worked only in one phase is fragile |
+| The same code used for backtest and paper trading | Different code paths produce results that cannot be compared |
+
+## Before going live: a safety checklist
+
+Whether you write your own code or use a provider, check these before any real money is at risk. This is about safety and records, not about which strategy to run.
+
+1. **Paper-trade for at least a month** on live prices, and compare fills with what the backtest assumed.
+2. **Add realistic slippage and every charge** to the paper results. If the edge disappears, stop.
+3. **Store credentials safely.** Keep API keys and two-factor seeds in a secrets store, never in code, chat apps or spreadsheets. Use separate keys for testing and live trading, and revoke unused ones.
+4. **Build hard loss limits** into the code: a maximum loss per trade, per day and in total, after which the program stops and flattens positions.
+5. **Test failure cases:** lost internet, an expired login, a rejected order, a partial fill and an exchange halt. The program must fail safe.
+6. **Get alerts** on your phone for every order, error and limit breach.
+7. **Start with the smallest position size** the contract allows, and treat the first weeks as testing.
+8. **Audit costs and tax after the first week** of live trading against the broker's contract notes.
+9. **Do not override the rules by hand in panic,** but do switch the program off if it behaves in a way you did not expect.
+
+## Keep an audit trail of every order
+
+Automated trading can produce hundreds of orders. Keep a log, in a database or spreadsheet you control, with one row per order: timestamp, contract, buy or sell, quantity, price, the rule that triggered it, and the resulting profit or loss. Also keep a daily snapshot of capital, margin used and open positions. This log is what you need to reconcile with the broker's contract notes and P&L statement, to measure slippage, and to prepare the business-income schedules in your return. Contract notes remain the legal record; your log is for checking them.
+
 ## Red flags in algo marketing
 
 - Guaranteed or fixed monthly returns.
@@ -146,7 +177,8 @@ In the US, retail investors can connect to broker APIs with few rules specific t
 2. Use only empanelled providers and exchange-approved algos.
 3. Keep API keys private and enable two-factor authentication.
 4. Paper-trade before going live and record costs on every trade.
-5. Treat backtested returns with suspicion.
+5. Treat backtested returns with suspicion, and ask for net results and drawdowns.
+6. Build loss limits, alerts and a full order log before any live trade.
 
 Related: [F&O trading in India: SEBI's loss data and rules](/blog/fno-trading-sebi-loss-study-rules/), [Reading an annual report](/blog/reading-annual-report-red-flags/) and the [Indian stock market guide](/blog/stock-market-india-guide/).
 
