@@ -3,9 +3,9 @@
   "generated": "2026-12-11",
   "scope": "Every old item that belongs to the tax hub, from oriz-site src/content/library, oriz-site content/blog and personal-finance-encyclopedia legacy. Old repos were read only; nothing was deleted.",
   "counts": {
-    "merged": 27,
-    "pending": 17,
-    "migrated": 10,
+    "merged": 31,
+    "pending": 9,
+    "migrated": 14,
     "total": 54
   },
   "items": [
@@ -22,8 +22,8 @@
       "old_path": "src/content/library/money-finance/tax/income-tax/02-tds-sections-salaried-must-know.md",
       "old_url_guess": "https://oriz.in/money-finance/tax/tds-sections-salaried-must-know/",
       "new_slug": "tds-under-new-act-section-392-393",
-      "status": "pending",
-      "note": "Planned for tds-tcs/tds-under-new-act; needs the section 393 table read from the Act. Section map lines already in the pillar."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
@@ -70,8 +70,8 @@
       "old_path": "src/content/library/money-finance/nri/nri-money/01-nre-vs-nro-accounts-explained.md",
       "old_url_guess": "https://oriz.in/money-finance/nri/nre-vs-nro-accounts-explained/",
       "new_slug": "nre-nro-interest-tax-for-nris",
-      "status": "pending",
-      "note": "Account side belongs to the banking hub; tax side planned for nri-and-cross-border/nri-income-in-india."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
@@ -86,16 +86,16 @@
       "old_path": "src/content/library/money-finance/nri/nri-money/03-tds-on-nro-interest-and-rent.md",
       "old_url_guess": "https://oriz.in/money-finance/nri/tds-on-nro-interest-and-rent/",
       "new_slug": "tds-on-nri-income-nro-rent",
-      "status": "pending",
-      "note": "Planned for nri-and-cross-border/nri-income-in-india."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
       "old_path": "src/content/library/money-finance/nri/nri-money/04-lrs-remittances-250k-usd.md",
       "old_url_guess": "https://oriz.in/money-finance/nri/lrs-remittances-250k-usd/",
       "new_slug": "tcs-on-lrs-tax-year-2026-27",
-      "status": "pending",
-      "note": "Planned for tds-tcs/tcs-on-lrs-and-purchases; Budget 2026 TCS change (education and medical 2%) needs the enacted text."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
@@ -358,16 +358,16 @@
       "old_path": "legacy/rupee-realism/articles/lrs-remittances-250k-usd.md",
       "old_url_guess": null,
       "new_slug": "tcs-on-lrs-tax-year-2026-27",
-      "status": "pending",
-      "note": "Duplicate of the oriz-site library article lrs-remittances-250k-usd; follows its status."
+      "status": "merged",
+      "note": "Duplicate of the oriz-site twin; follows its status."
     },
     {
       "old_repo": "personal-finance-encyclopedia",
       "old_path": "legacy/rupee-realism/articles/nre-vs-nro-accounts-explained.md",
       "old_url_guess": null,
       "new_slug": "nre-nro-interest-tax-for-nris",
-      "status": "pending",
-      "note": "Duplicate of the oriz-site library article nre-vs-nro-accounts-explained; follows its status."
+      "status": "merged",
+      "note": "Duplicate of the oriz-site twin; follows its status."
     },
     {
       "old_repo": "personal-finance-encyclopedia",
@@ -414,16 +414,16 @@
       "old_path": "legacy/rupee-realism/articles/tds-on-nro-interest-and-rent.md",
       "old_url_guess": null,
       "new_slug": "tds-on-nri-income-nro-rent",
-      "status": "pending",
-      "note": "Duplicate of the oriz-site library article tds-on-nro-interest-and-rent; follows its status."
+      "status": "merged",
+      "note": "Duplicate of the oriz-site twin; follows its status."
     },
     {
       "old_repo": "personal-finance-encyclopedia",
       "old_path": "legacy/rupee-realism/articles/tds-sections-salaried-must-know.md",
       "old_url_guess": null,
       "new_slug": "tds-under-new-act-section-392-393",
-      "status": "pending",
-      "note": "Duplicate of the oriz-site library article tds-sections-salaried-must-know; follows its status."
+      "status": "merged",
+      "note": "Duplicate of the oriz-site twin; follows its status."
     },
     {
       "old_repo": "personal-finance-encyclopedia",

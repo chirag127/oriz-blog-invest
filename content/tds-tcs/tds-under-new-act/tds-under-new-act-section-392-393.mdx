@@ -1,0 +1,503 @@
+---
+title: "TDS and TCS in India under the Income-tax Act 2025: sections 392 to 397, every rate and threshold for tax year 2026-27"
+description: "The complete guide to tax deducted and collected at source under the Income-tax Act 2025: salary TDS under section 392, the section 393 tables for residents, non-residents and any person, TCS under section 394, lower-deduction certificates under section 395, PAN rules and higher rates under section 397, the old-to-new section map, the Budget 2026 changes, and how India's withholding system compares with the US and UK."
+slug: tds-under-new-act-section-392-393
+hub: tax
+category: tds-tcs
+subcategory: tds-under-new-act
+tags:
+  - tds
+  - tcs
+  - section-392
+  - section-393
+  - section-394
+  - section-395
+  - section-397
+  - form-130
+  - form-121
+  - section-map
+type: pillar
+tldr: "From 1 April 2026 the old TDS sections 192 to 194T sit in two sections of the Income-tax Act 2025: section 392 for salary and section 393 for everything else, in three tables (payments to residents, to non-residents and to any person). TCS moved to section 394. Key rates: bank interest 10% above 50,000 (1 lakh for seniors), rent 2% above 50,000 a month, professional fees 10% above 50,000, dividends 10% above 10,000, property purchase 1% from 50 lakh, crypto 1%. No PAN means at least 20%. Budget 2026 cut TCS on education and medical remittances to 2%, set overseas tour packages at a flat 2%, and let you apply for a lower-TDS certificate online. TDS is a prepayment; your return decides the final tax."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://egazette.gov.in/WriteReadData/2025/265620.pdf
+  - https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf
+  - https://www.indiabudget.gov.in/doc/memo.pdf
+  - https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Finance_Bill.pdf
+  - https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Guide%20to%20IT%20Act%202025%20forms.pdf
+  - https://www.incometaxindia.gov.in//documents/d/guest/form-130-faqs
+  - https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tds-compliance
+  - https://www.gov.uk/paye-for-employers
+  - https://www.irs.gov/individuals/tax-withholding-estimator
+migratedFrom:
+  - src/content/library/money-finance/tax/income-tax/02-tds-sections-salaried-must-know.md
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+India collects a large share of its income tax before anyone files a return. Employers, banks, tenants, buyers of property, mutual funds, crypto exchanges and online marketplaces all take a slice of what they pay you and send it to the government. That slice is **TDS**, tax deducted at source. Its mirror image, where a seller collects extra tax from the buyer, is **TCS**, tax collected at source.
+
+The Income-tax Act 2025 rewrote this whole chapter. The rates mostly stayed the same. The structure did not. More than thirty old sections, from 192 to 194T and 206C, now live in a handful of new ones built around tables.
+
+This pillar guide covers all of it for tax year 2026-27 (1 April 2026 to 31 March 2027). It links to the deeper supporting posts at each step. Every rate and threshold below was read from the Gazette text of the Act (Act No. 30 of 2025) and the Finance Bill 2026 memorandum, unless a line says otherwise.
+
+## Part 1: How the new chapter is built
+
+### Six sections do the work
+
+| 2025 Act section | What it covers | Old 1961 Act sections it replaces |
+| --- | --- | --- |
+| 392 | TDS on salary, and on EPF accumulated balances | 192, 192A |
+| 393(1) | TDS on payments to residents (one long table) | 193, 194, 194A to 194T (resident parts) |
+| 393(2) | TDS on payments to non-residents (one table) | 195, 194E, 194LB, 194LC, 194LD, 196A to 196D |
+| 393(3) | TDS on payments to any person, resident or not (one table) | 194B, 194BA, 194BB, 194G, 194N, 194EE, the partner rule |
+| 393(4) to 393(11) | When TDS does not apply, nil-TDS declarations, grossing up | 197A and the many provisos |
+| 394 | TCS | 206C |
+| 395 | Lower or nil TDS and TCS certificates, and TDS certificates | 197, 195(2), 203, 206C(9) |
+| 397 | TAN, PAN and the higher rate when PAN is missing | 203A, 206AA, 206CC |
+| 398 | Who is an assessee in default | 201, 206C(6A) |
+
+The idea is simple. Instead of one section per payment, there is one table per kind of recipient. Each row has four columns: what is paid, who pays, the rate and the threshold. When you read "section 393(1), Table, Sl. No. 5(ii)" in a bank statement, it just means row 5(ii) of the residents' table.
+
+```mermaid
+flowchart TD
+  A[Someone pays you money] --> B{Is it salary or EPF?}
+  B -- Yes --> C[Section 392]
+  B -- No --> D{Are you resident?}
+  D -- Yes --> E[Section 393-1 table for residents]
+  D -- No --> F[Section 393-2 table for non-residents]
+  A --> G{Lottery, game winnings, cash withdrawal, partner pay?}
+  G -- Yes --> H[Section 393-3 table for any person]
+  E --> I{Exemption in 393-4 or a Form 121 declaration?}
+  F --> J{Lower-TDS certificate under 395?}
+  I -- Yes --> K[No TDS]
+  I -- No --> L[TDS at the table rate; 20% if no PAN under 397]
+  J -- Yes --> M[TDS at certificate rate]
+  J -- No --> L
+```
+
+### Old income, old law
+
+TDS on payments made up to 31 March 2026 followed the 1961 Act. Your Form 16 and Form 26AS for FY 2025-26 still use the old section numbers. Payments from 1 April 2026 follow the 2025 Act. If a bank credited March 2026 interest on 2 April 2026, the date of credit or payment decides which law applies to the TDS, because TDS attaches at the earlier of credit or payment.
+
+### The certificates have new numbers
+
+| You knew it as | New form | Under |
+| --- | --- | --- |
+| Form 16 (salary TDS certificate) | Form 130 | Section 395(4) |
+| Form 16A and other TDS or TCS certificates | Forms 131 to 133 | Section 395(4) |
+| Forms 15G and 15H (nil-TDS declarations) | Form 121 | Section 393(6) |
+| Forms 26QB, 26QC, 26QD, 26QE (challan-cum-statements) | Form 141 | Section 393(1) Sl. Nos. 2(i), 3(i), 6(ii), 8(vi) |
+| Form 27C (buyer's declaration against TCS) | Form 127 | Section 394(2) |
+| Forms 15CA and 15CB (foreign remittance) | Forms 145 and 146 | Payments to non-residents |
+| Annual information statement with Form 26AS | Form 168 | Annual statement |
+
+The official Form Mapping Guide on the e-filing portal gives these numbers. The [AIS, Form 168 and 26AS reconciliation post](/blog/ais-form-168-26as-reconciliation/) explains how to read the annual statement.
+
+## Part 2: TDS on salary (section 392)
+
+### How your employer computes it
+
+Section 392(1) tells the employer to deduct tax on salary at the average rate of income tax, at the rates in force, on your estimated salary income for the year. Section 392(4) lets you give the employer, in a prescribed form, your salary from another employer this year, a house-property loss, other income, and TDS or TCS already suffered. These raise or lower the deduction. Under section 392(4)(b), only a house-property loss and other TDS or TCS can reduce it. In practice the employer:
+
+1. Estimates your full-year taxable salary in April.
+2. Applies the regime you chose. If you said nothing, it uses the new regime under section 202.
+3. Takes your declared deductions and other income into account (section 392(5)(b) lets it collect proofs in a prescribed form).
+4. Divides the year's tax by the remaining months and deducts it from each payslip, correcting the amount as the year goes on.
+
+Section 392(5)(c) lets the employer increase or reduce later deductions to fix an earlier excess or shortfall. That is why your March payslip often has a large TDS figure.
+
+### What changes the number on your payslip
+
+| Item | Effect on salary TDS |
+| --- | --- |
+| Choice of regime | New regime is the default; the old regime only if you declare it |
+| Standard deduction | 75,000 (new) or 50,000 (old), applied automatically under section 19 |
+| Rebate under section 156 | Taxable income up to 12 lakh in the new regime means nil TDS |
+| HRA, home loan interest, savings deductions | Only in the old regime, and only with proofs |
+| Employer NPS contribution | Deductible in both regimes (14% of salary in the new regime) |
+| Income from a previous employer this year | Declare it, or the new employer under-deducts |
+| Other income you choose to declare | Can be added so TDS covers it and you avoid advance tax |
+
+The [income tax pillar guide](/blog/income-tax-india-2026-27-guide/) has the full regime comparison.
+
+### Form 130 replaces Form 16
+
+Your employer issues **Form 130** under section 395(4) after the year ends. The Form 130 FAQ on incometaxindia.gov.in confirms it replaces Form 16. Check three things on it:
+
+- Your PAN is right.
+- The total TDS matches the TDS in your Form 168.
+- Exempt items such as gratuity and leave encashment appear under exemptions, not as taxable salary. See [gratuity, leave encashment and VRS tax](/blog/vrs-gratuity-leave-encashment-tax/).
+
+### EPF withdrawals (section 392(7))
+
+When EPF pays out a taxable accumulated balance, for example after less than five years of service, it deducts **10%** if the payment is **50,000 or more**. A resident individual can give a Form 121 declaration to avoid it if the year's tax is nil. The [EPF withdrawal tax post](/blog/epf-withdrawal-tax/) covers the five-year rule.
+
+## Part 3: The residents' table (section 393(1))
+
+This is the table most people meet. The rates are for payments to a resident who has given a valid PAN.
+
+| Sl. No. | Payment | Who must deduct | Threshold | Rate | Old section |
+| --- | --- | --- | --- | --- | --- |
+| 1(i) | Insurance commission | Any person | 20,000 a year | Rates in force | 194D |
+| 1(ii) | Other commission or brokerage | Specified person | 20,000 a year | 2% | 194H |
+| 2(i) | Rent | Person other than a specified person (most individuals) | 50,000 a month | 2% | 194-IB |
+| 2(ii) | Rent of plant or machinery | Specified person | 50,000 a month | 2% | 194-I |
+| 2(ii) | Rent of land, building, furniture | Specified person | 50,000 a month | 10% | 194-I |
+| 3(i) | Purchase of immovable property (not farm land) | Buyer | From 50 lakh (price or stamp value) | 1% of the higher of price or stamp value | 194-IA |
+| 3(ii) | Joint development agreement consideration | Any person | Nil | 10% | 194-IC |
+| 3(iii) | Compulsory acquisition compensation | Any person | 5,00,000 | 10% | 194LA |
+| 4(i) | Income from mutual fund units | Any person | 10,000 | 10% | 194K |
+| 4(ii) | Business trust distributions | Business trust | Nil | 10% | 194LBA |
+| 5(i) | Interest on securities | Any person | 10,000 | Rates in force | 193 |
+| 5(ii) | Bank, co-operative bank, post office interest | Bank or post office | 50,000 (1,00,000 for senior citizens) | Rates in force | 194A |
+| 5(iii) | Other interest | Specified person | 10,000 | Rates in force | 194A |
+| 6(i) | Contractor payments | Designated person | 30,000 single, 1,00,000 a year | 1% individual or HUF, 2% others | 194C |
+| 6(ii) | Contract work, professional fees, commission paid by individuals or HUFs not otherwise liable | Individual or HUF | 50 lakh a year | 2% | 194M |
+| 6(iii) | Fees for professional services, royalty, director fees | Specified person | 50,000 (director fees: nil) | 10% (2% for technical services, film royalty, call centres) | 194J |
+| 7 | Dividends | Domestic company | Nil in the table; no TDS up to 10,000 paid by non-cash mode under 393(4) | 10% | 194 |
+| 8(i) | Life insurance payout that is taxable | Any person | 1,00,000 | 2% on the income part | 194DA |
+| 8(ii) | Purchase of goods | Buyer | Above 50 lakh a year | 0.1% on the excess | 194Q |
+| 8(iii) | Total income of a specified senior citizen (75+, pension and interest only) | Specified bank | As applicable | Rates in force | 194P |
+| 8(iv) | Business perquisite or benefit | Specified person | 20,000 | 10% | 194R |
+| 8(v) | E-commerce sales | E-commerce operator | Nil (but see the 5 lakh exemption) | 0.1% | 194-O |
+| 8(vi) | Crypto and other VDA transfers | Any person | Nil (but see 393(4) Sl. No. 12) | 1% | 194S |
+
+"Rates in force" means the rates in the Finance Act for the year. For interest paid to a resident, that has long meant 10%. The Finance Act sets it each year, so check the bank's statement.
+
+### Four rows that touch most households
+
+**Bank interest (5(ii)).** The bank deducts when your interest from that bank crosses 50,000 in the tax year, or 1,00,000 if you are a senior citizen. A bank with core banking counts all branches together. Note 2 to the row lets the bank adjust later deductions for earlier errors. If your total tax is nil, file Form 121 at the start of the year. See [Form 121 (15G and 15H) and lower TDS](/blog/form-121-15g-15h-lower-tds-guide/).
+
+**Rent (2(i)).** An individual or HUF tenant who is not under tax audit deducts **2%** only when rent exceeds **50,000 for a month or part of a month**. Note 1 says the deduction happens once, at the time of credit or payment for the last month of the tax year or the last month of the tenancy. The tenant pays it with Form 141 and needs no TAN (section 397(1)(c)). See [house property income tax](/blog/house-property-income-tax/).
+
+**Property purchase (3(i)).** The buyer deducts **1%** of the higher of the price or the stamp-duty value when either is **50 lakh or more**. Note 1 says the threshold is tested on the total paid by all buyers to all sellers. A couple buying a 60 lakh flat jointly must deduct even though each pays 30 lakh. The buyer pays through Form 141 and needs no TAN.
+
+**Dividends (7).** Listed companies deduct **10%**. Under section 393(4), Table, Sl. No. 10(f), there is no deduction for an individual shareholder if dividends from that company paid by non-cash mode do not exceed **10,000** in the year. See [dividend tax in India](/blog/dividend-tax-india/).
+
+### Contractors, freelancers and the Budget 2026 manpower fix
+
+Row 6(i) covers contractors working for a "designated person", broadly businesses and other organisations. Row 6(iii) covers professional and technical fees paid by a "specified person". Row 6(ii) catches individuals and HUFs who are not otherwise required to deduct, but only above 50 lakh a year.
+
+The Finance Bill 2026 memo found confusion over **supply of manpower**: some payers treated it as work (1% or 2%) and some as professional services (10%). From 1 April 2026, supply of manpower is included in "work" under section 402(47), so row 6(i) applies at 1% or 2%.
+
+A freelancer billing Indian companies usually sees 10% deducted under row 6(iii) once fees cross 50,000 a year. Row 6(iii) does not apply to fees an individual pays for purely personal purposes (393(4), Sl. No. 9). The [freelancer section 58 guide](/blog/freelancer-tax-presumptive-section-58/) covers how that TDS fits the presumptive scheme.
+
+### E-commerce and crypto
+
+- **E-commerce (8(v)).** The marketplace deducts **0.1%** of gross sales it facilitates. Under 393(4), Sl. No. 11, there is no deduction for an individual or HUF seller whose gross sales through that operator do not exceed **5,00,000** in the year and who has given PAN or Aadhaar. Where 8(v) applies, no other TDS section applies to the same sale. See [selling online: tax, GST and TCS](/blog/selling-online-tax-gst-tcs/).
+- **Crypto (8(vi)).** The buyer or exchange deducts **1%** of the consideration. Under 393(4), Sl. No. 12, there is no deduction where the year's total is up to **50,000** paid by an individual or HUF without business income (or below the turnover limits), or up to **10,000** for other payers. If both 8(v) and 8(vi) apply, only 8(vi) applies. See [crypto tax in India](/blog/crypto-tax-india-vda-30-percent/).
+
+## Part 4: The any-person table (section 393(3))
+
+These rows apply whether the recipient is resident or not.
+
+| Sl. No. | Payment | Threshold | Rate | Old section |
+| --- | --- | --- | --- | --- |
+| 1 | Lottery, crossword, card game, gambling or betting winnings | 10,000 per transaction | Rates in force (long set at 30% by the Finance Act; check the current year) | 194B |
+| 2 | Online game winnings | Net winnings, at year end or on withdrawal | Rates in force | 194BA |
+| 3 | Horse race winnings | 10,000 per transaction | Rates in force | 194BB |
+| 4 | Lottery ticket commission | 20,000 | 2% | 194G |
+| 5 | Cash withdrawals from bank or post office | 1 crore a year (3 crore for co-operative societies) | 2% | 194N |
+| 6 | Old National Savings Scheme withdrawals | 2,500 | 10% | 194EE |
+| 7 | Salary, commission, bonus or interest paid by a firm to its partner | 20,000 | 10% | 194T |
+
+Two notes matter. For online games, Note 1 taxes **net winnings**, computed as prescribed, at the end of the year or on each withdrawal. And for winnings paid wholly or partly in kind, Note 2 says the payer must ensure the tax is paid before releasing the prize. That is why a car won in a contest comes with a tax demand first.
+
+## Part 5: The non-residents' table (section 393(2))
+
+Payments to non-residents have no general threshold. TDS applies from the first rupee.
+
+| Sl. No. | Payment to a non-resident | Rate |
+| --- | --- | --- |
+| 1 | Sportsperson or entertainer income | 20% |
+| 2 to 5 | Specified foreign-currency loans, bonds and infra debt fund interest | 4% to 9% depending on the bond and date |
+| 6, 7 | Business trust distributions | 5%, 10% or rates in force |
+| 10 | Mutual fund units income | 20%, or the treaty rate if lower with a tax residency certificate |
+| 12 | Long-term gains of offshore funds on specified units | 12.5% |
+| 14 | Long-term gains on specified bonds and GDRs | 12.5% |
+| 15 | Foreign Institutional Investor securities income | 20% or the treaty rate |
+| 17 | Any other interest or sum chargeable to tax (NRO interest, rent, property sale, dividends and the rest) | Rates in force |
+
+Row 17 is the catch-all that replaced section 195. It is the row that applies to an NRI's rent, NRO deposit interest and property sale. Note 3 says it applies to every payer, resident or not, and whether or not the non-resident has any presence in India.
+
+Section 395(2) lets the **payer** ask the Assessing Officer to decide what proportion of a sum is actually chargeable, so tax is deducted only on that part. Section 395(1) lets the **payee** apply for a lower or nil rate.
+
+The [TDS on NRI income post](/blog/tds-on-nri-income-nro-rent/) works through rent, interest and property sales for NRIs, and the [NRE and NRO interest post](/blog/nre-nro-interest-tax-for-nris/) explains why NRE interest has no TDS at all.
+
+## Part 6: When TDS does not apply (section 393(4) to (11))
+
+The no-deduction table in section 393(4) has 19 rows. The ones individuals meet most:
+
+| Row | Situation with no TDS |
+| --- | --- |
+| 7(c)(iii) | Interest on savings and other non-time deposits with a bank |
+| 7(c)(iv) | Motor accident tribunal compensation interest up to 50,000 (Budget 2026 removes TDS on this interest for individuals entirely from 1 April 2026) |
+| 7(c)(vii) | Interest paid by a firm to its partner (covered instead by 393(3) Sl. No. 7) |
+| 8(b), 9 | Contract work and professional fees paid by an individual or HUF for personal purposes |
+| 10(f) | Dividends to an individual, non-cash, up to 10,000 from one company |
+| 11 | E-commerce sales by a small individual seller up to 5 lakh |
+| 12 | Crypto transfers within the 50,000 and 10,000 limits |
+
+Section 393(5) adds that no TDS applies on payments to the government, the RBI, exempt statutory corporations, and to mutual funds on their own investment income. Section 393(9) excludes payments to the NPS Trust.
+
+### Form 121: the nil-TDS declaration
+
+Section 393(6) lets a resident individual give the payer a written declaration that the tax on the year's estimated total income will be nil. The payer then deducts nothing. The rows it covers:
+
+- EPF accumulated balance (392(7)).
+- Insurance commission.
+- Rent paid by a specified person.
+- Mutual fund income.
+- Interest on securities, bank interest and other interest.
+- Taxable life insurance payouts.
+- Dividends.
+
+The Note to 393(6) adds a limit for people under 60: the declaration is not valid if the total of these incomes for the year exceeds the maximum amount not chargeable to tax. A resident aged 60 or more can declare as long as the final tax is nil.
+
+From **1 April 2027**, the Finance Bill 2026 lets an investor with listed shares or mutual fund units in demat form give one declaration to the **depository**, which passes it to every company and fund. The full process is in the [Form 121 post](/blog/form-121-15g-15h-lower-tds-guide/).
+
+### Grossing up
+
+Section 393(10) says that where the payer bears the tax under an agreement, the income is grossed up so that the net payment after tax equals the agreed amount. This matters for foreign contracts where an Indian payer promises "net of taxes".
+
+## Part 7: TCS (section 394)
+
+TCS is collected by a seller or an authorised dealer on top of the price. The section 394(1) table as enacted, with the Finance Bill 2026 changes that took effect on 1 April 2026:
+
+| Sl. No. | Receipt | Collector | Rate in the Act as passed | Rate from 1 April 2026 |
+| --- | --- | --- | --- | --- |
+| 1 | Alcoholic liquor | Seller | 1% | 2% |
+| 2 | Tendu leaves | Seller | 5% | 2% |
+| 3 | Timber and forest produce | Seller | 2% | 2% |
+| 4 | Scrap | Seller | 1% | 2% |
+| 5 | Coal, lignite, iron ore | Seller | 1% | 2% |
+| 6 | Motor vehicle and notified goods above 10 lakh | Seller | 1% | 1% |
+| 7(a) | LRS remittance for education or medical treatment, above 10 lakh in the year | Authorised dealer (bank) | 5% | 2% |
+| 7(b) | LRS remittance for other purposes, above 10 lakh | Authorised dealer | 20% | 20% |
+| 8 | Overseas tour programme package | Seller | 5% up to 10 lakh, 20% above | 2% on any amount |
+| 9 | Parking lot, toll plaza, mine or quarry licences | Licensor | 2% | 2% |
+
+Three rules in section 394 help individuals:
+
+- **Education loans.** Under 394(4)(b), no TCS applies to an LRS remittance that is a loan from a financial institution for education.
+- **No double TCS on tours.** Under 394(4)(a), the bank does not collect again on an amount on which the tour seller already collected.
+- **No TCS if the buyer already deducted TDS** on the same payment (394(5)).
+
+TCS is not a cost. It is a credit in your Form 168 that you claim in your return. But it ties up cash until the refund arrives. The [TCS on LRS post](/blog/tcs-on-lrs-tax-year-2026-27/) works through student fees, foreign investing and tour packages with numbers.
+
+## Part 8: PAN, the higher rate and lower-deduction certificates
+
+### No PAN, higher TDS (section 397(2))
+
+Everyone receiving a payment on which tax is deductible must give a valid PAN. If you do not:
+
+| Case | Rate applied |
+| --- | --- |
+| TDS, purchase of goods (8(ii)) or e-commerce (8(v)) | Higher of the table rate, the rates in force or **5%** |
+| TDS, any other case | Higher of the table rate, the rates in force or **20%** |
+| TCS | Higher of twice the table rate or **5%**, capped at **20%** |
+| Rent under 2(i) | The extra deduction cannot exceed the last month's rent |
+
+An inoperative PAN, for example one not linked with Aadhaar by the deadline, has been treated like no PAN under the 1961 Act rules [LIKELY to continue; we have not found the 2025 Act rule text]. Fix the link before the bank's next interest credit. Section 397(2)(c) and (d) give limited carve-outs for some non-residents.
+
+### Lower or nil deduction certificates (section 395)
+
+If your real tax will be far below what TDS takes, apply under **section 395(1)** for a certificate. The payer then deducts at the certificate rate until it expires. This helps:
+
+- NRIs whose rent or interest is taxed at 31.2% at source but whose final tax is lower.
+- Freelancers with high receipts and high costs who are not under section 58.
+- Senior citizens with large fixed deposits above the Form 121 limits but low final tax.
+
+The Finance Bill 2026 adds an option from **1 April 2026** to file this application electronically before a prescribed income-tax authority, which may issue it if prescribed conditions are met. Section 395(3) gives the same route for TCS.
+
+### TAN: who needs one
+
+Section 397(1)(a) requires every deductor to have a TAN. Section 397(1)(c) exempts:
+
+- Individuals and HUFs deducting on rent (2(i)), property purchase (3(i)) and large contract or professional payments (6(ii)).
+- The crypto buyers covered by 393(4) Sl. No. 12.
+
+From **1 October 2026**, the Finance Bill 2026 also exempts a **resident individual or HUF buying property from a non-resident** under 393(2) Sl. No. 17 from getting a TAN. Before that date, a buyer from an NRI needed a TAN for one transaction.
+
+## Part 9: When the payer gets it wrong
+
+### The payer is an assessee in default
+
+Section 398(1) makes a payer who fails to deduct or pay TDS an **assessee in default** for that tax, on top of interest and penalties. Section 398(2) softens this: the payer is not in default if the payee has filed a return, included the income and paid the tax on it.
+
+Budget 2026 also rationalised the prosecution provisions in sections 473 to 485, including section 476 on failing to deposit TDS. Small and procedural defaults moved toward fees rather than jail terms. The full table is in the Finance Bill 2026 memo.
+
+### Fees for late TDS statements (section 427)
+
+A deductor who files a TDS statement late pays **200 a day** until it is filed, capped at the amount of tax deductible. This is one reason a small business sometimes files its quarterly statements late and your credit appears months after the deduction.
+
+### What you, the payee, should do
+
+1. Check Form 168 twice a year.
+2. If TDS shown on your payslip or invoice is missing in Form 168, ask the deductor in writing to file or correct its statement.
+3. Claim the credit in your return even if it is missing, with the certificate as proof. Processing may hold it up, but you are entitled to it.
+
+The [AIS reconciliation post](/blog/ais-form-168-26as-reconciliation/) has the step-by-step routine.
+
+## Part 10: The old-to-new section map for TDS and TCS
+
+| Payment | 1961 Act | 2025 Act |
+| --- | --- | --- |
+| Salary | 192 | 392 |
+| EPF accumulated balance | 192A | 392(7) |
+| Interest on securities | 193 | 393(1) Sl. No. 5(i) |
+| Dividends | 194 | 393(1) Sl. No. 7 |
+| Other interest | 194A | 393(1) Sl. No. 5(ii), 5(iii) |
+| Lottery and game winnings | 194B | 393(3) Sl. No. 1 |
+| Online game winnings | 194BA | 393(3) Sl. No. 2 |
+| Horse race winnings | 194BB | 393(3) Sl. No. 3 |
+| Contractors | 194C | 393(1) Sl. No. 6(i) |
+| Insurance commission | 194D | 393(1) Sl. No. 1(i) |
+| Life insurance payout | 194DA | 393(1) Sl. No. 8(i) |
+| Lottery ticket commission | 194G | 393(3) Sl. No. 4 |
+| Commission or brokerage | 194H | 393(1) Sl. No. 1(ii) |
+| Rent by businesses | 194-I | 393(1) Sl. No. 2(ii) |
+| Property purchase | 194-IA | 393(1) Sl. No. 3(i) |
+| Rent by individuals | 194-IB | 393(1) Sl. No. 2(i) |
+| Joint development agreement | 194-IC | 393(1) Sl. No. 3(ii) |
+| Professional and technical fees | 194J | 393(1) Sl. No. 6(iii) |
+| Mutual fund income | 194K | 393(1) Sl. No. 4(i) |
+| Compulsory acquisition | 194LA | 393(1) Sl. No. 3(iii) |
+| Payments by individuals above 50 lakh | 194M | 393(1) Sl. No. 6(ii) |
+| Cash withdrawals | 194N | 393(3) Sl. No. 5 |
+| E-commerce | 194-O | 393(1) Sl. No. 8(v) |
+| Senior citizens 75+ | 194P | 393(1) Sl. No. 8(iii) |
+| Purchase of goods | 194Q | 393(1) Sl. No. 8(ii) |
+| Business perquisites | 194R | 393(1) Sl. No. 8(iv) |
+| Crypto (VDA) | 194S | 393(1) Sl. No. 8(vi) |
+| Partner remuneration | 194T | 393(3) Sl. No. 7 |
+| Payments to non-residents | 195 | 393(2) Sl. No. 17 |
+| Nil-TDS declaration | 197A | 393(6) |
+| Lower-deduction certificate | 197 | 395(1) |
+| TDS certificates | 203 | 395(4) |
+| TAN | 203A | 397(1) |
+| Higher rate without PAN | 206AA, 206CC | 397(2) |
+| TCS | 206C | 394 |
+| Assessee in default | 201 | 398 |
+
+Every row above was matched against the Act text. Where a 1961 section split across rows, the main row is shown.
+
+## Part 11: Worked examples
+
+### A salaried person with FDs
+
+Ananya earns 14 lakh salary in the new regime. Her bank pays 70,000 FD interest in tax year 2026-27.
+
+- **Salary TDS:** after the 75,000 standard deduction, taxable salary is 13,25,000. Slab tax is 0 up to 4 lakh, 20,000 on 4 to 8 lakh (5%), 40,000 on 8 to 12 lakh (10%), and 18,750 on the 1,25,000 above 12 lakh (15%), giving 78,750. With 4% cess, salary TDS for the year is **81,900**, spread over 12 months.
+- **Bank TDS:** interest of 70,000 crosses the 50,000 threshold, so the bank deducts 10%, or **7,000**.
+- **Final tax on the return:** total taxable income is 13,95,000 (13,25,000 + 70,000). The extra 70,000 sits in the 15% slab, adding 10,500 of slab tax plus 420 cess, or **10,920** of extra tax.
+- **Balance due:** the bank deducted 7,000, leaving **3,920** still payable when she files (below the 10,000 advance tax threshold, so no advance tax interest applies). If she tells her employer about the FD interest in January, salary TDS absorbs the 3,920 cleanly.
+
+<Chart
+  spec={{
+    type: "bar",
+    title: "Common resident TDS rates under section 393(1) for tax year 2026-27 (%)",
+    xLabel: "Payment type",
+    yLabel: "TDS rate, %",
+    data: [
+      { x: "Goods / E-com", y: 0.1 },
+      { x: "Property / Crypto", y: 1.0 },
+      { x: "Rent (ind) / Tech", y: 2.0 },
+      { x: "Bank FD / Div / Prof", y: 10.0 },
+      { x: "No valid PAN", y: 20.0 }
+    ]
+  }}
+/>
+
+### A freelance designer billing both Indian and overseas clients
+
+Vikram is a resident freelance designer in Mumbai who bills 30,00,000 to Indian companies and 18,00,000 to US clients in tax year 2026-27. He opts for presumptive tax under section 58.
+
+- **Indian clients:** each company paying him more than 50,000 deducts **10% TDS** under section 393(1) Sl. No. 6(iii) (3,00,000 total TDS).
+- **US clients:** no Indian TDS applies because the payers are overseas entities paying for exported services.
+- **Cash-flow reality:** under section 58 (50% presumptive profit if eligible as a specified profession), his taxable profit is 24,00,000 and his new-regime tax with cess is **3,12,000**. The 3,00,000 already deducted by Indian clients covers almost his entire tax bill, leaving just 12,000 to pay by 15 March as advance tax. Had he been in a lower-margin business under section 58 Sl. No. 1 (6% digital profit = 2.88 lakh taxable profit, nil tax), that 3,00,000 TDS would sit with the government until his return is processed — a strong reason to apply for a lower-deduction certificate under section 395(1).
+
+### A landlord with two tenants
+
+Deepa owns two flats in Hyderabad. Flat A is rented to a salaried tenant at 55,000 a month. Flat B is rented to an IT company as a corporate guesthouse at 60,000 a month.
+
+- **Flat A (individual tenant, row 2(i)):** rent exceeds 50,000 a month, so the tenant deducts **2%** of the full year's rent (13,200 on 6,60,000) once in March 2027 and deposits it using Form 141 without a TAN.
+- **Flat B (company tenant, row 2(ii)):** rent exceeds 50,000 a month, so the company deducts **10%** every month (6,000 a month, or 72,000 for the year) and issues Form 131 quarterly.
+- **Filing check:** Deepa reports gross rent of 13,80,000 across both flats under sections 20 to 22, takes the 30% standard deduction and any loan interest, and claims total TDS credit of 85,200 from Form 168.
+
+### Common TDS mistakes that hold up refunds
+
+1. **Treating TDS as final tax.** Bank TDS is 10%, not your slab rate. If you are in the 30% bracket, you still owe 20% plus cess on FD interest and dividends.
+2. **Reporting net-of-TDS income.** Reporting 63,000 of FD interest instead of 70,000 causes an instant mismatch against Form 168.
+3. **Forgetting to declare previous-employer salary after a job change.** Both employers give you the 4 lakh nil slab, 75,000 standard deduction and lower brackets, leaving you with a huge tax bill and advance-tax interest in July.
+4. **Assuming an NRI property purchase uses 1% TDS.** Buying from a non-resident falls under section 393(2) Sl. No. 17, never 1%. Deducting 1% makes the buyer an assessee in default under section 398 for the shortfall.
+5. **Letting PAN become inoperative.** Under the 1961 Act rules, an unlinked PAN led to 20% TDS across banks and registrars and held up refunds until it was made operative again. Assume the same and link it early.
+6. **Ignoring the 15-day response window on a defective return.** If TDS credits claimed do not match schedules, respond promptly on the portal.
+
+<ToolLink app="money" tool="income-tax" />
+
+### A retired couple
+
+Ramesh (66) and Lata (63) each earn 3 lakh of FD interest and nothing else.
+
+- Threshold for seniors is 1,00,000 per bank, so each bank deducts 10% on interest above that per bank.
+- Each spouse's total income of 3 lakh is below the new-regime 4 lakh nil slab, so final tax is nil.
+- Each files Form 121 (the senior version of the declaration) with every bank in April. TDS drops to nil.
+
+### A family buying a flat from an NRI
+
+The Mehtas buy a 1.2 crore Pune flat from an NRI seller in November 2026.
+
+- Section 393(2) Sl. No. 17 applies, not 3(i). TDS is at the rates in force on the seller's chargeable gain, not 1% of the price. On a long-term gain that is 12.5% plus surcharge and cess on the gain, if the seller gets a section 395 certificate or determination; without one, many buyers deduct on the full price to be safe.
+- From 1 October 2026 the Mehtas no longer need a TAN for this.
+- The seller should apply under section 395(1) before the deal so the buyer deducts only on the real gain.
+
+## Part 12: India compared with the US and UK
+
+| | India | United States | United Kingdom |
+| --- | --- | --- | --- |
+| Salary withholding | Employer deducts monthly under section 392 at the average rate | Employer withholds from Form W-4 data; you file a return to settle | PAYE: employer deducts using a tax code; most employees never file |
+| Interest withholding | Banks deduct 10% above thresholds | No withholding for most residents; banks issue Form 1099-INT | No deduction since 2016; savings allowance applies |
+| Dividend withholding | 10% above 10,000 a company | No withholding for residents (backup withholding 24% if TIN missing) | No withholding |
+| Withholding on property purchase | 1% by every buyer from 50 lakh | FIRPTA 15% only when the seller is foreign | None |
+| Withholding on freelance fees | 10% above 50,000 | Usually none (Form 1099-NEC instead) | None for most self-employed (CIS for construction) |
+| Penalty for no tax ID | 20% minimum TDS | 24% backup withholding | Emergency tax code |
+
+India withholds on many more payment types than the US or UK. The trade-off is clear: the government sees almost every rupee early through Form 168, and taxpayers carry the work of reconciling credits and waiting for refunds. The UK system is the opposite: PAYE settles most people's tax at source so they never file.
+
+## Part 13: A yearly TDS routine
+
+1. **April.** Choose your regime with your employer. File Form 121 with banks and fund houses if your tax will be nil. Check PAN-Aadhaar link.
+2. **Every quarter.** Glance at Form 168 for missing credits.
+3. **Before 15 March.** If TDS will not cover your tax, pay advance tax. See [advance tax for tax year 2026-27](/blog/advance-tax-tax-year-2026-27/).
+4. **June.** Collect Form 130 and Forms 131 to 133.
+5. **July.** Reconcile, then file. Claim every credit, including TCS.
+
+## Related guides in this hub
+
+- [AIS, Form 168 and 26AS reconciliation](/blog/ais-form-168-26as-reconciliation/)
+- [Form 121 (15G and 15H) and lower TDS certificates](/blog/form-121-15g-15h-lower-tds-guide/)
+- [TCS on LRS remittances and overseas tours](/blog/tcs-on-lrs-tax-year-2026-27/)
+- [TDS on NRI income: NRO interest, rent and property](/blog/tds-on-nri-income-nro-rent/)
+- [NRE and NRO interest tax for NRIs](/blog/nre-nro-interest-tax-for-nris/)
+- [House property and rental income tax](/blog/house-property-income-tax/)
+- [EPF withdrawal tax](/blog/epf-withdrawal-tax/)
+- [Dividend tax in India](/blog/dividend-tax-india/)
+- [Crypto tax in India](/blog/crypto-tax-india-vda-30-percent/)
+- [Freelancer tax under section 58](/blog/freelancer-tax-presumptive-section-58/)
+
+## Sources and how we checked
+
+- Income-tax Act 2025 as published in the Gazette (Act No. 30 of 2025): sections 392, 393(1) to (11) with all three tables, 394, 395, 397 and 398, read line by line.
+- Finance Bill 2026 memorandum: TCS rationalisation (clause 73), motor accident interest (clause 72), electronic lower-deduction applications (clause 74), TAN relief for buyers from NRIs (clause 75), depository declarations (clause 72), supply of manpower (clause 78), and the prosecution changes.
+- Form Mapping Guide on the e-filing portal for the new form numbers, and the Form 130 FAQ.
+- HMRC PAYE guidance and the IRS withholding estimator for the comparison.
+
+Last checked on 11 December 2026. The rates in force for interest and winnings come from each year's Finance Act. Check your payer's statement before you rely on a figure.
