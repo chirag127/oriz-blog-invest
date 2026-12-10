@@ -1,0 +1,180 @@
+---
+title: "EPF withdrawal tax rules in India for tax year 2026-27: the 5-year rule, 10% TDS and the 2.5 lakh interest cap"
+description: "When Employees' Provident Fund withdrawals are tax-free and when they are taxed under Schedule XI and section 392(7) of the Income-tax Act 2025: continuous service across employers, 10% TDS above 50,000, Form 121 (formerly 15G/15H) and taxable interest above 2.5 lakh."
+slug: epf-withdrawal-tax
+hub: tax
+category: income-tax
+subcategory: salary-and-perquisites
+tags:
+  - epf
+  - provident-fund
+  - epf-withdrawal
+  - section-392
+  - schedule-xi
+  - tds
+  - salaried
+  - retirement
+type: supporting
+tldr: "Withdrawing your Employees' Provident Fund (EPF) after five years of continuous service is fully tax-free under Schedule XI, Part A, paragraph 8 of the Income-tax Act 2025, and service with earlier employers counts if you transferred the balance. Withdrawing before five years makes the payout taxable and triggers 10% TDS under section 392(7) if the amount is 50,000 or more (or higher rate without a valid PAN). Separately, interest earned on your own EPF contributions above 2.5 lakh a year (5 lakh where there is no employer contribution) is taxed every year."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://egazette.gov.in/WriteReadData/2025/265620.pdf
+  - https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf
+  - https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Guide%20to%20IT%20Act%202025%20forms.pdf
+  - https://www.epfindia.gov.in/site_en/FAQ.php
+  - https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions
+migratedFrom:
+  - src/content/library/money-finance/retirement/retirement-building/01-epf-withdrawal-rules-and-taxes.md
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+Employees' Provident Fund (EPF) is one of the few Indian savings vehicles that remains tax-exempt at contribution, accumulation and withdrawal for most salaried workers. That tax-free status breaks in three specific situations: withdrawing before five years of continuous service, contributing more than 2.5 lakh a year yourself, or receiving employer retirement contributions above 7.5 lakh a year.
+
+This post covers the tax side of EPF under the Income-tax Act 2025 and pairs with the [Income tax in India for tax year 2026-27 pillar guide](/blog/income-tax-india-2026-27-guide/).
+
+## What actually sits inside an EPF balance
+
+When you look at your EPFO passbook, the balance has four distinct tax components. Knowing them matters if you withdraw early, because each slice is taxed differently.
+
+| Component | Taxed if withdrawn after 5 continuous years? | Taxed if withdrawn before 5 continuous years? |
+| --- | --- | --- |
+| Employer's contribution (up to statutory and 7.5 lakh cap) | Exempt | Taxed as **salary** |
+| Interest on employer's contribution | Exempt | Taxed as **salary** |
+| Your own contribution (claimed under section 123 / old 80C) | Exempt | Taxed as **salary** (reverses the old-regime deduction you claimed) |
+| Your own contribution (not claimed as a deduction, e.g., new regime) | Exempt | Not taxed again |
+| Interest on your own contribution | Exempt (subject to the 2.5 lakh annual contribution cap) | Taxed as **income from other sources** |
+
+## The 5-year continuous service rule (Schedule XI, Part A)
+
+Under **Schedule XI, Part A, paragraph 8(1)** of the Income-tax Act 2025 (formerly Rule 8 of Part A of the Fourth Schedule to the 1961 Act), the accumulated balance due and payable to an employee is excluded from total income if any of four conditions holds:
+
+1. **Five years or more of continuous service.** You worked continuously for at least five years (not necessarily at one company).
+2. **Termination beyond your control.** Even with less than five years of service, withdrawal is tax-free if employment ended due to your **ill-health**, the **contraction or closure of the employer's business**, or another **cause beyond your control** (such as a layoff or retrenchment).
+3. **Transfer to a new employer's recognised PF.** Moving the balance to your new employer's EPF account via UAN is not a taxable withdrawal.
+4. **Transfer to NPS.** Moving the entire balance to a notified pension scheme under section 124 (NPS Tier-I) is exempt.
+
+### How job changes affect the 5-year clock
+
+Schedule XI, Part A, paragraph 8(2) states clearly that when your balance includes funds **transferred from a previous employer's recognised provident fund**, the continuous service period includes the years served with those earlier employers.
+
+```mermaid
+flowchart TD
+  A[Requesting EPF withdrawal] --> B{5+ years continuous service including transferred PF accounts?}
+  B -- Yes --> C[Exempt from tax, no TDS]
+  B -- No --> D{Ended due to ill-health, business closure, or cause beyond control?}
+  D -- Yes --> C
+  D -- No --> E{Withdrawal amount 50,000 or more?}
+  E -- No --> F[No TDS deducted, but still taxable in ITR]
+  E -- Yes --> G{Valid PAN linked and Form 121 / 15G-15H submitted?}
+  G -- Form 121 accepted --> F
+  G -- Valid PAN, no Form 121 --> H[10% TDS under section 392-7]
+  G -- No valid PAN --> I[TDS at 20% under section 397-2]
+```
+
+<Callout type="warning" title="Always transfer old PF balances instead of leaving them unlinked">
+Suppose you worked three years at Company A and three years at Company B under the same UAN, but never submitted an online PF transfer (Form 13 on the EPFO portal) from Company A to Company B. If you withdraw Company B's balance alone, EPFO sees only three years of service on that Member ID and deducts 10% TDS. Transfer first, then withdraw.
+</Callout>
+
+## TDS on early EPF withdrawal: section 392(7)
+
+Under **section 392(7)** of the Income-tax Act 2025 (formerly section 192A of the 1961 Act), the EPFO trustees must deduct tax at source when paying a taxable accumulated balance if the aggregate payment is **50,000 or more**.
+
+| Situation | TDS rate |
+| --- | --- |
+| Taxable withdrawal below 50,000 | Nil TDS (still reportable in your return) |
+| Taxable withdrawal of 50,000 or more, valid PAN furnished | **10%** under section 392(7) |
+| Taxable withdrawal of 50,000 or more, valid Form 121 (formerly 15G/15H) furnished | Nil TDS (eligible if estimated total tax for the year is nil) |
+| Taxable withdrawal of 50,000 or more, PAN not furnished or inoperative | **20%** (section 397(2)(b)(i): the higher of the specified rate, the rates in force, or 20%) |
+
+Under the official Form Mapping Guide for the 2025 Act, **Form 121** replaces Forms 15G and 15H for declarations under section 393(6), which explicitly covers accumulated PF balances paid under section 392(7). See [Form 121 (15G/15H) and lower TDS certificates](/blog/form-121-15g-15h-lower-tds-guide/).
+
+### Worked example: withdrawing after 3 years vs transferring
+
+Meera works at her first job for 3.5 years, leaves for a break and withdraws her entire EPF balance of 4,20,000:
+
+- Employer contribution: 1,70,000
+- Interest on employer contribution: 35,000
+- Employee contribution (she used the old regime and claimed 80C/123): 1,70,000
+- Interest on employee contribution: 45,000
+
+Because she has under 5 years of service and resigned voluntarily, the whole 4,20,000 is taxable:
+
+- EPFO deducts **10% TDS** (42,000) under section 392(7) and pays her 3,78,000.
+- Under Schedule XI, Part A, paragraph 9, her tax on the withdrawn employer contribution, employer interest and previously deducted employee contribution is recomputed as if the fund were unrecognised across the years concerned, while interest on her own contribution (45,000) is taxed as income from other sources.
+- If Meera had waited or transferred the account to her next employer and completed 1.5 more years, her tax would have been **zero**.
+
+## The 2.5 lakh annual contribution cap on tax-free interest
+
+Even if you never withdraw early, a separate annual tax rule applies to high savers. It was introduced by the Finance Act 2021. We have not yet matched its exact location in the 2025 Act, so read the figures below as likely, not confirmed:
+
+- Interest earned on your **own** EPF and Voluntary Provident Fund (VPF) contributions exceeding **2,50,000 in a tax year** is taxable every year at your slab rate.
+- If your employer makes **no contribution** to the provident fund (for example, certain government GPF accounts), the tax-free contribution ceiling is **5,00,000** a year.
+- EPFO splits your account into two ledgers internally: a non-taxable contribution account and a taxable contribution account. Interest on the taxable ledger should show up in your Form 168 (AIS). Report it as income from other sources even if no TDS was deducted.
+
+<Chart
+  spec={{
+    type: "bar",
+    title: "Share of annual EPF+VPF employee contribution whose interest is taxable",
+    xLabel: "Annual employee EPF + VPF contribution, lakh",
+    yLabel: "Excess contribution earning taxable interest, lakh",
+    data: [
+      { x: 1.5, y: 0 },
+      { x: 2.5, y: 0 },
+      { x: 3.5, y: 1.0 },
+      { x: 5.0, y: 2.5 },
+      { x: 7.5, y: 5.0 }
+    ]
+  }}
+/>
+
+## The 7.5 lakh cap on employer retirement contributions
+
+If your **employer's** combined contributions to EPF, NPS and an approved superannuation fund exceed **7,50,000** in a tax year:
+
+- The excess above 7,50,000 is taxed as a salary **perquisite** in your hands in that year, in both the old and new regimes.
+- The annual interest, dividend or accretion earned on that excess contribution is also taxed as a perquisite every year.
+- Your employer calculates this perquisite and includes it in your **Form 130** (formerly Form 16).
+
+## Interest earned after you stop working
+
+EPF does not stay tax-free forever if you leave employment and keep the money parked indefinitely. Courts and tax tribunals have consistently held that interest credited **after cessation of employment** (when no employer-employee relationship exists) is taxable as income from other sources, even if you completed five years of service. If you retire or move abroad permanently, withdraw or transfer promptly rather than leaving the balance dormant for years.
+
+## Partial withdrawals (advances)
+
+EPFO allows partial advances for medical treatment, buying or building a home, marriage, education or temporary unemployment. Partial advances taken strictly within EPFO scheme rules are generally treated as advances rather than taxable withdrawals. However, if a full final settlement is claimed before five years of continuous service, the tax rules above apply.
+
+## India compared with the US and UK
+
+| Feature | India EPF (2026-27) | United States 401(k) | United Kingdom workplace pension |
+| --- | --- | --- | --- |
+| Tax on early withdrawal | Full reversal of exemption + 10% TDS if under 5 years of service | Ordinary income tax plus a **10% early distribution penalty** before age 59.5 (with statutory exceptions) | Generally locked until age 55 (rising to 57 from April 2028); unauthorised withdrawals face up to 55% tax charge |
+| Tax at normal retirement | Completely exempt (within annual caps) | Traditional 401(k) withdrawals taxed at ordinary income slabs; Roth 401(k) tax-free | First 25% lump sum tax-free (capped at 268,275 pounds); remainder taxed at slab |
+| Annual contribution limit | 2.5 lakh employee cap for tax-free interest; 7.5 lakh combined employer cap | 24,500 dollars employee limit (check IRS annual updates) | 60,000 pounds annual allowance |
+
+India's five-year rule is far more flexible than the UK or US age-based locks, which is why people accidentally trigger tax by treating EPF like a short-term savings account between jobs.
+
+<ToolLink app="money" tool="income-tax" />
+
+## Checklist before touching your EPF
+
+1. Check total service across all Member IDs in your UAN passbook.
+2. Submit online transfer requests from every old Member ID into your current Member ID before applying for a final withdrawal.
+3. Verify your PAN is linked and operative in the EPFO KYC section; an unlinked PAN causes steep TDS.
+4. If withdrawing early with total income below the tax threshold, submit Form 121 (15G/15H) with the claim.
+5. Check Form 168 (AIS) the next April for any TDS on taxable VPF interest above the 2.5 lakh contribution cap.
+
+## Sources and how we checked
+
+- Income-tax Act 2025 (Gazette Act No. 30 of 2025): section 392(7), section 393(6) Table, section 397(2), and Schedule XI, Part A, paragraphs 8 and 9.
+- Form Mapping Guide (`Guide to IT Act 2025 forms.pdf`): Form 121 mapping for section 393(6) declarations.
+- EPFO official FAQ (`epfindia.gov.in`) on transfers, UAN and withdrawals.
+- IRS retirement early-distribution exception rules (`irs.gov`).
+
+Last checked on 11 December 2026. Check your EPFO passbook and Form 130 before filing.

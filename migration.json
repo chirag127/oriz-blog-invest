@@ -3,9 +3,9 @@
   "generated": "2026-12-11",
   "scope": "Every old item that belongs to the tax hub, from oriz-site src/content/library, oriz-site content/blog and personal-finance-encyclopedia legacy. Old repos were read only; nothing was deleted.",
   "counts": {
-    "merged": 22,
-    "pending": 28,
-    "migrated": 4,
+    "merged": 27,
+    "pending": 17,
+    "migrated": 10,
     "total": 54
   },
   "items": [
@@ -110,8 +110,8 @@
       "old_path": "src/content/library/business/small-business/business-compliance/01-freelance-income-tax-44ada-presumptive-gst.md",
       "old_url_guess": "https://oriz.in/business/small-business/freelance-income-tax-44ada-presumptive-gst/",
       "new_slug": "freelancer-tax-presumptive-section-58",
-      "status": "pending",
-      "note": "Planned; presumptive schemes now section 58 (5% cash limit). Business hub owns registration."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
@@ -142,32 +142,32 @@
       "old_path": "src/content/library/money-finance/investing/portfolio-management/03-dividend-income-taxation-slab-tds.md",
       "old_url_guess": "https://oriz.in/money-finance/investing/dividend-income-taxation-slab-tds/",
       "new_slug": "dividend-tax-india",
-      "status": "pending",
-      "note": "Tax-owned topic (income-tax/other-income-gifts-clubbing); pillar has a short dividend section."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
       "old_path": "src/content/library/money-finance/real-estate/property-decisions/04-rental-income-tax-house-property-arithmetic.md",
       "old_url_guess": "https://oriz.in/money-finance/real-estate/rental-income-tax-house-property-arithmetic/",
       "new_slug": "house-property-income-tax",
-      "status": "pending",
-      "note": "Planned for income-tax/house-property; pillar covers the home-loan rules by regime."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
       "old_path": "src/content/library/money-finance/retirement/retirement-building/01-epf-withdrawal-rules-and-taxes.md",
       "old_url_guess": "https://oriz.in/money-finance/retirement/epf-withdrawal-rules-and-taxes/",
       "new_slug": "epf-withdrawal-tax",
-      "status": "pending",
-      "note": "Tax side planned for income-tax/salary-and-perquisites; product side is the invest hub."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
       "old_path": "src/content/library/money-finance/retirement/retirement-building/06-vrs-and-gratuity-tax-treatment.md",
       "old_url_guess": "https://oriz.in/money-finance/retirement/vrs-and-gratuity-tax-treatment/",
       "new_slug": "vrs-gratuity-leave-encashment-tax",
-      "status": "pending",
-      "note": "Planned for income-tax/salary-and-perquisites."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "oriz-site",
@@ -270,8 +270,8 @@
       "old_path": "content/blog/p2p-lending-india/part-5-tax-implications.mdx",
       "old_url_guess": "https://oriz.in/blog/p2p-lending-india/part-5-tax-implications/",
       "new_slug": "p2p-lending-interest-tax",
-      "status": "pending",
-      "note": "Tax of P2P interest; main series belongs to the invest hub."
+      "status": "migrated",
+      "note": "Rewritten for the Income-tax Act 2025 and tax year 2026-27."
     },
     {
       "old_repo": "personal-finance-encyclopedia",
@@ -302,8 +302,8 @@
       "old_path": "legacy/rupee-realism/articles/dividend-income-taxation-slab-tds.md",
       "old_url_guess": null,
       "new_slug": "dividend-tax-india",
-      "status": "pending",
-      "note": "Duplicate of the oriz-site library article dividend-income-taxation-slab-tds; follows its status."
+      "status": "merged",
+      "note": "Duplicate of the oriz-site twin; follows its status."
     },
     {
       "old_repo": "personal-finance-encyclopedia",
@@ -318,8 +318,8 @@
       "old_path": "legacy/rupee-realism/articles/epf-withdrawal-rules-and-taxes.md",
       "old_url_guess": null,
       "new_slug": "epf-withdrawal-tax",
-      "status": "pending",
-      "note": "Duplicate of the oriz-site library article epf-withdrawal-rules-and-taxes; follows its status."
+      "status": "merged",
+      "note": "Duplicate of the oriz-site twin; follows its status."
     },
     {
       "old_repo": "personal-finance-encyclopedia",
@@ -334,8 +334,8 @@
       "old_path": "legacy/rupee-realism/articles/freelance-income-tax-44ada-presumptive-gst.md",
       "old_url_guess": null,
       "new_slug": "freelancer-tax-presumptive-section-58",
-      "status": "pending",
-      "note": "Duplicate of the oriz-site library article freelance-income-tax-44ada-presumptive-gst; follows its status."
+      "status": "merged",
+      "note": "Duplicate of the oriz-site twin; follows its status."
     },
     {
       "old_repo": "personal-finance-encyclopedia",
@@ -390,8 +390,8 @@
       "old_path": "legacy/rupee-realism/articles/rental-income-tax-house-property-arithmetic.md",
       "old_url_guess": null,
       "new_slug": "house-property-income-tax",
-      "status": "pending",
-      "note": "Duplicate of the oriz-site library article rental-income-tax-house-property-arithmetic; follows its status."
+      "status": "merged",
+      "note": "Duplicate of the oriz-site twin; follows its status."
     },
     {
       "old_repo": "personal-finance-encyclopedia",
@@ -430,8 +430,8 @@
       "old_path": "legacy/rupee-realism/articles/vrs-and-gratuity-tax-treatment.md",
       "old_url_guess": null,
       "new_slug": "vrs-gratuity-leave-encashment-tax",
-      "status": "pending",
-      "note": "Duplicate of the oriz-site library article vrs-and-gratuity-tax-treatment; follows its status."
+      "status": "merged",
+      "note": "Duplicate of the oriz-site twin; follows its status."
     },
     {
       "old_repo": "personal-finance-encyclopedia",

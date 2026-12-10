@@ -1,0 +1,221 @@
+---
+title: "House property and rental income tax in India for tax year 2026-27: sections 20 to 22, home loans and co-owners"
+description: "How rental and self-occupied house property income is computed under sections 20, 21 and 22 of the Income-tax Act 2025: municipal tax, the 30% standard deduction, home loan interest caps in both regimes, pre-construction interest, joint owners and tenant TDS."
+slug: house-property-income-tax
+hub: tax
+category: income-tax
+subcategory: house-property
+tags:
+  - house-property
+  - rental-income
+  - home-loan
+  - section-20
+  - section-22
+  - new-regime
+  - old-regime
+  - co-owners
+  - tds-on-rent
+type: supporting
+tldr: "Rental income is taxed under Income from house property (sections 20 to 22 of the Income-tax Act 2025). Subtract municipal taxes paid, then take a flat 30% standard deduction on net annual value, then deduct home loan interest. You can treat up to two houses as self-occupied with nil annual value. Under the new regime (section 202), self-occupied home loan interest is not deductible, and a let-out property loss cannot offset salary or carry forward. Under the old regime, self-occupied interest is capped at 2 lakh and house-property loss offsets other income up to 2 lakh a year."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://egazette.gov.in/WriteReadData/2025/265620.pdf
+  - https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf
+  - https://www.indiabudget.gov.in/doc/memo.pdf
+  - https://www.incometaxindia.gov.in/documents/d/guest/faqs-budget-2026-updated
+  - https://www.gov.uk/renting-out-a-property/paying-tax
+  - https://www.irs.gov/businesses/small-businesses-self-employed/tips-on-rental-real-estate-income-deductions-and-recordkeeping
+migratedFrom:
+  - src/content/library/money-finance/real-estate/property-decisions/04-rental-income-tax-house-property-arithmetic.md
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+Rent from a flat or house does not land straight on your taxable income. The Income-tax Act 2025 runs it through a fixed formula under **sections 20, 21 and 22** (which replace sections 22, 23 and 24 of the 1961 Act). The same sections also decide what happens to your home loan interest.
+
+This guide is a supporting deep dive to the [Income tax in India for tax year 2026-27 pillar guide](/blog/income-tax-india-2026-27-guide/). It walks through the exact arithmetic for self-occupied and let-out homes, shows where the new and old regimes split sharply, and flags the landlord mistakes that trigger notices.
+
+## The three categories of house property
+
+Section 21 of the 2025 Act puts every residential property you own into one of three buckets.
+
+| Bucket | Annual value under section 21 | Home loan interest (old regime) | Home loan interest (new regime) |
+| --- | --- | --- | --- |
+| Self-occupied (up to two houses) | Nil under section 21(6) and 21(7) | Up to 2,00,000 combined across both houses (or 30,000 in specified cases) | Not allowed |
+| Actually let out | Higher of reasonable expected rent or actual rent received or receivable | Full interest deductible against rent; loss up to 2,00,000 offsets other income | Deductible up to net annual value only; loss cannot offset salary or carry forward |
+| Third or later vacant house (deemed let out) | Reasonable expected market rent | Same as let-out property | Same as let-out property |
+
+Section 21(6) and 21(7) of the 2025 Act allow an owner to declare **up to two houses** as self-occupied with nil annual value, whether the owner lives in them or cannot occupy them for any reason. If you own three vacant homes, the third one is taxed on notional market rent even though no tenant lives there.
+
+## Step-by-step computation for a let-out property
+
+The formula in sections 21 and 22 follows four strict steps. You cannot skip a step or claim actual repair bills instead of the flat 30% deduction.
+
+```mermaid
+flowchart TD
+  A[Gross Annual Value: higher of expected rent or actual rent] --> B[Less: Municipal taxes actually paid by the owner]
+  B --> C[Net Annual Value, NAV]
+  C --> D[Less: 30% flat standard deduction under section 22-1-a]
+  D --> E[Less: Home loan interest under section 22-1-b and 22-1-c]
+  E --> F[Income or Loss from House Property]
+```
+
+### Step 1: Gross Annual Value (GAV)
+
+For a genuinely rented property, start with the annual rent received or receivable. If the flat stayed vacant for part of the year and the actual rent falls below expected rent purely because of vacancy, section 21 allows using the actual rent received.
+
+### Step 2: Municipal taxes paid
+
+Subtract property tax, water tax or sewerage tax paid to the local municipality during the tax year. Two rules apply:
+
+- Only taxes **actually paid** during the tax year count, not taxes merely billed.
+- Only taxes paid **by the owner** count. If the tenant pays municipal tax under the lease, the owner cannot deduct it.
+
+### Step 3: Flat 30% standard deduction under section 22(1)(a)
+
+Subtract **30% of Net Annual Value**. This deduction is automatic and needs no receipts. It covers repairs, painting, society maintenance, insurance and collection charges. Because it is a flat allowance, you cannot claim extra deductions for brokerage, society charges or actual renovation bills.
+
+### Step 4: Interest on borrowed capital under section 22(1)(b) and (c)
+
+Subtract interest payable on a loan taken to acquire, construct, repair, renew or reconstruct the property.
+
+- **Current-year interest** is claimed on an accrual basis (interest payable for the tax year, even if paid slightly late).
+- **Pre-construction interest** under section 22(1)(c) is the interest accumulated before the tax year in which construction finishes or possession is taken. It is claimed in **five equal yearly instalments** starting from the year of completion.
+
+## Worked example: let-out flat in both regimes
+
+Suppose you own a let-out flat in Pune with a home loan.
+
+- Annual rent received: 4,20,000 (35,000 a month)
+- Municipal tax paid by you: 12,000
+- Home loan interest for tax year 2026-27: 3,80,000
+- Your other taxable income (salary): 18,00,000
+
+| Line item | Old regime | New regime (section 202) |
+| --- | --- | --- |
+| Gross Annual Value | 4,20,000 | 4,20,000 |
+| Less: Municipal tax paid | 12,000 | 12,000 |
+| Net Annual Value (NAV) | 4,08,000 | 4,08,000 |
+| Less: 30% standard deduction (section 22(1)(a)) | 1,22,400 | 1,22,400 |
+| Income before interest | 2,85,600 | 2,85,600 |
+| Less: Home loan interest | 3,80,000 | 3,80,000 (capped at 2,85,600 for set-off) |
+| Computed house property result | Loss of 94,400 | Effectively 0 (loss ignored) |
+| Effect on salary income | Reduces taxable salary by 94,400 | None |
+| Carry forward of unused loss | Not needed here; if loss exceeded 2,00,000, excess carries forward 8 years | Cannot be carried forward |
+
+At the 30% slab plus 4% cess, that 94,400 loss saves 29,453 in tax under the old regime. Under the new regime, it saves zero beyond wiping out the rent itself.
+
+<Callout type="warning" title="Do not buy a leveraged rental flat assuming salary tax relief">
+In the default new regime (section 202), home loan interest on a rented house can only bring that house's taxable income down to zero. Any leftover loss disappears for good. It cannot reduce your salary, and it cannot be carried forward to future years.
+</Callout>
+
+## Self-occupied home loan interest: the 2 lakh and 30,000 caps
+
+Under section 22(2) of the 2025 Act, in the **old regime**, interest on a loan for a self-occupied house (or two self-occupied houses combined under section 22(5)) is capped at **2,00,000**, provided:
+
+1. The loan was taken to acquire or construct the house.
+2. Acquisition or construction is completed within **five years** from the end of the tax year in which the capital was borrowed.
+3. You obtain an interest certificate from the lender under section 22(4).
+
+If the loan is only for repairs or renovation, or if construction takes more than five years, the cap drops to **30,000** under section 22(2)(b).
+
+Principal repayment on a self-occupied home loan is not under section 22. It sits inside the 1,50,000 savings cap under **section 123** (formerly section 80C) in the old regime only, and is reversed if you sell the house within five years of possession.
+
+<Chart
+  spec={{
+    type: "bar",
+    title: "Net taxable income from a let-out flat with 4.2 lakh rent at different loan interest levels (new regime)",
+    xLabel: "Annual loan interest, lakh",
+    yLabel: "Taxable house property income, lakh",
+    data: [
+      { x: 0, y: 2.86 },
+      { x: 1, y: 1.86 },
+      { x: 2, y: 0.86 },
+      { x: 3, y: 0 },
+      { x: 4, y: 0 },
+      { x: 5, y: 0 }
+    ]
+  }}
+/>
+
+Notice the flat line at zero once loan interest crosses 2.86 lakh. In the new regime, extra interest produces no additional tax benefit.
+
+## Joint owners and co-borrowers
+
+Buying a house jointly with a spouse or parent can multiply the deductions in the old regime, but only when **both** legal ownership and loan repayment match.
+
+- Each co-owner must be named on the registered sale deed with a defined ownership share.
+- Each co-owner claiming interest must also be a co-borrower on the loan and actually contribute to the EMIs from their own funds.
+- For a self-occupied home under the old regime, each co-owner gets a separate **2,00,000** interest cap (4,00,000 combined for a couple) and a separate 1,50,000 principal cap under section 123, in proportion to ownership share.
+- For a let-out home, rent, municipal tax and interest are split strictly in the ownership ratio. If the deed does not state shares, equal shares are generally presumed unless payment evidence proves otherwise.
+
+A co-borrower who is not a co-owner gets zero house-property deduction. A co-owner who paid nothing for the house runs into the clubbing rules under section 99 if the spouse funded the entire purchase.
+
+## Arrears of rent and unrealised rent (section 23)
+
+If a tenant pays back old disputed rent or arrears in a later tax year, **section 23** of the 2025 Act taxes that recovery in the year you receive it, even if you no longer own the house. You still receive the **30% flat standard deduction** on the recovered arrears before adding the balance to your income.
+
+## TDS on rent: what landlords and tenants must watch
+
+Two different TDS rules under **section 393** apply to residential rent paid to a resident landlord, covered in full in the [TDS under sections 392 and 393 pillar guide](/blog/tds-under-new-act-section-392-393/):
+
+- **Individual or HUF tenant (not subject to tax audit):** under section 393(1), Table, Sl. No. 2(i) (formerly section 194-IB), if monthly rent exceeds **50,000**, the tenant must deduct **2% TDS** once a year (in the last month of the tax year or last month of tenancy) and deposit it using **Form 141** (formerly Form 26QC) without needing a TAN.
+- **Company or audited business tenant:** under section 393(1), Table, Sl. No. 2(ii) (formerly section 194-I), TDS on building rent is **10%** once monthly rent exceeds **50,000**.
+- **NRI landlord:** if the landlord is a non-resident, the 50,000 monthly threshold does not apply. TDS falls under section 393(2), Table, Sl. No. 17 (formerly section 195), as explained in [TDS on NRI NRO interest and rent](/blog/tds-on-nri-income-nro-rent/).
+
+Landlords should check Form 168 (AIS) before filing. Even when rent is below 50,000 a month and no TDS applies, tenants claiming HRA submit the landlord's PAN to their employer whenever annual rent crosses 1,00,000, and that rent appears in the landlord's AIS.
+
+## GST on residential rent
+
+Residential property rented to an individual for personal residence is **exempt from GST**. Two exceptions exist:
+
+- If a residential flat is rented to a **GST-registered person** (such as a company taking a guesthouse or a GST-registered freelancer taking it in a business name), GST applies under the reverse charge mechanism on the tenant.
+- Commercial property rent attracts **18% GST** once the landlord's aggregate taxable turnover crosses the registration threshold (generally 20 lakh). See the [GST for individuals complete guide](/blog/gst-for-individuals-india-complete-guide/).
+
+## Loss set-off and carry forward (sections 109 and 110)
+
+In the **old regime**:
+
+- Under section 109(1)(b), a net house-property loss can be set off against salary, business income or other heads up to **2,00,000** in the same tax year.
+- Under section 110, any remaining house-property loss carries forward to later tax years (eight years under the 1961 Act rule that section 110 carries over), where it can only be set off against future income from house property.
+- File on time. We have not confirmed from the 2025 Act text whether a late return still keeps the house-property carry forward, so do not rely on it.
+
+In the **new regime** (section 202), neither intra-year set-off against other heads nor carry forward of house-property loss is permitted.
+
+## India compared with the UK and US
+
+| Feature | India (2026-27) | United Kingdom (2026-27) | United States (2026) |
+| --- | --- | --- | --- |
+| Expense deduction on rentals | Flat 30% of NAV; no actual repair bills | Actual allowable expenses (repairs, agency fees, insurance) or 1,000 pound property allowance | Actual expenses plus depreciation over 27.5 years |
+| Mortgage interest on rentals | Full deduction in old regime (2 lakh loss cap against other income); capped at rent in new regime | Not deductible as an expense; instead a flat 20% tax credit on finance costs | Deductible against rental income; passive loss rules cap offset against salary |
+| Mortgage interest on own home | Up to 2 lakh in old regime; nil in new regime | Not deductible | Deductible if itemising (on mortgage principal up to 750,000 dollars) |
+| Notional rent on extra vacant homes | Taxed from the third vacant home onward | No notional rent tax (council tax premiums apply) | No notional rent tax |
+
+India's flat 30% deduction is simpler than the UK or US rules, where landlords must track every plumber bill and depreciation schedule. For a low-maintenance modern flat with no loan, India's 30% deduction is generous. For a heavily mortgaged rental flat, India's new regime is stricter than the US because losses cannot carry forward.
+
+<ToolLink app="money" tool="income-tax" />
+
+<ToolLink app="money" tool="regime-compare" />
+
+## Common mistakes to avoid
+
+- **Deducting society maintenance from rent before the 30% deduction.** Maintenance paid by the owner is already baked into the 30% allowance; only municipal property tax comes off first.
+- **Claiming self-occupied home loan interest in the new regime.** The processing system disallows it automatically under section 270(1).
+- **Ignoring the third vacant flat.** Once you own more than two self-occupied or vacant houses, you must report notional rent for the extra ones.
+- **Missing pre-construction interest.** If you paid EMIs for three years while a flat was under construction, add up that prior-period interest and claim one-fifth each year for five years after possession.
+- **Leaving out rent from AIS.** If your tenant reported your PAN for HRA, match the annual rent in Form 168 before submitting your return.
+
+## Sources and how we checked
+
+- Income-tax Act 2025 (Gazette Act No. 30 of 2025): sections 20, 21, 22, 23, 109, 110, 202 and 393(1) Table Sl. No. 2.
+- Finance Bill 2026 memorandum (`indiabudget.gov.in/doc/memo.pdf`) and Budget 2026 FAQ.
+- Form Mapping Guide (`Guide to IT Act 2025 forms.pdf`): Form 141 replacing Form 26QC.
+- HMRC guidance on renting out a property (`gov.uk`) and IRS rental real estate guidance (`irs.gov`).
+
+Last checked on 11 December 2026. Confirm municipal tax receipts and your lender's interest certificate before filing.

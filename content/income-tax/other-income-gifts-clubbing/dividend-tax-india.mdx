@@ -1,0 +1,149 @@
+---
+title: "Dividend tax in India for tax year 2026-27: slab rates, 10% TDS, the 10,000 threshold and foreign dividends"
+description: "How equity and mutual fund dividends are taxed under the Income-tax Act 2025: slab rates, 15% surcharge cap, 10% TDS above 10,000 under section 393, advance tax relief on lumpy payouts, Form 121 (15G/15H) and claiming credit for foreign dividend withholding."
+slug: dividend-tax-india
+hub: tax
+category: income-tax
+subcategory: other-income-gifts-clubbing
+tags:
+  - dividend-tax
+  - section-393
+  - tds
+  - other-income
+  - surcharge-cap
+  - foreign-dividends
+  - mutual-funds
+type: supporting
+tldr: "Dividends from Indian shares and equity or debt mutual funds (IDCW plans) are taxed at your normal income-tax slab rate as Income from other sources in both the new and old regimes. Surcharge on dividends is capped at 15%. Companies deduct 10% TDS under section 393(1), Table, Sl. No. 7 once dividends paid to a resident individual exceed 10,000 in a tax year (same 10,000 threshold for mutual fund IDCW under Sl. No. 4(i)). No general expense deduction is allowed except limited interest on money borrowed to buy the shares. Foreign dividends are taxed at slab rate in India with treaty credit for tax withheld abroad."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://egazette.gov.in/WriteReadData/2025/265620.pdf
+  - https://www.indiabudget.gov.in/doc/memo.pdf
+  - https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Guide%20to%20IT%20Act%202025%20forms.pdf
+  - https://www.gov.uk/tax-on-dividends
+  - https://www.irs.gov/taxtopics/tc404
+migratedFrom:
+  - src/content/library/money-finance/investing/portfolio-management/03-dividend-income-taxation-slab-tds.md
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+Dividends in India used to be tax-free in the hands of retail investors because companies paid Dividend Distribution Tax. That ended in 2020. Under the Income-tax Act 2025, every rupee of dividend from shares or mutual fund IDCW (Income Distribution cum Capital Withdrawal) plans is taxed directly in your hands at your **slab rate**.
+
+This supporting guide fits under the [Income tax in India for tax year 2026-27 pillar guide](/blog/income-tax-india-2026-27-guide/) and links closely with the [Capital gains tax rate card](/blog/capital-gains-tax-india-2026-27/).
+
+## The rules in one table
+
+| Rule | Resident individual | Non-resident (NRI) |
+| --- | --- | --- |
+| Tax head | Income from other sources (section 92) | Income from other sources |
+| Tax rate | Your normal slab rate (new or old regime) | 20% under domestic law, or lower DTAA rate (often 10% or 15%) with TRC and Form 41 |
+| Surcharge cap | Capped at **15%** (even if total income exceeds 2 crore) | Capped at **15%** |
+| TDS section (2025 Act) | Section 393(1), Table, Sl. No. 7 (shares) and Sl. No. 4(i) (mutual funds) | Section 393(2), Table, Sl. No. 10 / 17 |
+| TDS rate | **10%** (20% without valid PAN) | 20% + surcharge + cess, or lower treaty rate |
+| TDS threshold per company / AMC per tax year | **10,000** (section 393(4), Table, Sl. No. 10(f) for shares; Sl. No. 4(i) for mutual funds) | **Nil** (TDS from the first rupee) |
+| Nil-TDS declaration | **Form 121** (formerly 15G/15H) under section 393(6) | Not eligible; use DTAA documents or lower-TDS certificate |
+
+Note the higher threshold confirmed directly in the Gazette text of the Income-tax Act 2025: for resident individuals receiving dividends by non-cash modes, no TDS applies up to **10,000 per company per tax year** (up from the older 5,000 threshold). Mutual fund IDCW payouts carry the same **10,000** threshold under section 393(1), Table, Sl. No. 4(i).
+
+## Why dividend-heavy portfolios hurt high earners
+
+At the 30% slab (plus 4% cess, or 31.2%, and up to 35.88% with the 15% capped surcharge), dividends are taxed **more than twice as hard** as long-term capital gains on listed equity (12.5% above 1.25 lakh a year).
+
+Compare two investors in the 30% slab holding 20,00,000 in Indian equity funds that return 10% a year, each wanting 1,60,000 of cash flow in tax year 2026-27.
+
+| Strategy | Cash received | Taxable portion | Tax rate (with cess) | Tax paid | Net cash kept |
+| --- | --- | --- | --- | --- | --- |
+| Equity mutual fund IDCW (dividend) | 1,60,000 | 1,60,000 (100% of payout) | 31.2% | 49,920 | 1,10,080 |
+| Growth plan + SWP after 12 months (assume 30% of redemption is gain) | 1,60,000 | 48,000 gain (within 1.25 lakh LTCG exemption) | 0% (or 13% if exemption used up) | 0 (or 6,240) | 1,60,000 (or 1,53,760) |
+
+The IDCW plan hands almost 50,000 to the tax department on the exact same cash flow. For anyone in the 15% to 30% slab, **growth plans plus a Systematic Withdrawal Plan (SWP)** beat IDCW plans on tax almost every time.
+
+<Chart
+  spec={{
+    type: "bar",
+    title: "Effective tax rate on 1 lakh of dividend income by taxable income level (new regime, with cess)",
+    xLabel: "Other taxable income, lakh",
+    yLabel: "Marginal tax on dividend, %",
+    data: [
+      { x: "8L (rebate)", y: 0 },
+      { x: "14L", y: 15.6 },
+      { x: "18L", y: 20.8 },
+      { x: "22L", y: 26.0 },
+      { x: "30L", y: 31.2 },
+      { x: "60L (10% sur)", y: 34.3 },
+      { x: "3Cr (15% cap)", y: 35.9 }
+    ]
+  }}
+/>
+
+Conversely, if your total taxable income **including dividends** stays at or below **12,00,000** in the new regime (section 202), dividends qualify for the **section 156 rebate**, so your effective tax on them is **zero**. A retired parent with 9 lakh of total income pays zero tax on Indian dividends and can submit **Form 121** (formerly 15G/15H) to avoid 10% TDS altogether.
+
+## Expense deductions against dividends
+
+The tax law is narrow on what you can subtract from dividend income:
+
+- You **cannot** deduct demat AMC charges, brokerage, portfolio advisory fees or bank fees.
+- Under section 57 of the 1961 Act, **interest expense** on money borrowed to buy the shares was capped at **20% of the gross dividend income**. We have not confirmed the matching limit in the 2025 Act text, so check section 93 before you claim it.
+
+## Quarterly advance tax relief for unpredictable dividends
+
+Nobody knows in June whether a company will declare a special interim dividend in February. Because of that, the advance tax deferment interest rule (**section 425**, formerly section 234C) gives relief for dividend income:
+
+- You do not pay deferment interest on earlier quarters for a dividend that had not yet been declared.
+- Once the dividend is received or credited, you must pay the tax on it in the **remaining advance tax instalments** of that tax year (or by 31 March if received after 15 March).
+
+See [Advance tax in tax year 2026-27](/blog/advance-tax-tax-year-2026-27/) for the exact quarterly schedule and worked interest numbers.
+
+<Callout type="warning" title="Report gross dividend, not the net credit in your bank">
+If a company declares a 20,000 dividend, it deducts 2,000 TDS and sends 18,000 to your bank account. Your Form 168 (AIS) reports 20,000. If you report 18,000 in your ITR, you under-report income by 2,000 and trigger an automated mismatch intimation. Always report 20,000 and claim the 2,000 TDS credit.
+</Callout>
+
+## Depository-level Form 121 from April 2027
+
+One of the cleanest compliance improvements in the **Finance Bill 2026** memo (amending section 393(6), effective **1 April 2027**) lets investors holding listed shares or mutual fund units in demat form submit a **single nil-TDS declaration to their depository (NSDL or CDSL)** instead of chasing ten separate registrars and companies every April. The depository forwards the declaration to each issuer. Until 1 April 2027, you still file Form 121 separately with each registrar (KFintech, CAMS, MUFG Intime) or company.
+
+## Foreign dividends (US stocks, RSUs, global ETFs)
+
+If you are **Resident and Ordinarily Resident (ROR)** in India and hold US shares or employer RSUs (such as Apple, Microsoft, Alphabet or a US ETF):
+
+1. **Foreign withholding:** under the India-US tax treaty, the US broker withholds **25%** on US dividends once you file Form W-8BEN (30% without it).
+2. **Indian reporting:** convert the gross US dividend into INR using the SBI TT buying rate on the specified date (last day of the month preceding the month in which dividend is due/received) and report it under **Income from other sources** and **Schedule FSI**.
+3. **Foreign Tax Credit:** claim credit for the 25% US tax withheld against the Indian tax payable on that same dividend (capped at the lower of Indian tax or US tax on that income) by filing the foreign tax credit statement before your return.
+4. **Schedule FA:** list the underlying foreign shares and foreign brokerage account in Schedule FA every year.
+
+See [Foreign shares, RSUs and ESPP tax in India](/blog/foreign-shares-rsu-espp-tax-india/) and [Schedule FA and the Black Money Act](/blog/schedule-fa-foreign-assets-black-money-act/).
+
+## India compared with the UK and US
+
+| Feature | India (2026-27) | United Kingdom (2026-27) | United States (2026) |
+| --- | --- | --- | --- |
+| Preferential dividend rate | None — taxed at full slab rate | Lower than salary slabs (with a 500 pound dividend allowance) | **Qualified dividends** taxed at lower 0% / 15% / 20% LTCG rates |
+| Top effective rate on dividends | 31.2% (up to 35.88% with 15% surcharge cap) | Up to 39.35% (additional rate) | 20% + 3.8% NIIT = 23.8% federal (plus state tax) |
+| Tax-free allowance | Nil separate allowance (covered by 12 lakh new-regime rebate) | 500 pound dividend allowance (plus ISA wrapper) | 0% bracket up to 49,450 dollars single / 98,900 dollars married |
+
+India is unusual among major markets in taxing dividends at full ordinary income slabs while taxing long-term share gains at 12.5%. That rate gap is why Indian retail investors generally favour growth funds and buybacks/capital appreciation over high-yield dividend stocks when they sit in higher brackets.
+
+<ToolLink app="money" tool="income-tax" />
+
+## Practical filing checklist for dividends
+
+- Download **Form 168 (AIS)** and your broker's annual dividend statement in June.
+- Check whether every dividend entry matches your bank credits **plus** TDS deducted.
+- Fill the **quarterly dividend breakup** in your ITR schedule (up to 15 Jun, 16 Jun–15 Sep, 16 Sep–15 Dec, 16 Dec–15 Mar, 16 Mar–31 Mar) so the portal does not wrongly charge advance-tax deferment interest under section 425.
+- If your income is below the taxable threshold, submit Form 121 to each registrar in April before record dates.
+
+## Sources and how we checked
+
+- Income-tax Act 2025 (Gazette Act No. 30 of 2025): section 92, section 393(1) Table Sl. Nos. 4(i) and 7, section 393(4) Table Sl. No. 10(f), section 393(6), and section 425.
+- Finance Bill 2026 memorandum (`indiabudget.gov.in/doc/memo.pdf`): depository-level declaration under section 393(6) from 1 April 2027, and the rate schedule that treats dividend income separately for surcharge.
+- Form Mapping Guide (`Guide to IT Act 2025 forms.pdf`): Form 121 replacing Form 15G/15H.
+- HMRC dividend tax guidance (`gov.uk`) and IRS Topic 404 (`irs.gov`).
+
+Last checked on 11 December 2026. Reconcile your AIS dividend total before submitting your ITR.
