@@ -3,9 +3,9 @@
   "generated": "2026-12-11",
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
-    "pending": 67,
-    "merged": 29,
-    "migrated": 22,
+    "pending": 43,
+    "merged": 47,
+    "migrated": 28,
     "other": 0
   },
   "items": [
@@ -533,90 +533,90 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/01-reading-annual-report-first-hour.md",
       "old_url_guess": "https://oriz.in/money-finance/stocks/reading-annual-report-first-hour/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "reading-annual-report-red-flags",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/reading-annual-report-first-hour.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "reading-annual-report-red-flags",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/01-reading-annual-report-first-hour.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/02-screen-and-shortlist-process.md",
       "old_url_guess": "https://oriz.in/money-finance/stocks/screen-and-shortlist-process/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "value-traps-stock-screening-india",
+      "status": "merged",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/screen-and-shortlist-process.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "value-traps-stock-screening-india",
+      "status": "merged",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/02-screen-and-shortlist-process.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/03-value-traps-low-pe-stocks.md",
       "old_url_guess": "https://oriz.in/money-finance/stocks/value-traps-low-pe-stocks/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "value-traps-stock-screening-india",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/value-traps-low-pe-stocks.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "value-traps-stock-screening-india",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/03-value-traps-low-pe-stocks.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/04-promoter-pledging-red-flags.md",
       "old_url_guess": "https://oriz.in/money-finance/stocks/promoter-pledging-red-flags/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "reading-annual-report-red-flags",
+      "status": "merged",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/promoter-pledging-red-flags.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "reading-annual-report-red-flags",
+      "status": "merged",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/04-promoter-pledging-red-flags.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/05-related-party-transaction-detection.md",
       "old_url_guess": "https://oriz.in/money-finance/stocks/related-party-transaction-detection/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "reading-annual-report-red-flags",
+      "status": "merged",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/related-party-transaction-detection.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "reading-annual-report-red-flags",
+      "status": "merged",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/05-related-party-transaction-detection.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/06-demerger-and-bonus-issue-mechanics.md",
       "old_url_guess": "https://oriz.in/money-finance/stocks/demerger-and-bonus-issue-mechanics/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "corporate-actions-bonus-split-demerger-buyback",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/demerger-and-bonus-issue-mechanics.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "corporate-actions-bonus-split-demerger-buyback",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/06-demerger-and-bonus-issue-mechanics.md"
     },
@@ -752,10 +752,10 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/index.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "fno-trading-sebi-loss-study-rules",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); rules and SEBI loss data kept; strategy content dropped per no-strategies rule"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-01-multi-income-developer-stack.mdx",
@@ -768,42 +768,42 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-02-trading-prerequisites-syllabus.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-02-trading-prerequisites-syllabus/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "fno-trading-sebi-loss-study-rules",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); SEBI statistics kept; strategy syllabus dropped"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-03-non-directional-option-strategies.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-03-non-directional-option-strategies/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "fno-trading-sebi-loss-study-rules",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); strategies dropped per no-strategies rule; risk and cost facts kept"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-04-zero-cost-trading-apis-india.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-04-zero-cost-trading-apis-india/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "retail-algo-trading-rules-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); broker names and prices dropped; cost and API rules kept"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-05-coding-vs-managed-platforms.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-05-coding-vs-managed-platforms/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "retail-algo-trading-rules-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); platform names dropped; framework rules kept"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-06-deep-dive-managed-algo-platforms.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-06-deep-dive-managed-algo-platforms/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "retail-algo-trading-rules-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); platform reviews dropped (no product naming)"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-07-turso-edge-db-architecture.mdx",
@@ -816,26 +816,26 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-08-python-paper-trading-engine.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-08-python-paper-trading-engine/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "retail-algo-trading-rules-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/algo-trading-and-apis or tech"
+      "note": "target: invest stocks/algo-trading-and-apis or tech; paper-trading and backtest-bias points kept; code left for a tech hub post"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-09-coding-multi-strategy-bot.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-09-coding-multi-strategy-bot/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "retail-algo-trading-rules-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/algo-trading-and-apis or tech"
+      "note": "target: invest stocks/algo-trading-and-apis or tech; strategy bot code dropped; API safety kept"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-10-risk-management-adjustments.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-10-risk-management-adjustments/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "fno-trading-sebi-loss-study-rules",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); strategy adjustments dropped; risk rules kept"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-11-active-income-freelance-saas.mdx",
@@ -848,26 +848,26 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-13-directional-options-buying-momentum.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-13-directional-options-buying-momentum/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "fno-trading-sebi-loss-study-rules",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); strategies dropped; behaviour and cost facts kept"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-14-futures-trading-arbitrage-mechanics.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-14-futures-trading-arbitrage-mechanics/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "fno-trading-sebi-loss-study-rules",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); strategies dropped; futures mechanics kept"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-15-systematic-equity-mtf-swing-trading.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-15-systematic-equity-mtf-swing-trading/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "stock-market-india-guide",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); MTF risk kept; swing strategy dropped"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-16-compliance-adsense-launch-checklist.mdx",

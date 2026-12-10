@@ -1,0 +1,355 @@
+---
+title: "The Indian stock market explained: the complete guide for 2026"
+description: "How Indian shares are issued, traded, settled and protected: exchanges, depositories, demat and brokers, T+1 settlement, costs and taxes, reading companies, corporate actions, F&O and algo rules, scams and complaints, with global comparisons. Education only."
+slug: stock-market-india-guide
+hub: invest
+category: stocks
+subcategory: demat-brokers-and-protection
+tags: [stocks, demat, brokers, sebi, nse, bse, t-plus-1, annual-report, corporate-actions, fno, investor-protection]
+type: pillar
+tldr: "A share is a slice of ownership in a company. In India you buy it through a SEBI-registered broker, it settles one business day later (T+1) and sits in your demat account at NSDL or CDSL, not with the broker. Costs are small per trade but add up with frequent trading, and Budget 2026 raised STT on futures and options from April 2026. Long-term investors should read annual reports, watch promoter pledging and related-party deals, and understand bonus, split, demerger and buyback mechanics. SEBI's own study found about 91% of individual F&O traders lost money in FY 2024-25, with net losses of about Rs 1.06 lakh crore. Most people are better served by broad index funds, with direct stocks as a smaller, deliberate part."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/
+  - https://investor.sebi.gov.in/
+  - https://www.nseindia.com/
+  - https://www.bseindia.com/
+  - https://nsdl.co.in/
+  - https://www.cdslindia.com/
+  - https://scores.sebi.gov.in/
+  - https://smartodr.in/
+  - https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1759322811695.pdf
+  - https://www.incometaxindia.gov.in/
+  - https://www.sec.gov/
+  - https://www.fca.org.uk/
+---
+
+<Callout type="warning" title="Education only, not investment advice">
+This guide explains how the Indian stock market works and how its rules apply. It does not name or recommend any stock, broker or app, and it gives no buy, sell or trading calls. Market prices in examples are made up. The author, Chirag Singhal, is not a SEBI-registered investment adviser or research analyst. Rules were last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- A **share** is part-ownership of a company. Its price moves with the company's expected future profits and with market mood.
+- You buy through a **SEBI-registered stock broker**. Your shares settle **T+1** (one business day after the trade) into your **demat account** at a depository (NSDL or CDSL). The broker never legally owns them.
+- **Costs** per trade are small (brokerage, STT, exchange and SEBI fees, stamp duty, GST), but they compound for frequent traders. **STT on futures and options rose from 1 April 2026.**
+- **Taxes** for tax year 2026-27: listed equity held 12 months or less is taxed at 20%; above 12 months, 12.5% on gains above Rs 1.25 lakh a year. The Tax hub owns the details.
+- **Reading companies** means reading the annual report: auditor's opinion, cash flow against profit, related-party deals, and promoter pledging.
+- **F&O is not investing.** SEBI's FY 2024-25 study found about **91%** of individual derivatives traders lost money.
+- **Protection:** use only registered intermediaries, pay through validated **@valid** UPI handles, verify on **SEBI Check**, and complain through **SCORES** and **SMART ODR**.
+
+This guide is the hub for the stocks category. Each section links to a deeper post.
+
+## How the market is built
+
+```mermaid
+flowchart LR
+  I[Investor] -- order --> B[SEBI-registered broker]
+  B -- order --> X[Exchange: NSE or BSE]
+  X -- matched trade --> CC[Clearing corporation]
+  CC -- settles cash and shares on T+1 --> D[Depository: NSDL or CDSL]
+  D -- shares credited --> DA[Investor's demat account]
+  SEBI[SEBI] -. regulates .-> B
+  SEBI -. regulates .-> X
+  SEBI -. regulates .-> D
+```
+
+| Body | Job | Why it matters to you |
+| --- | --- | --- |
+| SEBI | Securities regulator | Writes the rules for brokers, listed companies, mutual funds, advisers and research analysts |
+| Stock exchanges (NSE, BSE) | Run the trading systems | Match buy and sell orders; enforce listing rules on companies |
+| Clearing corporations | Guarantee settlement | If the other side defaults, the clearing corporation still settles your trade |
+| Depositories (NSDL, CDSL) | Hold shares electronically | Your shares are in your name here, not on the broker's books |
+| Depository participants (DPs) | Open and service demat accounts | Usually your broker or bank |
+| Brokers | Give you access to the exchange | Must keep client money and securities separate from their own |
+
+Two design facts protect you:
+
+1. **Your shares are held in your own demat account.** If a broker shuts down, the shares stay with the depository in your name. You move them to another DP.
+2. **Client money is ring-fenced.** SEBI rules require brokers to keep client funds separate and to settle client fund balances back to the bank account on a regular cycle. Exchanges also hold an **Investor Protection Fund** for claims against defaulting brokers, within limits.
+
+India's market has grown fast. Demat accounts were reported at about 24.65 crore in November 2026. That growth brought millions of first-time investors, and also a surge of scams and of loss-making derivatives trading.
+
+## Opening an account
+
+1. **KYC once.** PAN, Aadhaar or other address proof, a bank account in your name, and a selfie or in-person verification. KYC is recorded with a KYC registration agency.
+2. **Pick a registered broker.** Check the broker's registration number on the SEBI or exchange website. Some apps are only front-ends; find out which registered broker holds your account.
+3. **Demat and trading accounts.** A demat account holds shares. A trading account places orders. They are usually opened together.
+4. **Nominate.** Since SEBI's January 2025 nomination framework (effective March 2025), you can add up to **10 nominees** with percentage shares on a demat account. Single-holder accounts must nominate or explicitly opt out.
+5. **Turn on safety settings.** Two-factor login, transaction alerts, and the depository's own alerts and e-statements.
+
+### How to evaluate a broker (without relying on ads)
+
+Because all registered brokers route orders to the same NSE and BSE order books, choose on operational hygiene and total cost rather than promotional banners:
+
+| Check | What to look for | Why it matters |
+| --- | --- | --- |
+| **Registration and status** | Active SEBI registration number on sebi.gov.in and exchange member directory | Rules out unregistered apps and clone platforms |
+| **Account maintenance charge (AMC)** | Yearly demat AMC; ask about Basic Services Demat Account (BSDA) eligibility for smaller holdings | BSDA offers nil or capped AMC below SEBI holding thresholds |
+| **Brokerage and DP charges** | Delivery brokerage, intraday/F&O per-order fee, and per-ISIN sell DP charge | Per-sale DP charges hurt investors who sell tiny lots frequently |
+| **Complaint ratio** | Exchange-published active client count and complaints resolved | Shows whether support works when settlement or payout issues arise |
+| **Clean tax reports** | Ready capital-gains P&L statements with grandfathering and corporate-action adjustments | Saves hours during ITR filing |
+| **Validated UPI payment** | Collects funds through a `@valid` handle verifiable on SEBI Check | Confirms money goes directly into a regulated client pool account |
+
+### Understanding market-cap segments and liquidity
+
+Not all listed stocks behave alike. SEBI's market-cap bands (top 100 large-cap, 101 to 250 mid-cap, 251 onward small-cap) reflect sharp differences in liquidity, analyst coverage and crash behaviour:
+
+- **Large caps** trade with tight bid-ask spreads, have deep institutional coverage, and usually recover faster after broad market downturns.
+- **Mid caps and small caps** can grow faster from smaller bases, but during bear markets they can drop 40% to 70% and stay below prior highs for years. Small, thinly traded stocks (micro-caps and SME-board stocks with large minimum lot sizes) also carry sharp liquidity risk: when bad news arrives, sellers line up at lower circuits with no buyers on the other side.
+
+Never commit money needed within five to seven years to direct equities, and never treat a small-cap rally as permanent proof of skill.
+
+<Callout type="tip" title="Check your holdings at the depository, not only in the app">
+Each month, NSDL or CDSL sends a Consolidated Account Statement (CAS) listing your shares and mutual funds. Compare it with your broker app. Any mismatch is a warning sign worth raising at once.
+</Callout>
+
+## How a trade settles
+
+India moved to **T+1 settlement** for all listed shares in January 2023. If you buy on Monday, the shares reach your demat account on Tuesday. If you sell on Monday, the money reaches your broker account on Tuesday. India was one of the first large markets to do this; the US moved to T+1 in May 2024.
+
+When you sell, the depository blocks or debits the shares through an electronic authorisation (EDIS or a pre-signed power of attorney limited to settlement), not through a blanket transfer right.
+
+### Order types, market hours and surveillance safeguards
+
+Indian equity cash markets run a pre-open session from 9:00 AM to 9:15 AM (to discover opening prices without wild gaps), continuous trading from 9:15 AM to 3:30 PM IST on weekdays except exchange holidays, and a short closing session.
+
+Knowing the basic order types prevents avoidable execution errors:
+
+| Order type | How it executes | When it is useful | Main risk |
+| --- | --- | --- | --- |
+| **Limit order** | Executes only at your specified price or better | Almost every retail trade, especially mid-caps and small-caps | Might not fill if the price moves away |
+| **Market order** | Executes immediately at whatever prices sit in the order book | Only on very liquid large-cap stocks during normal hours | Slippage in thin stocks or at market open |
+| **Stop-loss (SL / SL-M)** | Triggers a limit or market order once a trigger price is crossed | Managing downside on active trades | Price can gap past your limit order overnight |
+| **GTT (Good Till Triggered)** | Stored at the broker until a price condition is met | Setting patient buy or exit prices without watching screens | Broker-side trigger; check expiry and corporate-action resets |
+
+Exchanges also operate built-in safety mechanisms that every shareholder should recognise:
+
+- **Price bands and index circuit breakers:** Individual stocks without derivatives have daily upper and lower price bands (such as 2%, 5%, 10% or 20%) to curb sudden spikes or crashes. Index-wide circuit breakers at 10%, 15% and 20% pause the entire market briefly or for the day during extreme moves.
+- **ASM and GSM lists:** SEBI and the exchanges place stocks showing unusual price or volume surges, high concentration or weak fundamentals into Additional Surveillance Measure (ASM) or Graded Surveillance Measure (GSM) stages. These stages raise margin requirements to 100% or restrict trading to trade-to-trade settlement (no intraday netting). Seeing a stock on ASM or GSM is a prompt to investigate why, not a reason to assume a rally will continue.
+- **Trade-to-trade (T2T) segment:** Every buy must be paid for in full and every sell must come from shares already in your demat account.
+
+### How brokerage, taxes and turnover eat returns
+
+For a buy-and-hold investor making a dozen delivery trades a year, Indian transaction costs are tiny. For an active trader turning over the same capital every week, statutory levies alone create a heavy drag.
+
+<Chart
+  type="line"
+  title="Impact of annual trading drag (costs + short-term tax) on Rs 10 lakh at 12% gross return"
+  xKey="year"
+  xLabel="Years"
+  yLabel="Value in Rs lakh"
+  data={[
+    { year: 0, hold: 10.0, active2: 10.0, active4: 10.0 },
+    { year: 5, hold: 17.6, active2: 16.1, active4: 14.7 },
+    { year: 10, hold: 31.1, active2: 25.9, active4: 21.6 },
+    { year: 15, hold: 54.7, active2: 41.8, active4: 31.7 },
+    { year: 20, hold: 96.5, active2: 67.3, active4: 46.6 }
+  ]}
+  series={[
+    { key: "hold", label: "Long-term hold (12% gross before exit LTCG)" },
+    { key: "active2", label: "2% annual drag (10% net)" },
+    { key: "active4", label: "4% annual drag (8% net)" }
+  ]}
+  note="Author's calculation: 10 x (1 + net rate)^years. Illustrates why low turnover compounds faster than frequent churning."
+/>
+
+## What a trade really costs
+
+| Charge | Who sets it | Applies to |
+| --- | --- | --- |
+| Brokerage | Your broker | Many brokers charge zero for delivery trades and a flat fee for intraday and F&O |
+| Securities Transaction Tax (STT) | Government | Every equity trade; higher on F&O since April 2026 |
+| Exchange transaction charges | Exchange | Every trade |
+| SEBI turnover fee | SEBI | Every trade, tiny |
+| Stamp duty | State, collected centrally | On the buy side |
+| GST | Government | On brokerage and exchange charges |
+| DP charge | Depository participant | On each sale from demat |
+
+**Budget 2026 STT change (from 1 April 2026):** STT on futures rose from 0.02% to **0.05%**, and on options to **0.15%** of the premium (and on exercised options). On Rs 1 crore of futures turnover, STT is now Rs 5,000. On Rs 1 lakh of option premium sold, it is Rs 150. For someone trading many times a day, these amounts become a large share of any profit.
+
+## Tax on shares (tax year 2026-27, summary)
+
+| Situation | Tax |
+| --- | --- |
+| Listed shares held 12 months or less | 20% on the gain |
+| Listed shares held more than 12 months | 12.5% on gains above Rs 1.25 lakh a year (all equity together) |
+| Dividends | Added to income and taxed at slab rate; TDS above a threshold |
+| Intraday equity trading | Treated as speculative business income |
+| F&O trading | Treated as non-speculative business income; may need a tax audit |
+| Buybacks from 1 April 2026 | Taxed as capital gains for shareholders (they were taxed as deemed dividends from October 2024 to March 2026); higher effective rates for promoters |
+
+Add surcharge and cess where they apply. The Tax hub has the computation, set-off rules and ITR forms.
+
+## Ways to own Indian equity
+
+| Route | What you control | Typical cost | Fits |
+| --- | --- | --- | --- |
+| Broad index fund or ETF | Only the index choice | Very low | Most long-term investors |
+| Active mutual fund | Choice of manager | Moderate | Investors who trust a manager over long periods |
+| Direct stocks | Every pick and its size | Low trading costs, high time cost | People who will read reports and accept concentration risk |
+| PMS or AIF | Manager's style | High fees, high minimums | Wealthy investors (see [PMS, AIF and SIF compared](/blog/pms-aif-sif-india-compared/)) |
+
+A useful rule many investors follow is **core and satellite**: a broad index fund as the core, and direct stocks as a smaller satellite you are willing to research and to see underperform. The mutual funds pillar explains the core: [Mutual funds in India](/blog/mutual-funds-india-guide/).
+
+## Reading a company
+
+Direct stock investing is a research job. The minimum work for any company you own:
+
+1. **Read the annual report**, starting with the auditor's report and the notes, not the chairman's letter.
+2. **Compare operating cash flow with net profit** over five years. Profit that never turns into cash is a red flag.
+3. **Check related-party transactions.** Large or growing payments to promoter-linked entities can drain minority shareholders.
+4. **Check promoter pledging** in the quarterly shareholding pattern. High and rising pledges can trigger forced selling.
+5. **Understand debt**: total borrowings, interest cover and when debt falls due.
+6. **Ask why the price is low** before treating a low P/E as a bargain.
+
+The full reading order and red-flag tests are in [Reading an annual report: a first-hour method](/blog/reading-annual-report-red-flags/), and the screening process and value-trap tests are in [Value traps and stock screening](/blog/value-traps-stock-screening-india/).
+
+### The ratios that come up most
+
+| Ratio | What it tells you | Common trap |
+| --- | --- | --- |
+| P/E (price to earnings) | How many years of current profit the price represents | Low P/E can mean falling future profit |
+| P/B (price to book) | Price against net assets | Book values can be overstated |
+| ROE and ROCE | Return on equity and on capital employed | High ROE from heavy debt is fragile |
+| Debt to equity | Leverage | Hidden debt in subsidiaries or guarantees |
+| Operating cash flow to profit | Earnings quality | One good year hides a pattern |
+| Dividend yield | Cash returned to shareholders | High yield after a price collapse can be a warning |
+
+## Corporate actions
+
+Companies change the number and form of shares through **bonus issues**, **splits**, **rights issues**, **buybacks**, **demergers** and **mergers**. Each one moves the share price mechanically on the ex-date, and each has tax and cost-basis consequences.
+
+| Action | What happens | Your wealth on the ex-date |
+| --- | --- | --- |
+| Bonus (for example 1:1) | You get free extra shares; price roughly halves | Unchanged |
+| Split (for example 10 to 1 face value) | Each share becomes several; price falls in proportion | Unchanged |
+| Rights issue | You may buy new shares at a discount | Unchanged if you subscribe or sell the rights; diluted if you ignore them |
+| Buyback | The company buys shares back, often at a premium | Depends on acceptance ratio and tax |
+| Demerger | A business is split into a new listed company | Value is split across two holdings |
+
+The details, including how to split cost basis after a demerger, are in [Corporate actions in India: bonus, split, rights, buyback and demerger](/blog/corporate-actions-bonus-split-demerger-buyback/).
+
+## IPOs
+
+You apply for an IPO through **ASBA** (money stays blocked in your bank account until allotment) or a UPI mandate, through your broker or bank. Individual bids up to Rs 2 lakh go into the **retail individual investor (RII)** category, where allotment is by lottery when the issue is oversubscribed; bids above Rs 2 lakh go into the non-institutional (HNI) buckets.
+
+Before applying to any IPO, read four specific parts of the Red Herring Prospectus (RHP) rather than relying on grey-market chatter:
+
+1. **Fresh issue vs Offer for Sale (OFS):** Money from a fresh issue enters the company to expand operations or repay debt. Money from an OFS goes entirely to existing promoters or private equity investors exiting. High OFS is not automatically bad, but ask why insiders are cashing out at that valuation.
+2. **Valuation against listed peers:** Compare the IPO price band's P/E, P/B and EV/EBITDA with established listed peers in the same industry.
+3. **Risk factors and litigation:** Look for customer concentration (one client accounting for over 25% of revenue), pending tax or regulatory disputes, and sudden margin jumps in the final pre-IPO year.
+4. **Anchor investor lock-in expiry:** Anchor investors face staggered lock-in expiries (typically 30 days and 90 days after allotment), which can bring fresh supply to the market.
+
+SEBI's T+3 IPO listing timeline means shares now list three working days after issue closure, and unallotted funds unblock quickly. Remember that a strong first-day listing pop reflects short-term demand, not long-term business quality.
+
+### Building a sensible direct-stock portfolio
+
+If you choose to hold direct stocks alongside a mutual fund core, process matters more than stock tips:
+
+- **Cap single-stock exposure.** Keeping any individual stock to roughly 5% to 8% of your equity portfolio ensures that one accounting shock or industry disruption cannot derail your financial plan.
+- **Diversify across sectors.** Holding eight stocks that are all private banks, NBFCs and brokers is not diversification; it is one concentrated bet on Indian credit cycles.
+- **Avoid margin funding (MTF) for core wealth.** Borrowing from a broker through Margin Trading Facility charges high annualised interest (often 12% to 18% or more) and exposes you to forced margin calls during sudden market drops.
+- **Review on results, not on ticks.** Checking live prices every hour encourages emotional selling. Reading quarterly numbers, cash flows and annual reports twice a year keeps focus on the underlying business.
+- **Track total XIRR against a benchmark.** Compare your direct-stock XIRR after all brokerage, DP charges and capital gains tax against a simple Nifty 500 or Nifty 50 index fund over a 3-to-5-year window. If your direct picks consistently trail the index after costs and effort, shifting more weight into the index core is a rational decision.
+
+<ToolLink app="money" tool="xirr" />
+
+## Futures, options and trading
+
+Derivatives let you take large positions with a small margin. That makes gains and losses large and fast.
+
+- **SEBI's FY 2024-25 study** found about **91%** of individual F&O traders made a net loss, and their aggregate net loss was about **Rs 1.06 lakh crore**, up 41% from the year before.
+- **November 2024 measures** raised the minimum index derivative contract size to about **Rs 15 lakh** at introduction and cut weekly index expiries to **one per exchange**, among other changes.
+- **Budget 2026** raised STT on F&O from April 2026.
+
+These rules exist because losses are widespread and concentrated among small traders. The rules, loss data and tax are covered in [F&O trading in India: SEBI's loss data, the 2024-26 rules and tax](/blog/fno-trading-sebi-loss-study-rules/). This hub does not publish trading strategies.
+
+### Retail algo trading
+
+SEBI's February 2025 circular created a framework for retail algorithmic trading through broker APIs, with brokers allowed to go live from October 2025 and full applicability from **1 April 2026**. It covers who may provide algos, how they are registered and identified with exchanges, and how API access is controlled. See [Algo trading and broker APIs for retail investors](/blog/retail-algo-trading-rules-india/).
+
+## Scams and red flags
+
+The most common traps in Indian markets today:
+
+| Scam pattern | What it looks like | What to do |
+| --- | --- | --- |
+| Fake trading apps and "institutional accounts" | WhatsApp or Telegram groups showing big profits, then an app where you cannot withdraw | Trade only through registered brokers; verify on SEBI's site |
+| Guaranteed-return tips | "Assured 5% a month" or "100% accurate calls" | Illegal for anyone to promise returns from markets |
+| Pump and dump | Coordinated hype of a small illiquid stock | Avoid tips on small caps from social media |
+| Unregistered advisers and finfluencers | Paid calls, courses with "signals" | Check SEBI registration for advisers and research analysts |
+| Unauthorised unlisted share platforms | Pre-IPO shares sold on websites outside the exchanges | SEBI warned in December 2024 and June 2026 that such platforms are not recognised |
+| Impersonation | Fake broker or SEBI officials asking for money or OTPs | Never share OTPs; SEBI does not call to collect money |
+
+<Callout type="info" title="Validated UPI handles and SEBI Check">
+Since 1 October 2025, SEBI-registered intermediaries that collect money from investors use validated UPI handles ending in **@valid**, issued through NPCI. Before you pay a broker, mutual fund or adviser, check the handle, and use SEBI's **SEBI Check** tool or the Saarthi app to verify it and the bank details.
+</Callout>
+
+## When something goes wrong
+
+1. **Complain to the intermediary first**, in writing, and keep the reference.
+2. If it is not resolved, file on **SCORES** (SEBI's complaint system).
+3. If still unresolved, escalate to **SMART ODR**, the online dispute resolution portal shared by exchanges and depositories, which offers conciliation and then arbitration.
+4. For fraud or cybercrime, report on the national cybercrime helpline 1930 or cybercrime.gov.in and inform your bank at once.
+
+## Common mistakes
+
+1. **Owning too few stocks.** Five or six picks make your wealth depend on a handful of company decisions.
+2. **Buying on tips.** By the time a tip reaches social media, the price has usually moved.
+3. **Averaging down without a reason.** A falling price is not new evidence that the business is fine.
+4. **Ignoring costs and tax** on frequent trades.
+5. **Using margin and F&O** to make up for small capital.
+6. **Not checking the CAS** and nominee details.
+
+## India and the world
+
+| Feature | India | United States | United Kingdom |
+| --- | --- | --- | --- |
+| Regulator | SEBI | SEC and FINRA | FCA |
+| Settlement | T+1 (since January 2023) | T+1 (since May 2024) | T+2 (moving to T+1 in 2027) |
+| Holding structure | Demat account in your name at NSDL or CDSL | Usually held in street name by the broker | Usually nominee accounts |
+| Investor protection fund | Exchange IPFs, within limits | SIPC up to set limits | FSCS up to set limits |
+| Tax-free wrapper for shares | None in the new regime | Roth IRA and 401(k) | Stocks and shares ISA |
+| Retail derivatives | Very high retail F&O participation | Options popular, but futures less retail-heavy | Many retail CFDs restricted since 2018 |
+
+India's demat structure is a real strength: your shares sit directly in your name. Its weak spot has been retail derivatives speculation, which is why SEBI tightened the rules from 2024 onward.
+
+## Frequently asked questions
+
+**Is a low share price a cheap share?**
+No. A Rs 50 share is not cheaper than a Rs 5,000 share. What matters is the company's value against its total market value.
+
+**Is my money safe if my broker shuts down?**
+Shares in your demat account are held in your name at the depository. Cash balances with a broker are protected by segregation rules and, within limits, by the exchange's investor protection fund for defaults. Keep large idle cash in your bank, not with a broker.
+
+**Do I need a demat account for mutual funds?**
+No. Mutual fund units can sit in a folio at the registrar. A demat account is needed for shares, ETFs and most listed bonds.
+
+**How many stocks should I own?**
+There is no fixed number. Research by many index providers shows that a portfolio of a few stocks carries much more company-specific risk than a broad index. If you cannot follow 15 to 20 companies properly, a broad index fund may serve you better.
+
+## Keep reading in this hub
+
+- [Reading an annual report: the first-hour method and red flags](/blog/reading-annual-report-red-flags/)
+- [Value traps and stock screening in India](/blog/value-traps-stock-screening-india/)
+- [Corporate actions in India: bonus, split, rights, buyback and demerger](/blog/corporate-actions-bonus-split-demerger-buyback/)
+- [F&O trading in India: SEBI's loss data, the rules and tax](/blog/fno-trading-sebi-loss-study-rules/)
+- [Algo trading and broker APIs for retail investors](/blog/retail-algo-trading-rules-india/)
+- [Mutual funds in India: the complete guide](/blog/mutual-funds-india-guide/)
+
+## Sources
+
+- SEBI (sebi.gov.in) and SEBI investor education: broker, depository, nomination (January 2025), F&O (November 2024) and retail algo (February and September 2025) circulars; FY 2024-25 F&O study.
+- SEBI press release PR No. 64/2025 on validated UPI handles and SEBI Check (October 2025).
+- NSE and BSE for trading, IPO and investor protection fund rules; NSDL and CDSL for demat and CAS.
+- SCORES and SMART ODR for complaints.
+- Income Tax Department for tax treatment; Budget 2026 STT changes.
+- SEC and FCA for global comparisons.
+
+Last checked on 11 December 2026.
