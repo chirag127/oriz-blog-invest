@@ -1,0 +1,180 @@
+---
+title: "NRI residential status and RNOR: the day-count tests, the 15 lakh rule and the return-to-India window"
+description: "How section 6 of the Income-tax Act 2025 decides whether you are non-resident, RNOR or resident, what each status taxes, the deemed-resident rule, how treaty relief works with a tax residency certificate and Form 41, and how to plan a return to India."
+slug: nri-residential-status-rnor-guide
+hub: tax
+category: nri-and-cross-border
+subcategory: rnor-and-returning-to-india
+tags:
+  - nri
+  - residential-status
+  - rnor
+  - section-6
+  - deemed-resident
+  - dtaa
+  - form-41
+  - returning-to-india
+type: supporting
+tldr: "You are resident in India for a tax year if you spend 182 days here, or 60 days plus 365 days over the previous four years. Indian citizens visiting from abroad get 182 days instead of 60, cut to 120 days if their Indian income is over 15 lakh. A citizen with over 15 lakh of Indian income who pays tax nowhere is deemed resident. A returning NRI is usually RNOR for two or three years, when foreign income stays outside Indian tax. Plan foreign receipts into those years."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://wm.incometaxindia.gov.in/w/residential-status
+  - https://wm.incometaxindia.gov.in/w/section-6-66
+  - https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/non-resident
+  - https://www.incometaxindia.gov.in/documents/81799/11848482/FAQs-on-Interplay-and-Transition.pdf/05f80c1a-073c-a5d7-fb6f-55509242be53
+  - https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-06/Navigator%201.pdf
+  - https://www.sirc-icai.org/past_programmes_uploads/Residential-Status_Final.pdf
+migratedFrom:
+  - src/content/library/money-finance/nri/nri-money/02-nri-tax-status-rnor-window.md
+  - src/content/library/money-finance/nri/nri-money/05-dtaa-benefit-form-10f.md
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+Your tax residence decides what India can tax. It is not about your passport or your visa. It is a count of days you are physically in India, applied fresh to each tax year.
+
+The rules sit in **section 6** of the Income-tax Act 2025, the same number as in the 1961 Act. The transition FAQ says the basic tests are the same as before.
+
+## The three statuses
+
+| Status | Indian income | Foreign income received abroad |
+| --- | --- | --- |
+| Non-resident (NR) | Taxed | Not taxed |
+| Resident but not ordinarily resident (RNOR) | Taxed | Not taxed, except income from a business controlled in India or a profession set up in India |
+| Resident and ordinarily resident (ROR) | Taxed | Taxed: worldwide income |
+
+Foreign income that is **received in India** is taxable for everyone.
+
+## Step 1: are you resident?
+
+You are **resident** for a tax year if either test is met:
+
+1. You are in India for **182 days or more** in the year, or
+2. You are in India for **60 days or more** in the year **and** for **365 days or more** in the four years before it.
+
+Two groups get a softer second test:
+
+- **Indian citizens leaving India for a job abroad**, and crew of Indian ships: the 60 days become 182 days in the year they leave.
+- **Indian citizens and persons of Indian origin who live abroad and visit**: the 60 days become 182 days. But if their **Indian income** (income other than from foreign sources) is **more than 15 lakh**, the 60 days become **120 days** instead.
+
+The department's residential status page and the portal's non-resident page both state these rules.
+
+### Counting days
+
+- The day you arrive and the day you leave usually both count as days in India. Courts have not been fully consistent, so keep your passport stamps and boarding passes and count both.
+- A day in transit at an Indian airport can count.
+- Keep a simple log: dates in, dates out, running total for the year and for the past four years.
+
+## Step 2: the deemed-resident rule
+
+An **Indian citizen** is treated as resident if:
+
+- Their Indian income is more than 15 lakh, **and**
+- They are **not liable to tax in any other country** because of domicile, residence or a similar test.
+
+This targets people who live nowhere for tax purposes. It does not catch someone who is genuinely tax resident abroad, even in a country with no income tax, as long as they are "liable to tax" there under its rules. Whether a UAE resident is "liable to tax" is argued. A UAE tax residency certificate is the usual defence. [LIKELY: practitioners read the rule narrowly; few disputes have reached the courts.]
+
+A deemed resident is treated as **RNOR**, not ROR, so their foreign income stays outside Indian tax.
+
+## Step 3: if resident, are you RNOR?
+
+A resident individual is **RNOR** if any of these holds:
+
+- They were **non-resident in 9 of the 10** previous tax years, or
+- They were in India for **729 days or less** in the **7** previous years, or
+- They became resident only through the **120-day** rule (Indian income over 15 lakh, 120 to 181 days in India), or
+- They are a **deemed resident** under the rule above.
+
+Otherwise they are **ROR**.
+
+```mermaid
+flowchart TD
+  A[Days in India this tax year] --> B{182 or more?}
+  B -- Yes --> R[Resident]
+  B -- No --> C{60 or more AND 365 in last 4 years?}
+  C -- No --> D{Citizen, Indian income over 15 lakh, not taxable anywhere?}
+  D -- Yes --> RN1[Deemed resident: RNOR]
+  D -- No --> NR[Non-resident]
+  C -- Yes --> E{Citizen or PIO visiting, or leaving for a job?}
+  E -- No --> R
+  E -- Yes --> F{Indian income over 15 lakh and 120 days or more?}
+  F -- Yes --> RN2[Resident through 120-day rule: RNOR]
+  F -- No --> NR
+  R --> G{NR in 9 of last 10 years, or 729 days or less in last 7?}
+  G -- Yes --> RN3[RNOR]
+  G -- No --> ROR[ROR: worldwide income taxed]
+```
+
+The exact subsection numbers for the deemed-resident and RNOR tests in the 2025 Act were not visible in the sources we checked. The substance above follows the department's pages and an ICAI regional council presentation on the 2025 Act.
+
+## Worked cases
+
+**A visiting NRI with rent at home.** Priya lives in Singapore. Her Indian rent and interest come to 18 lakh. She spends 130 days in India in tax year 2026-27 and was in India for 400 days over the previous four years. Her Indian income is above 15 lakh, so her threshold is 120 days, and she crosses it. She is resident, but only through the 120-day rule, so she is **RNOR**. Her Singapore salary is not taxed in India. Had she stayed 119 days, she would be non-resident.
+
+**The returning professional.** Arjun worked in Dubai from 2015 to March 2026 and moves back in April 2026. He is in India all of tax year 2026-27, so he is resident. He was non-resident in 9 of the previous 10 years, so he is **RNOR** for 2026-27. In 2027-28 he was non-resident in 9 of the previous 10 years again (2017-18 to 2025-26), so he is RNOR again. In 2028-29 he fails that test, and his days in the previous 7 years now exceed 729, so he becomes **ROR**.
+
+So Arjun has about **two years** in which foreign income received abroad is not taxed in India.
+
+**The remote worker.** Neha is employed by a US company and paid in the US, but works from Pune for 200 days. She is resident. If she is ROR, her US salary is taxable in India, with credit for US tax under the treaty. Remote work from India can create a tax bill in both countries. Plan the days before you plan the trip.
+
+## Using the RNOR years
+
+| Item | While NR | While RNOR | Once ROR |
+| --- | --- | --- | --- |
+| NRE deposit interest | Exempt | Taxable once the account should have been redesignated as resident [LIKELY] | Taxable |
+| FCNR deposit interest | Exempt | Exempt until maturity | Taxable |
+| Foreign salary or bonus received abroad | Not taxed | Not taxed | Taxed |
+| 401(k), UK pension, foreign rent | Not taxed | Not taxed | Taxed, with treaty credit |
+| Indian rent, dividends, capital gains | Taxed | Taxed | Taxed |
+| Schedule FA (foreign assets) | Not needed | Not needed | Needed every year |
+
+Practical moves for a returning NRI:
+
+1. **Receive deferred foreign pay in RNOR years.** Bonuses and final settlements paid abroad before you become ROR stay outside Indian tax.
+2. **Time foreign asset sales.** A gain on foreign shares realised abroad in an RNOR year is not taxed in India.
+3. **Book FCNR deposits** to mature in or after the RNOR window.
+4. **Redesignate NRE and NRO accounts** as resident accounts when you return. This is a FEMA requirement as well as a tax one. The Banking hub covers the account steps.
+5. **Start Schedule FA** in the first ROR year. Missing it is costly.
+
+## Treaty relief: TRC, Form 41 and the credit
+
+When India and another country both tax the same income, the double taxation avoidance agreement (DTAA) decides who taxes first and caps some rates.
+
+**For a non-resident claiming a lower Indian rate** (for example on NRO interest):
+
+| Document | From | Note |
+| --- | --- | --- |
+| Tax residency certificate (TRC) | The foreign tax authority, for the year | US Form 6166, UK certificate of residence, UAE certificate through its portal |
+| **Form 41** (was Form 10F) | You, on the Indian e-filing portal | The official form mapping guide confirms the new number |
+| Beneficial ownership and no-PE declaration | You, in the bank's format | Many banks ask for it |
+
+Give these to the bank **before** the interest is credited. Without them the bank deducts at the full domestic rate (30% plus cess on NRO interest), and you can get the excess back only by filing a return.
+
+**For a resident claiming credit for foreign tax**, the old route was Form 67, filed before the return. The 2025 Act form number for this was not confirmed in the sources we checked. Look it up on the portal's forms guide and file it before your return, because a late claim was refused under the old rules.
+
+The credit is capped at the Indian tax on that income. If the foreign tax is higher, the extra is not refunded by India.
+
+## How other countries do it
+
+| | India | United Kingdom | United States |
+| --- | --- | --- | --- |
+| Main test | Days in India: 182, or 60 plus 365 over 4 years | Statutory residence test with automatic tests and ties | Citizens and green-card holders always taxed; others by a weighted 183-day test |
+| Arrival relief | RNOR for about 2 to 3 years | New 4-year foreign income regime for new arrivals from April 2025 [LIKELY] | None for citizens |
+| Citizenship-based tax | Only through the deemed-resident rule | No | Yes |
+
+The US taxes its citizens wherever they live. An Indian with a US green card who moves back to India can stay US-taxable until the green card is formally given up.
+
+## Sources and checks
+
+- Department pages: "Residential status" and "Section 6". Portal help page for non-residents.
+- Transition FAQ on the 2025 Act: residence tests unchanged in substance.
+- Official form mapping guide: Form 10F is now Form 41.
+- ICAI SIRC presentation on residential status under the 2025 Act, for the RNOR conditions.
+
+Last checked on 11 December 2026. Residence is a fact-heavy test. If your days are close to a threshold, take advice before the year ends, not after.

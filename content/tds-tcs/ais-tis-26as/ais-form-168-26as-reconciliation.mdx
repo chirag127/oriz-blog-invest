@@ -1,0 +1,189 @@
+---
+title: "AIS, Form 168 and Form 26AS: reconcile what the tax department already knows before you file"
+description: "What the annual information statement (Form 168 from tax year 2026-27), TIS and Form 26AS each show, the five mismatches that trigger notices, the feedback options, and what to do in the first 30 days if a notice arrives."
+slug: ais-form-168-26as-reconciliation
+hub: tax
+category: tds-tcs
+subcategory: ais-tis-26as
+tags:
+  - ais
+  - form-168
+  - form-26as
+  - tis
+  - tds
+  - tax-notice
+  - itr
+  - reconciliation
+type: supporting
+tldr: "Banks, employers, brokers and registrars report your income and tax to the department. You can see it in the annual information statement (AIS, Form 168 from tax year 2026-27), its summary (TIS) and, for FY 2025-26 income, Form 26AS. Most notices are automatic mismatches between your return and this data. Download it twice a year, give feedback on wrong entries, report gross figures, and the system has nothing to flag."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tds-compliance
+  - https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Guide%20to%20IT%20Act%202025%20forms.pdf
+  - https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns
+  - https://www.incometaxindia.gov.in//documents/d/guest/form-130-faqs
+  - https://www.incometaxindia.gov.in/documents/d/guest/fn-130-131-132-133
+  - https://wm.incometaxindia.gov.in/w/section-267-72
+  - https://www.incometaxindia.gov.in/documents/d/guest/faqs-budget-2026-updated
+migratedFrom:
+  - src/content/library/money-finance/tax/compliance/01-form-26as-and-ais-reconciliation.md
+  - src/content/library/money-finance/tax/compliance/02-got-a-tax-notice-next-steps.md
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+Every salary credit, TDS deduction, fund redemption, share sale and large card payment is reported to the department by someone else. The department puts it together and shows it to you. Most people never look. Then their return does not match, and an automatic notice follows.
+
+This post is the routine that prevents that.
+
+## The documents
+
+| Document | What it shows | Where |
+| --- | --- | --- |
+| **AIS** (annual information statement). From tax year 2026-27 it is **Form 168** | Almost everything others reported: salary, interest from every account, dividends, share and fund sales with full sale value, property deals, foreign remittances, rent, large card payments, GST turnover | e-filing portal, Services, AIS |
+| **TIS** (taxpayer information summary) | The department's totals by category, worked out from AIS. This is what processing compares with your return | Inside AIS |
+| **Form 26AS** | Tax credits: TDS, TCS, advance tax and self-assessment tax, plus some high-value transactions | Portal or TRACES. Still the reference for FY 2025-26 income |
+| **Form 130** (was Form 16) | Your employer's salary TDS certificate | From your employer |
+| **Forms 131 to 133** | Other TDS and TCS certificates | From the bank or other deductor |
+
+The portal's TDS pages name Form 168 as the annual information statement for tax year 2026-27. The Form 130 FAQ confirms Form 130 replaces Form 16, issued under section 395(4) of the 2025 Act.
+
+The key point: **AIS shows income even when no tax was deducted.** If you gave the bank Form 15G and it deducted nothing, 26AS shows nothing, but AIS still shows the interest.
+
+## The five mismatches that cause notices
+
+### 1. Interest left out
+
+Banks report all interest per PAN: savings, fixed deposits, recurring deposits. People often report only the deposits that had TDS. AIS shows 1,40,000; the return says 60,000; the system flags it.
+
+**Fix:** report gross interest from every account. Claim the savings-interest deduction in the old regime if you are eligible.
+
+### 2. Share and fund sales reported as gains only
+
+Brokers and registrars report the **sale value** of every trade. If you sold 8,00,000 of shares for a gain of 50,000 and wrote only 50,000 in the return, it can look as if 7,50,000 is missing.
+
+**Fix:** fill Schedule CG with sale value and cost. The gain then follows.
+
+### 3. TDS you claim but the department cannot see
+
+If a deductor filed its TDS return late or with a wrong PAN, the credit is missing. You can still claim it in law, but the return will be held up.
+
+**Fix:** ask the deductor, in writing, to correct its TDS return before you file. Attach a screenshot.
+
+### 4. Property sale below the stamp value
+
+Both the buyer's TDS and the sub-registrar's report show up. If the price in your return is below the stamp-duty value, the law treats the stamp value as the price in many cases.
+
+**Fix:** use the stamp value where the rule applies, or keep the valuation report if you dispute it.
+
+### 5. Foreign remittances and foreign assets
+
+Bank-reported LRS remittances appear in AIS. A resident and ordinarily resident person must also list foreign accounts, shares and RSUs in Schedule FA. Missing Schedule FA can draw a penalty of 10 lakh per year under the Black Money Act.
+
+**Fix:** fill Schedule FA every year you hold a foreign asset, even if it earned nothing.
+
+| Mismatch | Reported by | Usual cause | Fix |
+| --- | --- | --- | --- |
+| Interest below TIS | Banks | Forgot an account | Report gross interest |
+| Sale value gap | Broker, registrar | Wrote gain only | Fill Schedule CG fully |
+| Missing TDS | Deductor | Late or wrong TDS return | Get it corrected first |
+| Property price | Sub-registrar | Price below stamp value | Apply the stamp-value rule |
+| Foreign remittance | Bank | No Schedule FA | Fill Schedule FA |
+
+## Giving feedback on AIS
+
+AIS lets you respond to each entry. The options include:
+
+- Information is correct.
+- Information is not fully correct (give the right amount).
+- Information relates to another person or another year.
+- Information is duplicate.
+- Information is denied.
+
+Your feedback is visible to the department and can stop an automatic notice. It also tells the reporting entity to check. Use it for real errors, not to hide income. False feedback is itself misreporting.
+
+## The routine
+
+```mermaid
+flowchart TD
+  A[February: download AIS, TIS and 26AS] --> B[Match every TDS entry with your certificates]
+  B --> C{Entry wrong?}
+  C -- Yes --> D[Give AIS feedback and ask the deductor to correct]
+  C -- No --> E[Note it for the return]
+  D --> F[July: download again]
+  E --> F
+  F --> G[File with gross figures that match TIS]
+  G --> H[After filing: check the processing intimation]
+```
+
+1. **February.** Download AIS, TIS and 26AS. A problem found now gives the deductor time to fix its quarterly return.
+2. **Match every TDS line** against Form 130 or Form 16, bank certificates and broker statements.
+3. **Decide for each AIS line:** correct, needs feedback, or needs a note in the return.
+4. **July.** Download again. Late reports arrive in June and July.
+5. **File with gross numbers.** The return matches TIS when the gross numbers match. Tax is then worked out on the net.
+
+## What AIS cannot do
+
+- It does not compute your tax.
+- It misses income no third party reports: cash rent, some foreign freelance payments, sale of personal items. Absence from AIS does not make income tax-free.
+- It can be wrong. A wrong entry needs feedback, not silence.
+
+## If a notice arrives anyway
+
+Most notices are routine. What makes them costly is ignoring them, replying in a panic, or answering the wrong question.
+
+### Days 1 to 3: check it is real
+
+- Log in to the portal yourself. Do not click links in emails or SMS.
+- A real notice has a **document identification number (DIN)** and appears under Pending Actions, e-Proceedings.
+- Tax-notice phishing is common. Report fake messages through the portal.
+
+### The common notices
+
+Section numbers below are the 2025 Act numbers from a published practitioner map. Old numbers are in brackets because the notice for FY 2025-26 income will still use them.
+
+| Notice | What it means | Typical time to respond | How serious |
+| --- | --- | --- | --- |
+| Intimation after processing, 270(1) (was 143(1)) | Arithmetic check against TIS; refund, nil or demand | 30 days to pay or dispute; rectification possible later | Low |
+| Defective return, 263(7) (was 139(9)) | Something missing or inconsistent | 15 days, can be extended | Low but urgent |
+| Inquiry, 268(1) (was 142(1)) | Documents or a return are asked for | As stated, often 15 to 30 days | Medium |
+| Scrutiny, 270(8) (was 143(2)) | Return picked for detailed review, usually faceless | As stated | High |
+| Reopening, 280 and 281 (were 148 and 148A) | Department thinks income escaped tax | As stated; respond to the show-cause first | High |
+| Refund adjustment (was 245) | Refund to be set against an old demand | As stated | Low if the demand is wrong |
+
+### Days 4 to 20: build the answer
+
+- For each point in the notice, find the document that answers it: bank statement, contract note, Form 130, rent receipts, donation receipts.
+- Write point by point. Numbers, dates, documents. No arguments about fairness.
+
+### Days 20 to 30: submit on the portal
+
+- Submit only through e-Proceedings. Keep the acknowledgement.
+- If you need more time, ask for it **before** the deadline.
+- If the department is right, pay and attach the challan.
+
+For intimations and refund adjustments, most people can respond alone. For scrutiny or reopening, a chartered accountant is usually worth the fee.
+
+## Fixing your own mistakes
+
+| Route | When | Cost |
+| --- | --- | --- |
+| Revised return | Within 12 months after the tax year ends, or before assessment ends (Finance Act 2026 extended this from 9 months). For FY 2025-26 income the 1961 Act date of 31 December 2026 applies | Free if no extra tax |
+| Updated return (ITR-U) | Within 48 months after the end of the year after the tax year | Extra tax of 25%, 50%, 60% or 70% of tax and interest, rising with delay |
+
+The ITR-U rates come from section 267 of the 2025 Act on the department's site. A February check costs nothing. An updated return three years later costs up to 70% extra.
+
+## Sources and checks
+
+- e-filing portal help pages on TDS compliance and income-tax returns; the portal's guide to forms under the 2025 Act.
+- Department FAQs on Form 130 and the notification for Forms 130 to 133.
+- Section 267 page for updated-return additional tax; Budget 2026 FAQ for the revised-return change.
+- Notice section numbers under the 2025 Act are from a practitioner map and are marked as such.
+
+Last checked on 11 December 2026.

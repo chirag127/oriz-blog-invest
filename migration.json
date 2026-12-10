@@ -1,0 +1,445 @@
+{
+  "hub": "tax",
+  "generated": "2026-12-11",
+  "scope": "Every old item that belongs to the tax hub, from oriz-site src/content/library, oriz-site content/blog and personal-finance-encyclopedia legacy. Old repos were read only; nothing was deleted.",
+  "counts": {
+    "merged": 22,
+    "pending": 28,
+    "migrated": 4,
+    "total": 54
+  },
+  "items": [
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/tax/income-tax/01-old-vs-new-regime-calculator-walkthrough.md",
+      "old_url_guess": "https://oriz.in/money-finance/tax/old-vs-new-regime-calculator-walkthrough/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Regime walkthrough rebuilt with tax year 2026-27 numbers and sections 202 and 156."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/tax/income-tax/02-tds-sections-salaried-must-know.md",
+      "old_url_guess": "https://oriz.in/money-finance/tax/tds-sections-salaried-must-know/",
+      "new_slug": "tds-under-new-act-section-392-393",
+      "status": "pending",
+      "note": "Planned for tds-tcs/tds-under-new-act; needs the section 393 table read from the Act. Section map lines already in the pillar."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/tax/income-tax/03-advance-tax-instalment-schedule.md",
+      "old_url_guess": "https://oriz.in/money-finance/tax/advance-tax-instalment-schedule/",
+      "new_slug": "advance-tax-tax-year-2026-27",
+      "status": "pending",
+      "note": "Planned for itr-filing/advance-tax-and-interest; new interest section numbers not yet confirmed. Dates are in the pillar."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/tax/capital-gains/01-capital-gains-fy-2025-26-rates.md",
+      "old_url_guess": "https://oriz.in/money-finance/tax/capital-gains-fy-2025-26-rates/",
+      "new_slug": "capital-gains-tax-india-2026-27",
+      "status": "migrated",
+      "note": "Rewritten for sections 196, 197, 198 and 76; CII 384; SGB change."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/tax/compliance/01-form-26as-and-ais-reconciliation.md",
+      "old_url_guess": "https://oriz.in/money-finance/tax/form-26as-and-ais-reconciliation/",
+      "new_slug": "ais-form-168-26as-reconciliation",
+      "status": "migrated",
+      "note": "Rewritten for Form 168 and Form 130."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/tax/compliance/02-got-a-tax-notice-next-steps.md",
+      "old_url_guess": "https://oriz.in/money-finance/tax/got-a-tax-notice-next-steps/",
+      "new_slug": "ais-form-168-26as-reconciliation",
+      "status": "merged",
+      "note": "Notice decoder merged as a section; a full notices-and-scrutiny post is still planned."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/alternatives/alternative-assets/01-crypto-tax-30-percent-vda-india.md",
+      "old_url_guess": "https://oriz.in/money-finance/alternatives/crypto-tax-30-percent-vda-india/",
+      "new_slug": "crypto-tax-india-vda-30-percent",
+      "status": "migrated",
+      "note": "Remapped to section 194 and section 393 table Sl. No. 8."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/nri/nri-money/01-nre-vs-nro-accounts-explained.md",
+      "old_url_guess": "https://oriz.in/money-finance/nri/nre-vs-nro-accounts-explained/",
+      "new_slug": "nre-nro-interest-tax-for-nris",
+      "status": "pending",
+      "note": "Account side belongs to the banking hub; tax side planned for nri-and-cross-border/nri-income-in-india."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/nri/nri-money/02-nri-tax-status-rnor-window.md",
+      "old_url_guess": "https://oriz.in/money-finance/nri/nri-tax-status-rnor-window/",
+      "new_slug": "nri-residential-status-rnor-guide",
+      "status": "migrated",
+      "note": "Rewritten with the 120-day and deemed-resident rules."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/nri/nri-money/03-tds-on-nro-interest-and-rent.md",
+      "old_url_guess": "https://oriz.in/money-finance/nri/tds-on-nro-interest-and-rent/",
+      "new_slug": "tds-on-nri-income-nro-rent",
+      "status": "pending",
+      "note": "Planned for nri-and-cross-border/nri-income-in-india."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/nri/nri-money/04-lrs-remittances-250k-usd.md",
+      "old_url_guess": "https://oriz.in/money-finance/nri/lrs-remittances-250k-usd/",
+      "new_slug": "tcs-on-lrs-tax-year-2026-27",
+      "status": "pending",
+      "note": "Planned for tds-tcs/tcs-on-lrs-and-purchases; Budget 2026 TCS change (education and medical 2%) needs the enacted text."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/nri/nri-money/05-dtaa-benefit-form-10f.md",
+      "old_url_guess": "https://oriz.in/money-finance/nri/dtaa-benefit-form-10f/",
+      "new_slug": "nri-residential-status-rnor-guide",
+      "status": "merged",
+      "note": "Merged as the treaty section (TRC, Form 41); a full dtaa-trc-and-form-10f post is still planned."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/business/small-business/business-compliance/01-freelance-income-tax-44ada-presumptive-gst.md",
+      "old_url_guess": "https://oriz.in/business/small-business/freelance-income-tax-44ada-presumptive-gst/",
+      "new_slug": "freelancer-tax-presumptive-section-58",
+      "status": "pending",
+      "note": "Planned; presumptive schemes now section 58 (5% cash limit). Business hub owns registration."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/business/small-business/business-compliance/02-gst-registration-side-income-threshold.md",
+      "old_url_guess": "https://oriz.in/business/small-business/gst-registration-side-income-threshold/",
+      "new_slug": "gst-for-freelancers-and-creators",
+      "status": "pending",
+      "note": "Planned for gst-for-individuals/gst-for-freelancers-and-creators."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/business/side-income/creator-and-service-income/01-youtube-creator-income-tax-gst.md",
+      "old_url_guess": "https://oriz.in/business/side-income/youtube-creator-income-tax-gst/",
+      "new_slug": "youtube-creator-income-tax-india",
+      "status": "pending",
+      "note": "Planned for gst-for-individuals/gst-for-freelancers-and-creators."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/business/side-income/creator-and-service-income/02-selling-online-marketplace-gst-tcs-compliance.md",
+      "old_url_guess": "https://oriz.in/business/side-income/selling-online-marketplace-gst-tcs-compliance/",
+      "new_slug": "selling-online-tax-gst-tcs",
+      "status": "pending",
+      "note": "Planned; overlaps the business hub (seller GST)."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/investing/portfolio-management/03-dividend-income-taxation-slab-tds.md",
+      "old_url_guess": "https://oriz.in/money-finance/investing/dividend-income-taxation-slab-tds/",
+      "new_slug": "dividend-tax-india",
+      "status": "pending",
+      "note": "Tax-owned topic (income-tax/other-income-gifts-clubbing); pillar has a short dividend section."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/real-estate/property-decisions/04-rental-income-tax-house-property-arithmetic.md",
+      "old_url_guess": "https://oriz.in/money-finance/real-estate/rental-income-tax-house-property-arithmetic/",
+      "new_slug": "house-property-income-tax",
+      "status": "pending",
+      "note": "Planned for income-tax/house-property; pillar covers the home-loan rules by regime."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/retirement/retirement-building/01-epf-withdrawal-rules-and-taxes.md",
+      "old_url_guess": "https://oriz.in/money-finance/retirement/epf-withdrawal-rules-and-taxes/",
+      "new_slug": "epf-withdrawal-tax",
+      "status": "pending",
+      "note": "Tax side planned for income-tax/salary-and-perquisites; product side is the invest hub."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/retirement/retirement-building/06-vrs-and-gratuity-tax-treatment.md",
+      "old_url_guess": "https://oriz.in/money-finance/retirement/vrs-and-gratuity-tax-treatment/",
+      "new_slug": "vrs-gratuity-leave-encashment-tax",
+      "status": "pending",
+      "note": "Planned for income-tax/salary-and-perquisites."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "src/content/library/money-finance/gold/gold-in-india/02-sgb-2-5-interest-and-tax-freedom.md",
+      "old_url_guess": "https://oriz.in/money-finance/gold/sgb-2-5-interest-and-tax-freedom/",
+      "new_slug": "capital-gains-tax-india-2026-27",
+      "status": "merged",
+      "note": "SGB tax change merged into the capital gains post; product side stays in the invest hub."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Series index; replaced by the pillar."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/part-1-slabs-and-basics.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-1-slabs-and-basics/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Slabs and calendar rebuilt for tax year 2026-27."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/part-2-section-80c.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-2-section-80c/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Now section 123; old-regime table in the pillar."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/part-3-section-80d.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-3-section-80d/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Now section 126."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/part-4-hra-lta-salary.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-4-hra-lta-salary/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "HRA with the 2026 city list."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/part-5-home-loan.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-5-home-loan/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Home loan by regime table."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/part-6-nps.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-6-nps/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "NPS three-slice table."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/part-7-capital-gains.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-7-capital-gains/",
+      "new_slug": "capital-gains-tax-india-2026-27",
+      "status": "merged",
+      "note": ""
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/part-8-old-vs-new-regime.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-8-old-vs-new-regime/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Case studies replaced with computed tables."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/part-9-itr-filing.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-9-itr-filing/",
+      "new_slug": "itr-forms-who-files-tax-year-2026-27",
+      "status": "pending",
+      "note": "Planned for itr-filing/itr-forms-and-who-files; dates already in the pillar."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/income-tax-saving-india/part-10-advanced-strategies.mdx",
+      "old_url_guess": "https://oriz.in/blog/income-tax-saving-india/part-10-advanced-strategies/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Harvesting, HUF, gifting and clubbing sections."
+    },
+    {
+      "old_repo": "oriz-site",
+      "old_path": "content/blog/p2p-lending-india/part-5-tax-implications.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india/part-5-tax-implications/",
+      "new_slug": "p2p-lending-interest-tax",
+      "status": "pending",
+      "note": "Tax of P2P interest; main series belongs to the invest hub."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/advance-tax-instalment-schedule.md",
+      "old_url_guess": null,
+      "new_slug": "advance-tax-tax-year-2026-27",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article advance-tax-instalment-schedule; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/capital-gains-fy-2025-26-rates.md",
+      "old_url_guess": null,
+      "new_slug": "capital-gains-tax-india-2026-27",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article capital-gains-fy-2025-26-rates; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/crypto-tax-30-percent-vda-india.md",
+      "old_url_guess": null,
+      "new_slug": "crypto-tax-india-vda-30-percent",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article crypto-tax-30-percent-vda-india; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/dividend-income-taxation-slab-tds.md",
+      "old_url_guess": null,
+      "new_slug": "dividend-tax-india",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article dividend-income-taxation-slab-tds; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/dtaa-benefit-form-10f.md",
+      "old_url_guess": null,
+      "new_slug": "nri-residential-status-rnor-guide",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article dtaa-benefit-form-10f; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/epf-withdrawal-rules-and-taxes.md",
+      "old_url_guess": null,
+      "new_slug": "epf-withdrawal-tax",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article epf-withdrawal-rules-and-taxes; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/form-26as-and-ais-reconciliation.md",
+      "old_url_guess": null,
+      "new_slug": "ais-form-168-26as-reconciliation",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article form-26as-and-ais-reconciliation; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/freelance-income-tax-44ada-presumptive-gst.md",
+      "old_url_guess": null,
+      "new_slug": "freelancer-tax-presumptive-section-58",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article freelance-income-tax-44ada-presumptive-gst; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/got-a-tax-notice-next-steps.md",
+      "old_url_guess": null,
+      "new_slug": "ais-form-168-26as-reconciliation",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article got-a-tax-notice-next-steps; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/gst-registration-side-income-threshold.md",
+      "old_url_guess": null,
+      "new_slug": "gst-for-freelancers-and-creators",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article gst-registration-side-income-threshold; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/lrs-remittances-250k-usd.md",
+      "old_url_guess": null,
+      "new_slug": "tcs-on-lrs-tax-year-2026-27",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article lrs-remittances-250k-usd; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/nre-vs-nro-accounts-explained.md",
+      "old_url_guess": null,
+      "new_slug": "nre-nro-interest-tax-for-nris",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article nre-vs-nro-accounts-explained; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/nri-tax-status-rnor-window.md",
+      "old_url_guess": null,
+      "new_slug": "nri-residential-status-rnor-guide",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article nri-tax-status-rnor-window; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/old-vs-new-regime-calculator-walkthrough.md",
+      "old_url_guess": null,
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article old-vs-new-regime-calculator-walkthrough; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/rental-income-tax-house-property-arithmetic.md",
+      "old_url_guess": null,
+      "new_slug": "house-property-income-tax",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article rental-income-tax-house-property-arithmetic; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/selling-online-marketplace-gst-tcs-compliance.md",
+      "old_url_guess": null,
+      "new_slug": "selling-online-tax-gst-tcs",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article selling-online-marketplace-gst-tcs-compliance; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/sgb-2-5-interest-and-tax-freedom.md",
+      "old_url_guess": null,
+      "new_slug": "capital-gains-tax-india-2026-27",
+      "status": "merged",
+      "note": "Duplicate of the oriz-site library article sgb-2-5-interest-and-tax-freedom; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/tds-on-nro-interest-and-rent.md",
+      "old_url_guess": null,
+      "new_slug": "tds-on-nri-income-nro-rent",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article tds-on-nro-interest-and-rent; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/tds-sections-salaried-must-know.md",
+      "old_url_guess": null,
+      "new_slug": "tds-under-new-act-section-392-393",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article tds-sections-salaried-must-know; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/vrs-and-gratuity-tax-treatment.md",
+      "old_url_guess": null,
+      "new_slug": "vrs-gratuity-leave-encashment-tax",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article vrs-and-gratuity-tax-treatment; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "legacy/rupee-realism/articles/youtube-creator-income-tax-gst.md",
+      "old_url_guess": null,
+      "new_slug": "youtube-creator-income-tax-india",
+      "status": "pending",
+      "note": "Duplicate of the oriz-site library article youtube-creator-income-tax-gst; follows its status."
+    }
+  ]
+}
