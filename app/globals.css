@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import "@chirag127/layout/theme.css";
+@import "fumadocs-ui/css/shadcn.css";
+@import "fumadocs-ui/css/preset.css";
+
+/* Kit packages ship built JS; let Tailwind scan them. */
+@source "../node_modules/@chirag127/layout/dist";
+@source "../node_modules/@chirag127/consent/dist";
+@source "../node_modules/@chirag127/ads/dist";
+
+/* Glossary popovers (native popover API, no JavaScript). */
+.oriz-term-trigger {
+  cursor: help;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+.oriz-term-popover {
+  margin: auto;
+  max-width: min(28rem, calc(100vw - 2rem));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--popover);
+  color: var(--popover-foreground);
+  padding: 1rem 1.25rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.18);
+}
+
+.oriz-term-popover::backdrop {
+  background: rgb(0 0 0 / 0.25);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .oriz-term-popover:popover-open {
+    animation: oriz-fade-in 150ms ease-out;
+  }
+}
+
+@keyframes oriz-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+/* Mermaid SVGs scale to the column. */
+.oriz-mermaid svg {
+  max-width: 100%;
+  height: auto;
+}

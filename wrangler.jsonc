@@ -1,0 +1,13 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "oriz-blog-tax",
+  "compatibility_date": "2026-12-10",
+  "assets": {
+    "directory": "./out",
+    "base_path": "/blog/tax",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  // Preview on workers.dev only. Finalize attaches oriz.in/blog/tax and oriz.in/blog/tax/*.
+  "workers_dev": true
+}
