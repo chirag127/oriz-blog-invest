@@ -1,0 +1,155 @@
+---
+title: "Crypto in India explained: how it works, the legal position, the risks and the tax in one place"
+description: "An education-only guide to crypto for Indian readers: blockchains, coins, tokens and stablecoins, the legal status in India, FIU registration of exchanges, the 30% VDA tax and 1% TDS in brief, custody and security, common scams, and how other countries regulate it."
+slug: crypto-basics-india-risks
+hub: invest
+category: crypto
+subcategory: how-crypto-works
+tags: [crypto, bitcoin, blockchain, stablecoins, vda, custody, scams, e-rupee]
+type: supporting
+sensitive: true
+tldr: "Crypto assets are digital tokens recorded on public blockchains. In India they are legal to hold and trade but are not legal tender and are not regulated as securities or deposits; exchanges serving Indians must register with the Financial Intelligence Unit for anti-money-laundering rules. Gains on virtual digital assets are taxed at a flat 30% plus cess, with 1% TDS on transfers and no set-off of losses. Prices are extremely volatile, there is no deposit insurance or investor protection fund, and scams are common. Treat any crypto holding as a small, speculative amount you can afford to lose."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sources:
+  - https://fiuindia.gov.in/
+  - https://www.rbi.org.in/
+  - https://www.incometaxindia.gov.in/
+  - https://cybercrime.gov.in/
+  - https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica
+  - https://www.sec.gov/
+  - https://www.fca.org.uk/consumers/cryptoassets
+---
+
+<Callout type="warning" title="Education only, high risk">
+This post explains how crypto assets work and how Indian rules treat them. It does not recommend any coin, token, exchange or wallet, and it is not a forecast. Crypto prices can fall 70% or more, and stolen crypto is rarely recovered. The author, Chirag Singhal, is not a SEBI-registered investment adviser. The Tax hub owns the VDA tax rules. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- A **crypto asset** is a token recorded on a public ledger (a **blockchain**) maintained by many computers instead of a single bank.
+- In India, crypto is **legal to hold and trade**, but it is **not legal tender**, not a deposit and not a SEBI-regulated security.
+- Exchanges serving Indian users must **register with FIU-IND** and follow anti-money-laundering rules.
+- **Tax (summary):** gains on virtual digital assets (VDAs) are taxed at a flat **30% plus cess**, transfers attract **1% TDS**, and **losses cannot be set off** against other income or carried forward. See the Tax hub.
+- **No safety net:** no DICGC cover, no investor protection fund, and limited legal recourse if an exchange fails.
+- The RBI's **e-rupee** is a central bank digital currency, which is not the same thing as crypto.
+
+## How a blockchain works, briefly
+
+```mermaid
+flowchart LR
+  U[User signs a transaction with a private key] --> N[Network of nodes]
+  N --> V[Validators check and bundle transactions into a block]
+  V --> C[Block added to the chain]
+  C --> L[Public ledger updated everywhere]
+```
+
+- **Private key:** a secret number that proves you control the tokens. Whoever has it controls the funds.
+- **Wallet:** software or hardware that stores keys. A wallet does not "hold coins"; the coins live on the ledger.
+- **Consensus:** the method the network uses to agree on the ledger, such as proof of work (mining) or proof of stake (staking).
+
+## The main kinds of tokens
+
+| Type | What it is | Main risk |
+| --- | --- | --- |
+| Native coins of large networks | Used to pay fees on that network | Extreme price swings |
+| Smart-contract tokens | Created by programs on a network; many projects | Project failure, hacks, rug pulls |
+| Stablecoins | Tokens aiming to track a currency such as the US dollar | Reserve quality, de-pegging, issuer risk |
+| NFTs | Unique tokens linked to digital items | Illiquidity, fads, fraud |
+| Central bank digital currency (e-rupee) | Digital form of rupees issued by the RBI | Not crypto; carries the RBI's backing |
+
+## The legal position in India
+
+- **Not banned, not regulated as investments.** The Supreme Court set aside the RBI's 2018 banking restriction in 2020. Since then, crypto trading has continued without a dedicated investor-protection law.
+- **Taxed.** The Finance Act, 2022 created the VDA tax regime, carried into the Income-tax Act, 2025.
+- **AML rules.** Since March 2023, crypto service providers must register with the Financial Intelligence Unit (FIU-IND). FIU-IND has acted against offshore exchanges that served Indians without registering.
+- **No product rules.** There is no regulator checking listings, disclosures or reserves the way SEBI checks mutual funds and listed shares.
+
+## Tax in brief
+
+| Point | Rule (summary) |
+| --- | --- |
+| Gains on transfer | 30% plus cess, whatever the holding period |
+| Deductions | Only the cost of acquisition; no other expenses |
+| Losses | Cannot be set off against other income or other VDA gains, and cannot be carried forward |
+| TDS | 1% on transfers above thresholds |
+| Gifts of VDAs | Can be taxable in the receiver's hands |
+| Reporting | Schedule VDA in the return |
+
+Because losses are not set off, a trader who gains Rs 1 lakh on one token and loses Rs 1 lakh on another still pays tax on Rs 1 lakh. The Tax hub has the computation and section numbers.
+
+## Custody: who holds the keys
+
+| Setup | Who controls keys | Risk |
+| --- | --- | --- |
+| Exchange account | The exchange | Exchange hack, freeze or insolvency |
+| Software wallet | You | Phone malware, phishing, lost seed phrase |
+| Hardware wallet | You | Losing the device and the backup |
+
+The saying "not your keys, not your coins" exists because many exchanges worldwide have failed or frozen withdrawals. Self-custody moves the risk to you: lose the seed phrase and the tokens are gone forever.
+
+<Callout type="tip" title="Basic security">
+Never share a seed phrase with anyone, including "support staff". Store it offline. Use two-factor authentication on exchange accounts. Check every wallet address before sending; blockchain transfers cannot be reversed.
+</Callout>
+
+## Stablecoins and the e-rupee are different things
+
+People often mix up three ideas:
+
+| Feature | Stablecoin | e-rupee (CBDC) | Rupees in a bank |
+| --- | --- | --- | --- |
+| Issuer | A private company | The Reserve Bank of India | A licensed bank |
+| Backing | Reserves the issuer says it holds | A direct claim on the RBI | Bank assets plus DICGC cover up to Rs 5 lakh |
+| Regulated in India as money | No | Yes, legal tender | Yes |
+| Main risk | Reserves may be weak or frozen; the token can lose its peg | Pilot-stage features and limited use | Bank failure above the insured limit |
+
+A stablecoin can hold its value for years and then break within days if people doubt its reserves. Several dollar stablecoins have briefly lost their peg in the past. The e-rupee, by contrast, is simply a digital form of cash issued by the central bank, and it does not move in price against the rupee.
+
+## Why prices swing so much
+
+Most tokens produce no cash flow, so their price depends on demand, liquidity and sentiment. Large holders can move thin markets. Leverage on offshore exchanges amplifies falls. Large tokens have fallen more than 70% from peak several times in the past decade, and most small tokens launched in a boom lose most of their value.
+
+## Common crypto scams in India
+
+| Scam | How it works |
+| --- | --- |
+| Fake trading apps | A group shows big "profits" in an app; withdrawals need more "fees" and never arrive |
+| Pig butchering | A friendly online contact builds trust, then steers you to a fake platform |
+| Ponzi "staking" or "mining" plans | Fixed daily returns paid from new deposits until collapse |
+| Impersonation | Fake exchange support asks for your seed phrase or remote access |
+| Pump and dump tokens | Hype on social media, insiders sell to late buyers |
+
+A plan promising 5% a month implies about 80% a year (1.05^12 = 1.80). No legitimate investment pays that reliably. If you are a victim, report at once on **cybercrime.gov.in** or call **1930**, and inform your bank.
+
+## If you choose to hold some
+
+1. Use an FIU-registered exchange and complete KYC.
+2. Keep the amount small, money you could lose entirely without changing your plans.
+3. Avoid leverage, offshore derivatives and lending products.
+4. Record every transaction for Schedule VDA.
+5. Never let crypto replace your emergency fund, insurance or long-term core portfolio.
+
+## India and the world
+
+| Region | Approach |
+| --- | --- |
+| India | Legal, heavily taxed, FIU registration; no investor-protection framework |
+| European Union | MiCA regulation covers issuers and service providers, with licensing and stablecoin reserve rules |
+| United States | Overlapping rules; some tokens treated as securities, spot bitcoin and ether ETFs approved |
+| United Kingdom | FCA registration for AML; strict promotion rules for retail |
+| UAE | Dedicated virtual asset regulators in Dubai and Abu Dhabi |
+
+Related: [Investment scams and red flags in India](/blog/investment-scams-red-flags-india/), [Financial planning in India](/blog/financial-planning-india-guide/) and [Gold investment options in India](/blog/gold-investment-options-india/).
+
+## Sources
+
+- FIU-IND notices on registration of virtual digital asset service providers.
+- RBI for the e-rupee pilot and statements on crypto.
+- Income Tax Department for VDA tax and TDS.
+- National cybercrime portal for reporting.
+- ESMA (MiCA), SEC and FCA for comparisons.
+
+Last checked on 11 December 2026.

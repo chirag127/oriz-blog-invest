@@ -3,9 +3,9 @@
   "generated": "2026-12-11",
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
-    "pending": 43,
-    "merged": 47,
-    "migrated": 28,
+    "pending": 36,
+    "merged": 52,
+    "migrated": 30,
     "other": 0
   },
   "items": [
@@ -284,32 +284,33 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/01-excel-vs-apps-tracking-net-worth.md",
       "old_url_guess": "https://oriz.in/money-finance/money-tools/excel-vs-apps-tracking-net-worth/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "net-worth-tracking-excel-vs-apps",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/excel-vs-apps-tracking-net-worth.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "net-worth-tracking-excel-vs-apps",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/01-excel-vs-apps-tracking-net-worth.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/02-fear-greed-index-api-tickertape.md",
       "old_url_guess": "https://oriz.in/money-finance/money-tools/fear-greed-index-api-tickertape/",
-      "new_slug": null,
-      "status": "pending",
-      "hub": "invest"
+      "new_slug": "net-worth-tracking-excel-vs-apps",
+      "status": "merged",
+      "hub": "invest",
+      "note": "sentiment gauge section; no product named"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/fear-greed-index-api-tickertape.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "net-worth-tracking-excel-vs-apps",
+      "status": "merged",
       "hub": "invest",
-      "note": "duplicate of oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/02-fear-greed-index-api-tickertape.md"
+      "note": "duplicate of oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/02-fear-greed-index-api-tickertape.md; sentiment gauge section; no product named"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/03-portfolio-rebalancing-spreadsheet-method.md",
@@ -329,15 +330,15 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/04-two-year-audit-your-own-portfolio.md",
       "old_url_guess": "https://oriz.in/money-finance/money-tools/two-year-audit-your-own-portfolio/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "net-worth-tracking-excel-vs-apps",
+      "status": "merged",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/two-year-audit-your-own-portfolio.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "net-worth-tracking-excel-vs-apps",
+      "status": "merged",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/04-two-year-audit-your-own-portfolio.md"
     },
@@ -888,10 +889,10 @@
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-18-asset-allocation-simulator.mdx",
       "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-18-asset-allocation-simulator/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "net-worth-tracking-excel-vs-apps",
+      "status": "merged",
       "hub": "invest",
-      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies); allocation tracking kept; dashboard code left for a tech hub post"
     },
     {
       "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-19-sovereign-developer-income-roadmap.mdx",
