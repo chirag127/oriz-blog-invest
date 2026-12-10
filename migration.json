@@ -3,9 +3,9 @@
   "generated": "2026-12-11",
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
-    "pending": 36,
-    "merged": 52,
-    "migrated": 30,
+    "pending": 22,
+    "merged": 58,
+    "migrated": 38,
     "other": 0
   },
   "items": [
@@ -28,90 +28,90 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/02-pms-vs-aif-minimum-tickets.md",
       "old_url_guess": "https://oriz.in/money-finance/alternatives/pms-vs-aif-minimum-tickets/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "pms-aif-sif-india-compared",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/pms-vs-aif-minimum-tickets.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "pms-aif-sif-india-compared",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/02-pms-vs-aif-minimum-tickets.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/03-invoice-discounting-platforms-returns.md",
       "old_url_guess": "https://oriz.in/money-finance/alternatives/invoice-discounting-platforms-returns/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "alternative-investments-high-return-claims-india",
+      "status": "merged",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/invoice-discounting-platforms-returns.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "alternative-investments-high-return-claims-india",
+      "status": "merged",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/03-invoice-discounting-platforms-returns.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/04-fractional-real-estate-platforms.md",
       "old_url_guess": "https://oriz.in/money-finance/alternatives/fractional-real-estate-platforms/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "reits-invits-sm-reits-india",
+      "status": "merged",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/fractional-real-estate-platforms.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "reits-invits-sm-reits-india",
+      "status": "merged",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/04-fractional-real-estate-platforms.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/05-startup-equity-esop-valuation-truth.md",
       "old_url_guess": "https://oriz.in/money-finance/alternatives/startup-equity-esop-valuation-truth/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "startup-esop-unlisted-shares-india",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/startup-equity-esop-valuation-truth.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "startup-esop-unlisted-shares-india",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/05-startup-equity-esop-valuation-truth.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/06-whisky-wine-crowdfunding-platforms.md",
       "old_url_guess": "https://oriz.in/money-finance/alternatives/whisky-wine-crowdfunding-platforms/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "alternative-investments-high-return-claims-india",
+      "status": "merged",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/whisky-wine-crowdfunding-platforms.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "alternative-investments-high-return-claims-india",
+      "status": "merged",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/06-whisky-wine-crowdfunding-platforms.md"
     },
     {
       "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/07-32-avenues-20-percent-returns-compared.md",
       "old_url_guess": "https://oriz.in/money-finance/alternatives/32-avenues-20-percent-returns-compared/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "alternative-investments-high-return-claims-india",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/32-avenues-20-percent-returns-compared.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "alternative-investments-high-return-claims-india",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/07-32-avenues-20-percent-returns-compared.md"
     },
@@ -238,15 +238,15 @@
     {
       "old_path": "oriz-site/src/content/library/money-finance/investing/portfolio-management/01-bond-market-for-retail-rbi-retail-direct.md",
       "old_url_guess": "https://oriz.in/money-finance/investing/bond-market-for-retail-rbi-retail-direct/",
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "bonds-gsecs-rbi-retail-direct-india",
+      "status": "migrated",
       "hub": "invest"
     },
     {
       "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/bond-market-for-retail-rbi-retail-direct.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "bonds-gsecs-rbi-retail-direct-india",
+      "status": "migrated",
       "hub": "invest",
       "note": "duplicate of oriz-site/src/content/library/money-finance/investing/portfolio-management/01-bond-market-for-retail-rbi-retail-direct.md"
     },
