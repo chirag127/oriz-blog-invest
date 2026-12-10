@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  countProseWords,
   extractFaqs,
   extractHeadings,
   getAllPostSlugs,
@@ -66,6 +67,12 @@ describe('headings, FAQs, pagination, glossary and route helpers', () => {
       { id: 'intro', text: 'Intro', depth: 2 },
       { id: 'details', text: 'Details', depth: 3 },
     ]);
+  });
+
+  it('counts prose words between a block component and a later self-closing tag', () => {
+    const md =
+      '<Callout type="tip" title="T">\none two three\n</Callout>\n\nfour five six seven\n\n<ToolLink app="money" tool="sip" />\n\neight';
+    expect(countProseWords(md)).toBe(8);
   });
 
   it('extracts bold-line FAQ pairs', () => {

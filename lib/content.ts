@@ -169,7 +169,7 @@ export function extractFaqs(markdown: string): FaqEntry[] {
 export function countProseWords(markdown: string): number {
   const cleaned = markdown
     .replace(/```[\s\S]*?```/g, ' ')
-    .replace(/<[A-Z][A-Za-z0-9]*\b[\s\S]*?\/>/g, ' ')
+    .replace(/<[A-Z][A-Za-z0-9]*\b[^<>]*\/>/g, ' ')
     .replace(/<\/?[A-Z][A-Za-z0-9]*\b[^>]*>/g, ' ')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/[#*|>`_-]/g, ' ');
