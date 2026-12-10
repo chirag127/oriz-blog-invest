@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "@chirag127/layout/theme.css";
+@plugin "@tailwindcss/typography";
+/* Kit packages ship built JS; let Tailwind scan their class names. */
+@source "../node_modules/@chirag127/layout/dist";
+@source "../node_modules/@chirag127/consent/dist";
+@source "../node_modules/@chirag127/ads/dist";
+
+@theme inline {
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+html {
+  scroll-padding-top: 1rem;
+}
+
+/* Long tables scroll inside their wrapper, never the page. */
+.prose .table-wrap {
+  overflow-x: auto;
+}
+
+.prose .table-wrap table {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Glossary popovers use the native popover attribute (no JS) and CSS anchor positioning where supported. */
+.glossary-popover {
+  margin: 0;
+  inset: auto;
+  max-width: min(22rem, calc(100vw - 2rem));
+  position-try-fallbacks: flip-block, flip-inline;
+}
+
+@supports not (position-area: bottom) {
+  .glossary-popover {
+    inset: 0;
+    margin: auto;
+    height: fit-content;
+  }
+}
+
+.mermaid-figure svg {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

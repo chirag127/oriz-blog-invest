@@ -13,4 +13,4 @@ license: "MIT"
 
 - Posts: `content/<category>/<subcategory>/<slug>.mdx`. Post URLs are flat: `/blog/<slug>/` from the `slug` field.
 - Migration ledger: `migration.json` (one row per old item, with `status` migrated, merged or pending).
-- The site shell (Next.js static export) is built in a later stage in this same repo.
+- Site shell, routes, build, checks and deploy: [Site shell](site.md). The public post URL is `oriz.in/blog/invest/<slug>/`.
