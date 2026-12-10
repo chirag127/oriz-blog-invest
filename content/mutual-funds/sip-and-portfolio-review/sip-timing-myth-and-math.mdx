@@ -1,0 +1,195 @@
+---
+title: "SIP timing: the myth and the maths"
+description: "Does the SIP date matter? Is it bad to start a SIP at a market high? What happens if you pause during a crash? A plain walk through the arithmetic, with a worked crash example and the step-up SIP."
+slug: sip-timing-myth-and-math
+hub: invest
+category: mutual-funds
+subcategory: sip-and-portfolio-review
+tags: [sip, mutual-funds, rupee-cost-averaging, step-up-sip, behaviour, xirr]
+type: supporting
+tldr: "The SIP date barely matters over long periods, and starting at a market high is less harmful than waiting, because a SIP buys at many prices and the later instalments buy cheaply if the market falls. The costly timing decision is stopping a SIP in a fall: in our worked example, pausing for 12 months during a crash left about Rs 2.4 lakh less on Rs 4.8 lakh invested. Starting earlier and stepping up the SIP each year matter far more than the date."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf
+  - https://www.amfiindia.com/mutual-fund
+  - https://investor.sebi.gov.in/ssis/staying-invested-04.html
+  - https://www.sebi.gov.in/
+  - https://www.npci.org.in/
+  - https://www.finra.org/investors/insights/dollar-cost-averaging
+  - https://www.gov.uk/individual-savings-accounts
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how SIPs work using simple arithmetic and made-up price paths. It is not a forecast and does not recommend any fund. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- A SIP (systematic investment plan) buys a fixed rupee amount of a fund on a set date each month. When the price is low, the same rupees buy more units.
+- **The date** you pick changes long-run results very little. Pick the day after your salary arrives and forget it.
+- **Starting at a market high** is less of a problem than it feels, because only the first instalment buys at the high.
+- **Waiting for a fall** has a cost: the money sits idle, and people who wait rarely buy at the bottom.
+- **Pausing during a fall** is the expensive mistake. The units you skip are the cheapest ones.
+- **Starting early and stepping up** the amount each year move the result far more than any timing choice.
+
+India now has about 10 crore contributing SIP accounts, and SIP money ran at about Rs 32,000 crore a month in late 2026, according to AMFI. So these questions matter to a lot of people.
+
+This post is part of the [mutual funds guide](/blog/mutual-funds-india-guide/).
+
+## How a SIP buys units
+
+Say you invest Rs 10,000 every month. The fund's NAV is Rs 100 in month one, Rs 80 in month two and Rs 125 in month three.
+
+| Month | NAV | Amount | Units bought |
+| --- | --- | --- | --- |
+| 1 | Rs 100 | Rs 10,000 | 100.0 |
+| 2 | Rs 80 | Rs 10,000 | 125.0 |
+| 3 | Rs 125 | Rs 10,000 | 80.0 |
+| Total | | Rs 30,000 | 305.0 |
+
+Your average cost is Rs 30,000 / 305 = about Rs 98.4 a unit. The simple average of the three prices is Rs 101.7. A fixed rupee amount always buys more units when prices are low, so your average cost per unit is at or below the simple average price. This effect is called **rupee cost averaging**.
+
+It is real but often oversold. It does not guarantee a profit, and it does not beat investing a lump sum when markets rise steadily (the lump sum is invested for longer). What it does well is turn saving into an automatic habit and keep buying through falls without needing courage.
+
+## Myth 1: some SIP dates are better
+
+Over a month, the path of a fund's NAV is close to random compared with a 15 or 20-year horizon. A SIP on the 5th and one on the 25th buy at slightly different prices each month, but neither is reliably cheaper. Over hundreds of instalments the small differences mostly cancel out.
+
+The useful way to choose a date has nothing to do with markets:
+
+- Pick a date a day or two **after your salary** arrives, so the money is always there.
+- Avoid dates near large fixed payments, such as rent or an EMI, to prevent a bounced debit.
+- A failed SIP debit can carry a bank charge, and repeated failures can stop the SIP. Keep the account funded.
+
+## Myth 2: never start a SIP at a market high
+
+This fear treats a SIP as if it were one purchase. It is not. Only the first instalment buys at the high. If the market falls afterwards, every later instalment buys more units at lower prices.
+
+### A worked crash example
+
+Here is a made-up path to show the mechanics. It is not a forecast and not based on any real index.
+
+- Month 0: the NAV is 100, a market high.
+- Months 0 to 12: the NAV falls steadily to 50, a 50% crash.
+- Months 12 to 36: it recovers steadily back to 100.
+- Months 36 to 60: it rises 1% a month, ending at about 127.
+
+You invest Rs 10,000 at the start of each month for 60 months, Rs 6 lakh in total.
+
+<Chart
+  type="line"
+  title="Rs 10,000 a month through a crash: worked example"
+  xKey="month"
+  xLabel="Month"
+  yLabel="Rs thousand (price on its own scale)"
+  data={[
+    { month: 0, invested: 0, value: 0, price: 100 },
+    { month: 6, invested: 60, value: 51, price: 75 },
+    { month: 12, invested: 120, value: 81, price: 50 },
+    { month: 18, invested: 180, value: 169, price: 62.5 },
+    { month: 24, invested: 240, value: 270, price: 75 },
+    { month: 30, invested: 300, value: 380, price: 87.5 },
+    { month: 36, invested: 360, value: 499, price: 100 },
+    { month: 42, invested: 420, value: 592, price: 106.2 },
+    { month: 48, invested: 480, value: 691, price: 112.7 },
+    { month: 54, invested: 540, value: 795, price: 119.6 },
+    { month: 60, invested: 600, value: 906, price: 127 }
+  ]}
+  series={[
+    { key: "invested", label: "Total invested (Rs thousand)" },
+    { key: "value", label: "SIP value (Rs thousand)" },
+    { key: "price", label: "NAV" }
+  ]}
+  note="Author's calculation on a synthetic price path."
+/>
+
+What happens:
+
+| Strategy | Invested | Value at month 60 |
+| --- | --- | --- |
+| SIP every month from the high | Rs 6.0 lakh | about Rs 9.06 lakh |
+| All Rs 6 lakh at once at the high | Rs 6.0 lakh | about Rs 7.62 lakh |
+| SIP, but paused for months 3 to 14 (the worst of the fall) | Rs 4.8 lakh | about Rs 6.68 lakh |
+
+Three lessons:
+
+1. **The SIP started at the high still did well** in this path, because the months near the bottom bought units at half price. When the price was back at 100 in month 36, the SIP was already worth about Rs 4.99 lakh on Rs 3.6 lakh invested.
+2. **The lump sum did worse here,** because all of it bought at the top. In a market that rises without a fall, the lump sum would win instead. Neither method wins every time.
+3. **Pausing during the fall was the costly choice.** The paused investor put in Rs 1.2 lakh less and ended with about Rs 2.4 lakh less. The money they kept back would have bought the cheapest units of the whole period.
+
+## Myth 3: wait for a correction, then start
+
+Waiting has two costs. The first is time: money that sits in a savings account while you wait is not compounding. The second is behaviour: a person waiting for a 10% fall often does not buy when it comes, because at that point the news is bad and it feels like it will fall further. Many end up buying after the market has recovered, at a higher price than when they started waiting.
+
+The cost of starting late is large and certain. A Rs 10,000 monthly SIP, assumed to grow at 12% a year:
+
+| Start age | Years to 60 | Total paid in | Value at 60 |
+| --- | --- | --- | --- |
+| 25 | 35 | Rs 42 lakh | about Rs 5.51 crore |
+| 30 | 30 | Rs 36 lakh | about Rs 3.08 crore |
+| 35 | 25 | Rs 30 lakh | about Rs 1.70 crore |
+| 40 | 20 | Rs 24 lakh | about Rs 0.92 crore |
+
+Starting five years later costs far more than five years of instalments. Starting at 30 rather than 25 means Rs 6 lakh less paid in, but about Rs 2.4 crore less at 60, because the early money had the longest time to grow. (12% is an assumption for illustration. Real returns vary and can be much lower.)
+
+<ToolLink app="money" tool="sip" />
+
+## The step-up SIP: the refinement that matters
+
+If the date hardly matters, the amount matters a lot. A **step-up SIP** (also called top-up) raises the instalment by a set percentage once a year, often in line with pay rises. Most AMCs and platforms let you set this up once.
+
+Rs 10,000 a month for 25 years, assumed 12% a year:
+
+| SIP | Total paid in | Value after 25 years |
+| --- | --- | --- |
+| Flat Rs 10,000 | Rs 30 lakh | about Rs 1.70 crore |
+| Step up 5% a year | Rs 57 lakh | about Rs 2.48 crore |
+| Step up 10% a year | Rs 1.18 crore | about Rs 3.94 crore |
+| Step up 15% a year | Rs 2.55 crore | about Rs 6.77 crore |
+
+Two honest notes. The bigger result comes mainly from investing more money, not from a trick. And a step-up only works if your income rises; set a rate you can keep.
+
+A useful habit: when your salary rises, send part of the raise straight into the SIP before you get used to spending it.
+
+## When timing does matter: your own goal date
+
+Market timing is a poor tool. Your **goal timing** is not. As a goal gets close, a fall would hurt more because there is no time to recover. Two sensible moves:
+
+- **Move money out of equity before the goal, on a schedule.** For example, in the last two or three years before a known expense, shift a slice each year into debt or deposits.
+- **Use an STP for large lump sums.** A systematic transfer plan moves a big amount from a liquid fund into an equity fund in monthly parts. It reduces the regret of investing everything just before a fall. It does not raise expected returns.
+
+## How to measure your SIP properly
+
+A SIP's money goes in on many dates, so the simple "total gain divided by total invested" understates or overstates your result. Use **XIRR**, which treats each instalment as a dated cash flow and finds one yearly rate. Your CAS from CAMS, KFintech or MF Central gives the dates and amounts.
+
+<ToolLink app="money" tool="xirr" />
+
+## India and the world
+
+The idea is the same everywhere. In the US it is called dollar cost averaging, and FINRA's investor pages explain it in the same terms: it lowers the regret of buying at a bad moment but does not guarantee better returns than a lump sum. In the UK, regular monthly investing into a stocks and shares ISA works the same way inside a tax shelter. India's difference is scale and automation: SIPs here run on bank mandates through NPCI systems (NACH and UPI AutoPay), which makes the habit easy to keep and easy to stop. The ease of stopping is exactly the risk in a fall.
+
+## A short checklist
+
+1. Choose any date after salary day.
+2. Start now at the amount you can keep paying.
+3. Set a yearly step-up you can afford.
+4. Do not pause in a fall unless you truly need the cash.
+5. Shift out of equity on a schedule as each goal comes close.
+6. Check results once a year with XIRR, not daily.
+
+Related: [Direct vs regular mutual fund plans](/blog/direct-vs-regular-mutual-fund-plans/) and the [mutual funds guide](/blog/mutual-funds-india-guide/).
+
+## Sources
+
+- AMFI monthly note for October 2026 and AMFI data pages (SIP accounts and flows).
+- SEBI investor education (Jagrook) page on staying invested and tax.
+- NPCI for mandate systems (NACH, UPI AutoPay).
+- FINRA investor insight on dollar cost averaging. GOV.UK on ISAs.
+- All growth figures are the author's calculations on stated assumptions.
+
+Last checked on 11 December 2026.

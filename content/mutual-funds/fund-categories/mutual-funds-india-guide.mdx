@@ -1,0 +1,405 @@
+---
+title: "Mutual funds in India: the complete guide for 2026"
+description: "How Indian mutual funds work, how SEBI sorts them, what they really cost under the 2026 rules, how they are taxed in tax year 2026-27, and how to read, buy, track and review them. With global comparisons."
+slug: mutual-funds-india-guide
+hub: invest
+category: mutual-funds
+subcategory: fund-categories
+tags: [mutual-funds, index-funds, sip, expense-ratio, factsheet, sebi, amfi, capital-gains, rebalancing, xirr]
+type: pillar
+tldr: "A mutual fund pools money and buys a portfolio that you own in units priced at NAV. SEBI fixes what each category may hold, so read the category before the name. Cost is the one thing you control: the direct plan of a broad index fund is the cheapest way to own the market, and a 1% yearly fee can take about a quarter of a 30-year result. Equity funds are taxed at 20% if sold within 12 months and 12.5% above Rs 1.25 lakh of yearly long-term gains after that; debt-heavy funds are taxed at your slab rate. Track everything in one free CAS, measure returns with XIRR, and rebalance only when an asset class drifts 5 points from its target."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.amfiindia.com/mutual-fund
+  - https://www.amfiindia.com/uploads/AMFI_Monthly_Note_October2026_cd03bc1103.pdf
+  - https://www.sebi.gov.in/sebi_data/attachdocs/oct-2020/1602580413614.pdf
+  - https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792659909505.pdf
+  - https://investor.sebi.gov.in/ssis/staying-invested-04.html
+  - https://www.sbimf.com/docs/default-source/pdf/sbi-mf-tax-reckoner-fy-2026-27.pdf
+  - https://www.sebi.gov.in/sebi_data/attachdocs/jan-2025/1736224555418.pdf
+  - https://www.camsonline.com/
+  - https://www.mfcentral.com/
+  - https://www.niftyindices.com/
+  - https://www.spglobal.com/spdji/en/research-insights/spiva/
+  - https://icifactbook.org/pdf/2026-factbook-ch6.pdf
+  - https://www.irs.gov/taxtopics/tc409
+  - https://www.gov.uk/individual-savings-accounts
+  - https://www.esma.europa.eu/
+---
+
+<Callout type="warning" title="Not investment advice">
+This guide explains how mutual funds work and how the rules apply. It does not recommend any fund, AMC or platform, and it is not advice for your situation. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Rules and rates were last checked on 11 December 2026. Check the linked official pages before you act.
+</Callout>
+
+## In short
+
+- A mutual fund pools money from many people and buys a portfolio. You own units. The price of one unit is the NAV (net asset value), worked out once a day after the market closes.
+- SEBI sets the rules. Since 2017 every scheme must sit in one named category with fixed limits, so the category tells you more than the fund's name or its ads.
+- Cost is the part you control. Every fund has a direct plan with no distributor commission. Over long periods the fee gap between plans compounds into a large sum.
+- For tax year 2026-27, equity-oriented funds are taxed at 20% on gains from units held 12 months or less, and at 12.5% on long-term gains above Rs 1.25 lakh a year. Debt-heavy "specified" funds are taxed at your slab rate however long you hold them.
+- One free Consolidated Account Statement (CAS) shows all your funds. XIRR is the right way to measure SIP returns. A simple band rule tells you when to rebalance.
+
+India's fund industry is now large. AMFI's note for October 2026 reports about 10.00 crore contributing SIP accounts, Rs 32,160 crore of SIP money in that month and industry assets of about Rs 77.77 lakh crore. AMFI's November figures put monthly SIP money at about Rs 31,965 crore. These are AMFI's own numbers; see the sources at the end.
+
+This guide is the hub for the mutual funds category. Each section links to a deeper post where one exists.
+
+## How a mutual fund works
+
+A mutual fund in India is a trust. Several separate bodies run it, and the split is deliberate: no single party holds your money and also decides what to do with it.
+
+| Party | Job | What it means for you |
+| --- | --- | --- |
+| Sponsor | Sets up the fund house | Must meet SEBI's net worth and track record tests |
+| Trustees | Watch the AMC on behalf of investors | They can stop the AMC from breaking scheme rules |
+| AMC (asset management company) | Runs the schemes, employs fund managers | Earns its fee from the expense ratio |
+| Custodian | Holds the securities | Your shares and bonds are not on the AMC's books |
+| RTA (registrar, such as CAMS or KFintech) | Keeps unit records, processes buys and sells | Where your folio actually lives |
+| SEBI | Regulator | Writes the rules on categories, costs, disclosure and ads |
+| AMFI | Industry body | Publishes NAVs and data, registers distributors (ARN) |
+
+```mermaid
+flowchart LR
+  I[You, the investor] -- money --> R[RTA: CAMS or KFintech]
+  R -- units at NAV --> I
+  R -- pooled money --> S[Scheme portfolio]
+  A[AMC and fund manager] -- buy and sell orders --> S
+  C[Custodian] -- holds securities --> S
+  T[Trustees] -. oversee .-> A
+  SEBI[SEBI] -. regulates .-> A
+  SEBI -. regulates .-> T
+```
+
+Three facts follow from this design.
+
+1. **The NAV is not a price you bargain over.** It is the value of the portfolio divided by the units in issue. A fund with a NAV of Rs 20 is not "cheaper" than one at Rs 200. What matters is how much the NAV changes.
+2. **If the AMC fails, the portfolio does not vanish.** The securities sit with the custodian and belong to the scheme. Trustees can move the scheme to another AMC. Market risk stays with you; the risk of the company running away with the money is small.
+3. **Your units are recorded at the RTA, not at the app you used.** An app or a broker is only a doorway. This matters when an app shuts down: your folio still exists at CAMS or KFintech.
+
+## How SEBI sorts funds
+
+In October 2017 SEBI made every AMC fit its schemes into fixed categories and allowed only one scheme per category in most cases. Before that, two funds called "bluechip" could hold very different things. Now the category is a contract.
+
+### Market cap definitions
+
+SEBI ranks listed companies by full market value. AMFI publishes the list twice a year.
+
+| Group | Rank | Meaning |
+| --- | --- | --- |
+| Large cap | 1 to 100 | The 100 biggest listed companies |
+| Mid cap | 101 to 250 | The next 150 |
+| Small cap | 251 onwards | Everything smaller |
+
+### The main equity categories
+
+| Category | Core rule (minimum) | What you are really buying |
+| --- | --- | --- |
+| Large cap | 80% in large caps | The biggest companies, close to the Nifty 100 |
+| Mid cap | 65% in mid caps | Faster growth, deeper falls |
+| Small cap | 65% in small caps | The most volatile slice of the market |
+| Large and mid cap | 35% large and 35% mid | A fixed blend |
+| Multi cap | 25% each in large, mid and small | A forced spread across sizes (rule from 2020) |
+| Flexi cap | 65% in equity, any size | The manager picks the mix |
+| Focused | At most 30 stocks | A concentrated bet |
+| ELSS | 80% equity, 3-year lock-in | The tax-saving fund of the old regime |
+| Sectoral and thematic | 80% in one sector or theme | A narrow bet that can lag for years |
+| Value or contra | Must follow the stated style | Style tilt, one scheme per AMC |
+| Dividend yield | Mostly high-dividend stocks | Style tilt |
+
+### Debt, hybrid and other groups
+
+Debt funds are sorted mainly by how long their bonds run (overnight, liquid, ultra short, low, money market, short, medium, long) and by credit quality (corporate bond, credit risk, banking and PSU, gilt). Hybrid funds mix equity and debt in fixed bands: conservative, balanced or aggressive hybrid, dynamic asset allocation (balanced advantage), multi-asset, arbitrage and equity savings. Solution funds cover retirement and children's goals with lock-ins. The "other" group holds index funds, ETFs and fund of funds (FoF).
+
+<Callout type="tip" title="Read the category, then the benchmark">
+A fund's name is marketing. Its category says what it must hold, and its benchmark says what it promised to beat. A flexi cap fund compared with the Nifty 50 instead of a broad index like the Nifty 500 is choosing an easy target.
+</Callout>
+
+### The riskometer
+
+Every scheme shows a riskometer with six levels: Low, Low to Moderate, Moderate, Moderately High, High and Very High. Almost every equity fund shows "Very High". That label is about how much the value can swing, not about whether the fund is "bad". Use it to rule out funds that do not match the money's job, such as an equity fund for money you need next year.
+
+## Index funds and active funds
+
+An active fund pays a manager to pick securities and try to beat a benchmark. An index fund or ETF simply holds the benchmark's stocks in the benchmark's weights. Its result is the index return minus costs and small trading frictions, every year, by design.
+
+### Why the index route is the default for many people
+
+S&P Dow Jones Indices publishes the SPIVA India scorecard. It counts how many active funds in each category trailed their benchmark over 1, 3, 5 and 10 years. Read the latest edition yourself; the pattern over long windows has been that a large share of active large cap funds trail their index after fees. The reason is arithmetic, not bad managers: before costs, all investors together earn the market return, so after costs the average active investor must earn less than an index fund that costs very little.
+
+Active funds can still earn their fee in some places. Smaller company segments are less well researched, and some managers have long records. But you have to pick that manager in advance and then hold through the years they lag. Many investors do not.
+
+### The three numbers that judge an index fund
+
+SEBI requires funds to compare themselves with the **Total Return Index (TRI)**, which assumes dividends are reinvested. A fund that compares itself with a price index looks better than it is, because the price index leaves out dividends.
+
+| Number | What it is | What good looks like |
+| --- | --- | --- |
+| Expense ratio (direct plan) | Yearly fee as a share of assets | Low, and close to the cheapest funds on the same index |
+| Tracking difference | Fund return minus index TRI return over a period | Small and steady; this is the cost you actually bear |
+| Tracking error | How much that gap moves from period to period | Low; a noisy fund is harder to trust |
+
+Choose on tracking difference over several years. A fund with a slightly higher fee but tighter trading can deliver more than a cheaper fund that tracks badly.
+
+### Which index: Nifty 50, Nifty 100, Nifty 500 or Next 50
+
+| Index | Holds | Good to know |
+| --- | --- | --- |
+| Nifty 50 | The 50 largest companies | The top ten stocks are a large share of the index, and financials weigh heavily |
+| Nifty 100 | The top 100 | Close to what a large cap fund must hold |
+| Nifty Next 50 | Ranks 51 to 100 | Much more volatile; long spells of lagging the Nifty 50 |
+| Nifty Midcap 150 | Ranks 101 to 250 | Higher long-run growth so far, with deep falls |
+| Nifty 500 | The top 500, about the whole listed market | One fund for broad exposure, including mid and small caps |
+
+Two points matter more than the exact index. First, choosing between the broad large cap indices changes outcomes far less than adding or skipping mid and small caps. Second, whichever index you pick, the result depends mostly on whether you keep investing through bad years. Check index facts and methodology on the NSE Indices site (niftyindices.com) before you choose.
+
+Three common shapes for a core holding:
+
+- One broad fund, such as a Nifty 500 or Nifty 100 index fund. Simple, complete, cheap.
+- A split core, such as most in a Nifty 50 fund and a smaller part in a Midcap 150 fund. A deliberate tilt with more swing.
+- An index core plus one active fund you believe in, with the active part kept small.
+
+## What funds really cost
+
+### The 2026 expense framework
+
+The SEBI (Mutual Funds) Regulations, 2026 replaced the 1996 regulations. For costs, the new rules describe the expense ratio in parts. The **base expense ratio (BER)** is the fund house's own charge and is capped in slabs that fall as a scheme grows. Brokerage, transaction costs and statutory levies (GST, STT and stamp duty) are added on top. In short:
+
+> TER = BER + brokerage + transaction costs + statutory levies
+
+Fund notices describe the framework as applying from 1 April 2026. For the exact caps by scheme type and size, read the regulations and SEBI's consolidated circular rather than a summary; the numbers are long tables and SEBI revises them.
+
+What this means in practice: the expense ratio you see on the AMC's website (published daily) is the number to compare. Compare it with other funds in the same category and on the same plan.
+
+### Direct and regular plans
+
+Every scheme has a direct plan and a regular plan. They hold the same portfolio. The regular plan carries a higher expense ratio because it pays a trail commission to the distributor every year you stay invested. The NAVs drift apart slowly, and the gap compounds.
+
+The deeper post, [Direct vs regular mutual fund plans](/blog/direct-vs-regular-mutual-fund-plans/), works through the maths and the tax cost of switching.
+
+### Why small fees become large sums
+
+Fees are charged on your whole balance every year, not on your gains. That is why a fee that sounds tiny takes a large slice over decades. The chart below shows Rs 10 lakh invested once, before fees growing at 12% a year, after four different yearly costs. It is an illustration of compounding, not a forecast of any fund.
+
+<Chart
+  type="line"
+  title="Rs 10 lakh after costs, illustration at 12% a year before fees"
+  xKey="year"
+  xLabel="Years"
+  yLabel="Value in Rs lakh"
+  data={[
+    { year: 0, f01: 10, f05: 10, f10: 10, f18: 10 },
+    { year: 5, f01: 17.5, f05: 17.2, f10: 16.9, f18: 16.3 },
+    { year: 10, f01: 30.8, f05: 29.7, f10: 28.4, f18: 26.4 },
+    { year: 15, f01: 54, f05: 51.2, f10: 47.8, f18: 42.9 },
+    { year: 20, f01: 94.8, f05: 88.2, f10: 80.6, f18: 69.8 },
+    { year: 25, f01: 166.2, f05: 152, f10: 135.9, f18: 113.4 },
+    { year: 30, f01: 291.7, f05: 262, f10: 228.9, f18: 184.3 }
+  ]}
+  series={[
+    { key: "f01", label: "0.1% a year" },
+    { key: "f05", label: "0.5% a year" },
+    { key: "f10", label: "1.0% a year" },
+    { key: "f18", label: "1.8% a year" }
+  ]}
+  note="Author's calculation. Value = 10 x (1 + 0.12 - fee) ^ years."
+/>
+
+After 30 years, the 1% fee leaves about 24% less than a zero-fee path, and the 1.8% fee leaves about 37% less than the 0.1% path. The rule of thumb: at 12% growth, each 1% of yearly cost removes roughly a quarter of a 30-year result.
+
+### Other charges to know
+
+| Charge | When | Notes |
+| --- | --- | --- |
+| Exit load | When you sell within a set period | Set by each scheme, often 1% within one year for equity funds; none for most index funds after a short period. Check the scheme document. |
+| Stamp duty | On every purchase, including each SIP instalment | 0.005% of the amount invested, since 1 July 2020 |
+| STT | When you sell units of an equity-oriented fund | A small securities transaction tax, taken out of the sale value |
+| Transaction charge | Some regular-plan purchases through distributors | Only on larger first purchases; not in direct plans |
+
+### India and the world on cost
+
+In the US, the Investment Company Institute's 2026 Fact Book reports asset-weighted average expense ratios for 2025 of about 0.40% for equity mutual funds, about 0.05% for index equity mutual funds and about 0.14% for index equity ETFs. Indian index funds on the large indices are now in a similar low range, while active funds, especially regular plans, cost much more. Scale matters: the cheapest US index funds spread fixed costs over very large asset bases.
+
+## Ways to invest
+
+### Lump sum, SIP, STP and SWP
+
+| Method | What it does | Typical use |
+| --- | --- | --- |
+| Lump sum | Invests a whole amount at once | A bonus or a maturity amount |
+| SIP (systematic investment plan) | Buys a fixed amount on a set date each month | Investing from salary |
+| Step-up SIP | Raises the SIP amount once a year | Keeping pace with income |
+| STP (systematic transfer plan) | Moves money in instalments from one fund (often liquid) to another | Spreading a large sum over months |
+| SWP (systematic withdrawal plan) | Sells a fixed amount on a set date | Income in retirement |
+
+A SIP is a habit, not a market trick. The post [SIP timing: the myth and the maths](/blog/sip-timing-myth-and-math/) shows why the SIP date does not matter, why starting at a market high is less of a problem than people fear, and why pausing during a fall is the costly mistake.
+
+<ToolLink app="money" tool="sip" />
+
+### Opening an account
+
+1. **KYC once.** Complete KYC with a KYC registration agency through any AMC, RTA or platform. You need PAN, Aadhaar-based or other address proof, and a bank account in your name.
+2. **Pick a doorway.** You can buy direct plans on each AMC's own site, on MF Central (run by the two RTAs), on the stock exchanges' platforms through a broker, or through apps that offer direct plans. Check that any app you use is registered as a stock broker, an investment adviser or a distributor with the right credentials.
+3. **Choose demat or non-demat.** Units can sit in a folio at the RTA or in your demat account. Both are safe. Folios make SIPs and switches simple; demat keeps everything with your shares.
+4. **Add nominees.** Nomination makes transmission to your family far simpler. See the investor toolkit posts on KYC, nomination and transmission.
+
+### Liquid funds as a parking place
+
+Liquid funds hold very short debt and are the usual place to park money for weeks or months. Many offer an instant access facility to resident individuals: up to Rs 50,000 or 90% of the folio value, whichever is lower, per scheme per day. The rest arrives on the normal timeline. This makes a liquid fund useful for part of an emergency fund, but not a full replacement for a bank balance.
+
+## How mutual funds are taxed (tax year 2026-27)
+
+The Income-tax Act, 2025 applies from 1 April 2026 and uses the term "tax year". The rates below are the ones fund houses print in their 2026-27 tax reckoners and SEBI's investor education pages, carried forward by the Finance Act, 2026. The full rules, with section numbers and worked returns, belong in the Tax hub; this table is a summary.
+
+| Fund type | Short-term | Long-term | Holding period for long-term |
+| --- | --- | --- | --- |
+| Equity-oriented (65%+ in Indian equity) | 20% | 12.5% on gains above Rs 1.25 lakh a year (total across all equity sales) | More than 12 months |
+| Specified mutual funds (mostly debt) | Slab rate | Slab rate, no long-term concession | Not applicable |
+| Gold ETF (listed units) | Slab rate | 12.5% | More than 12 months |
+| Gold fund of funds and other non-equity, non-specified funds | Slab rate | 12.5% | More than 24 months |
+
+Add surcharge and cess where they apply. Dividends (IDCW payouts) are taxed at your slab rate, and TDS applies above a yearly threshold.
+
+<Callout type="info" title="Tax-aware habits">
+Switching from a regular plan to a direct plan, rebalancing, or moving between funds is a sale. It can create tax. You can spread sales of equity units across tax years so each year uses its own Rs 1.25 lakh long-term exemption. Units are treated as sold first-in, first-out.
+</Callout>
+
+### India and the world on fund tax
+
+| Country | How fund gains are taxed (simplified) | Main tax shelter |
+| --- | --- | --- |
+| India | 20% short-term and 12.5% long-term for equity funds above the exemption; debt funds at slab | No general shelter in the new regime; ELSS deduction only in the old regime |
+| United States | Long-term gains at 0%, 15% or 20% by income; short-term at ordinary rates (IRS Topic 409) | 401(k) and IRA accounts |
+| United Kingdom | Capital gains tax above a small allowance | ISA, up to a yearly allowance (see gov.uk) |
+| European Union | Set by each member state | Varies; UCITS funds are the common fund format |
+
+One practical point for people who move: US tax rules treat non-US mutual funds very harshly (the PFIC rules), and UK rules treat funds without "reporting status" harshly. If you may move abroad, read the global investing category before buying a lot of Indian funds.
+
+## Reading a factsheet in ten minutes
+
+Every AMC publishes a monthly factsheet for every scheme. Most people read only the returns table, which is the part built to impress. These checks matter more.
+
+1. **Benchmark match.** Is the fund compared with the right TRI for its category? Over 5 and 10 years, is it above it?
+2. **Direct-plan expense ratio.** Is it in line with similar funds on the same plan?
+3. **Rolling returns.** Calendar-year tables show one path. Rolling 3-year and 5-year returns across a long period show how often the fund disappointed.
+4. **Worst fall.** The deepest peak-to-trough fall tells you what a bad year will feel like. If you cannot sit through that number, the fund is wrong for you.
+5. **Portfolio turnover.** Very high turnover means more trading cost inside the fund.
+6. **Concentration.** How much do the top ten holdings weigh? How many stocks in total?
+7. **Overlap.** Two funds that share most of their holdings are one fund with two fees. A portfolio overlap check takes a minute.
+8. **Cash level.** Lots of cash in an equity fund for long periods means the manager is timing the market.
+9. **Debt fund quality.** For debt funds, compare the yield to maturity with others in the category. A yield far above peers means lower-rated paper is inside, whatever the label says.
+10. **The manager's commentary.** Does the stated style match the holdings, and does the commentary explain losses as clearly as gains?
+
+Things to ignore: the size of the fund on its own, star ratings, "best fund of the year" badges and payout history. SEBI's advertising code requires standard disclosures precisely because such badges tell you little about skill.
+
+| Risk ratio | What it says | How to use it |
+| --- | --- | --- |
+| Standard deviation | How much returns swing | Compare only within one category |
+| Beta | How much the fund moves with its benchmark | Above 1 amplifies both rises and falls |
+| Sharpe ratio | Return above the risk-free rate per unit of total swing | Higher is better, same category and period |
+| Alpha | Return beyond what beta explains | Look for it over 5 years or more, not one |
+
+## Tracking your funds: CAS and XIRR
+
+### One statement for everything
+
+The **Consolidated Account Statement (CAS)** lists every folio across all AMCs, linked by PAN. You can request it free from CAMS, KFintech or MF Central. If you have a demat account, the depository (CDSL or NSDL) also sends a monthly CAS that includes your shares. This one document replaces a pile of AMC statements and app screens.
+
+You can read a CAS PDF on your own device with the documents app; nothing is uploaded.
+
+<ToolLink app="documents" tool="pdf-text" />
+
+### Why XIRR and not "absolute return"
+
+With a SIP, money goes in at many dates. A simple "you invested Rs 2.4 lakh and it is now Rs 3.1 lakh" ignores that the last instalment was invested for one month and the first for years. **XIRR** finds the single yearly rate that makes all your dated payments grow into today's value. It is the honest number to compare with an FD rate or a fund's own CAGR.
+
+<ToolLink app="money" tool="xirr" />
+
+## Reviewing and rebalancing
+
+Rebalancing works best as a rule, not an annual event.
+
+1. **Set targets by asset class.** For example 60% equity, 30% debt, 10% gold. Treat all your equity funds as one block, all debt as one, and so on.
+2. **Set a band.** A common choice is plus or minus 5 percentage points of the whole portfolio. For a 60% equity target, act only below 55% or above 65%.
+3. **Check on fixed dates.** Once a quarter is enough. The calendar decides when you look; the band decides whether you act.
+4. **Use new money first.** Point fresh SIP money at the class that is below target. This often fixes drift with no sale and no tax.
+5. **If you must sell, check the tax first.** Prefer units already past 12 months and within the yearly long-term exemption.
+
+| Asset | Target | Act when |
+| --- | --- | --- |
+| Equity | 60% | Below 55% or above 65% |
+| Debt | 30% | Below 25% or above 35% |
+| Gold | 10% | Below 5% or above 15% |
+
+A simple spreadsheet does this: list units and NAVs from your CAS, total by class, work out each class's weight, subtract the target, and flag any gap bigger than 5 points. The trade amount is the gap times the portfolio value.
+
+Why 5 points: with very tight bands you trade often and pay costs for little benefit; with very wide bands your risk drifts far from what you chose. The exact number matters less than having one and following it.
+
+<ToolLink app="markets" tool="rebalance" />
+
+## Choosing a fund, step by step
+
+This is a process, not a pick. It works for any category.
+
+1. **Name the money's job and its date.** "Retirement in 25 years" and "a car in two years" need different funds. Money needed within about three years usually does not belong in equity.
+2. **Choose the asset class first.** Decide the share of equity, debt and gold for the goal. The fund comes second.
+3. **Choose the category.** For a long-term equity core, a broad index fund or a large cap or flexi cap fund is the usual starting point. For short money, look at liquid, money market or short duration debt funds, or bank deposits.
+4. **Decide index or active.** If you pick active, write down why you expect this manager to beat the index after costs, and what would make you leave.
+5. **Shortlist on cost and tracking.** Compare direct-plan expense ratios in the category. For index funds, compare tracking difference over several years and pick among the cheapest that track well.
+6. **Check the factsheet.** Use the ten-point list above, especially the benchmark, worst fall, concentration and overlap with what you already own.
+7. **Check the scheme document.** Exit load, lock-in, minimum SIP and the riskometer.
+8. **Set it up once.** Direct plan, growth option, nominees added, SIP on the day after salary, a yearly step-up if you can afford it.
+9. **Write a one-line rule for review.** For example: "Review once a year; replace only if the fund changes category, its costs rise well above peers, or an index fund trails its index by much more than its fee."
+
+<Callout type="tip" title="Fewer funds, clearer decisions">
+Each extra fund adds a line to track and usually adds overlap. A short list you understand is easier to hold through a bad year than a long list you collected.
+</Callout>
+
+## Mistakes that cost the most
+
+1. **Owning many funds that hold the same stocks.** Five large cap and flexi cap funds usually add up to an expensive index fund.
+2. **Choosing on last year's return.** Top performers in one year often fall back. Look at long rolling returns and costs instead.
+3. **Stopping SIPs in a fall.** The units you skip are the cheap ones.
+4. **Using equity funds for short goals.** Money needed within about three years usually belongs in debt or deposits.
+5. **Paying regular-plan fees for no advice.** If nobody reviews your plan with you, the trail commission buys nothing.
+6. **Ignoring tax when switching.** A switch is a sale. Plan the order and the tax year.
+7. **Trusting tips.** Anyone promising fixed or "guaranteed" returns from market-linked funds is breaking SEBI's rules.
+
+## Frequently asked questions
+
+**Is a lower NAV better?**
+No. NAV only reflects what the portfolio is worth per unit. Two funds with the same holdings grow by the same percentage whatever their NAV.
+
+**Are mutual funds safe?**
+The structure is safe: the securities sit with a custodian and the scheme is ring-fenced from the AMC. The value is not safe from market falls. Equity funds can drop sharply, and debt funds can lose money if a bond defaults or rates rise.
+
+**How many funds do I need?**
+Often two or three: a broad equity index fund, a debt fund or deposits for stability, and perhaps one more for a deliberate tilt. Many people own far more than they need.
+
+**Should I pick growth or IDCW?**
+For long-term wealth, the growth option keeps gains invested and lets you choose when to pay tax. IDCW payouts are taxed at slab rate in the year you receive them.
+
+**Can I invest as an NRI?**
+Usually yes, through NRE or NRO accounts, with extra KYC. Some AMCs do not accept investors resident in the US or Canada. See the global investing category.
+
+## Keep reading in this hub
+
+- [Direct vs regular mutual fund plans](/blog/direct-vs-regular-mutual-fund-plans/): the fee gap, the maths and switching without wasting tax.
+- [SIP timing: the myth and the maths](/blog/sip-timing-myth-and-math/): dates, market highs, crashes and step-ups.
+- [Gold investment options in India](/blog/gold-investment-options-india/): ETFs, gold funds, existing SGBs, jewellery and digital gold compared.
+- [P2P lending in India after the RBI rules](/blog/p2p-lending-india-rbi-rules/): why it is not an FD replacement.
+
+## Sources
+
+- AMFI, mutual fund data and the monthly note for October 2026 (SIP accounts, SIP flows, assets).
+- SEBI, circular on categorisation and rationalisation of schemes (October 2017) and the multi cap circular (October 2020).
+- SEBI (Mutual Funds) Regulations, 2026 and SEBI's consolidated circular on expenses.
+- SEBI investor education (Jagrook) page on tax, and AMC tax reckoners for 2026-27.
+- SEBI-filed scheme information documents for liquid funds (instant access limit).
+- CAMS and MF Central for the CAS. NSE Indices for index facts. S&P Dow Jones Indices for SPIVA.
+- ICI 2026 Investment Company Fact Book, chapter 6. IRS Topic 409. GOV.UK on ISAs. ESMA for EU fund rules.
+
+All rules last checked on 11 December 2026.

@@ -1,0 +1,911 @@
+{
+  "hub": "invest",
+  "generated": "2026-12-11",
+  "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
+  "counts": {
+    "pending": 91,
+    "merged": 23,
+    "migrated": 4
+  },
+  "items": [
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/01-crypto-tax-30-percent-vda-india.md",
+      "old_url_guess": "https://oriz.in/money-finance/alternatives/crypto-tax-30-percent-vda-india/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "VDA tax belongs to the tax hub (round 20 boundary rule); invest keeps crypto education only"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/crypto-tax-30-percent-vda-india.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/01-crypto-tax-30-percent-vda-india.md; VDA tax belongs to the tax hub (round 20 boundary rule); invest keeps crypto education only"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/02-pms-vs-aif-minimum-tickets.md",
+      "old_url_guess": "https://oriz.in/money-finance/alternatives/pms-vs-aif-minimum-tickets/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/pms-vs-aif-minimum-tickets.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/02-pms-vs-aif-minimum-tickets.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/03-invoice-discounting-platforms-returns.md",
+      "old_url_guess": "https://oriz.in/money-finance/alternatives/invoice-discounting-platforms-returns/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/invoice-discounting-platforms-returns.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/03-invoice-discounting-platforms-returns.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/04-fractional-real-estate-platforms.md",
+      "old_url_guess": "https://oriz.in/money-finance/alternatives/fractional-real-estate-platforms/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/fractional-real-estate-platforms.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/04-fractional-real-estate-platforms.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/05-startup-equity-esop-valuation-truth.md",
+      "old_url_guess": "https://oriz.in/money-finance/alternatives/startup-equity-esop-valuation-truth/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/startup-equity-esop-valuation-truth.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/05-startup-equity-esop-valuation-truth.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/06-whisky-wine-crowdfunding-platforms.md",
+      "old_url_guess": "https://oriz.in/money-finance/alternatives/whisky-wine-crowdfunding-platforms/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/whisky-wine-crowdfunding-platforms.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/06-whisky-wine-crowdfunding-platforms.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/alternatives/alternative-assets/07-32-avenues-20-percent-returns-compared.md",
+      "old_url_guess": "https://oriz.in/money-finance/alternatives/32-avenues-20-percent-returns-compared/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/32-avenues-20-percent-returns-compared.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/alternatives/alternative-assets/07-32-avenues-20-percent-returns-compared.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/gold/gold-in-india/01-digital-gold-vs-etf-vs-physical.md",
+      "old_url_guess": "https://oriz.in/money-finance/gold/digital-gold-vs-etf-vs-physical/",
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/digital-gold-vs-etf-vs-physical.md",
+      "old_url_guess": null,
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/gold/gold-in-india/01-digital-gold-vs-etf-vs-physical.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/gold/gold-in-india/02-sgb-2-5-interest-and-tax-freedom.md",
+      "old_url_guess": "https://oriz.in/money-finance/gold/sgb-2-5-interest-and-tax-freedom/",
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/sgb-2-5-interest-and-tax-freedom.md",
+      "old_url_guess": null,
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/gold/gold-in-india/02-sgb-2-5-interest-and-tax-freedom.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/gold/gold-in-india/03-gold-monetisation-scheme-gms.md",
+      "old_url_guess": "https://oriz.in/money-finance/gold/gold-monetisation-scheme-gms/",
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/gold-monetisation-scheme-gms.md",
+      "old_url_guess": null,
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/gold/gold-in-india/03-gold-monetisation-scheme-gms.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/gold/gold-in-india/04-gold-sgb-etf-jewellery-allocation.md",
+      "old_url_guess": "https://oriz.in/money-finance/gold/gold-sgb-etf-jewellery-allocation/",
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/gold-sgb-etf-jewellery-allocation.md",
+      "old_url_guess": null,
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/gold/gold-in-india/04-gold-sgb-etf-jewellery-allocation.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/investing/mutual-funds/01-mutual-fund-direct-vs-regular.md",
+      "old_url_guess": "https://oriz.in/money-finance/investing/mutual-fund-direct-vs-regular/",
+      "new_slug": "direct-vs-regular-mutual-fund-plans",
+      "status": "migrated",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/mutual-fund-direct-vs-regular.md",
+      "old_url_guess": null,
+      "new_slug": "direct-vs-regular-mutual-fund-plans",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/investing/mutual-funds/01-mutual-fund-direct-vs-regular.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/investing/mutual-funds/02-index-funds-india-nifty-50-vs-nifty-500.md",
+      "old_url_guess": "https://oriz.in/money-finance/investing/index-funds-india-nifty-50-vs-nifty-500/",
+      "new_slug": "mutual-funds-india-guide",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/index-funds-india-nifty-50-vs-nifty-500.md",
+      "old_url_guess": null,
+      "new_slug": "mutual-funds-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/investing/mutual-funds/02-index-funds-india-nifty-50-vs-nifty-500.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/investing/mutual-funds/03-sip-timing-myth-and-math.md",
+      "old_url_guess": "https://oriz.in/money-finance/investing/sip-timing-myth-and-math/",
+      "new_slug": "sip-timing-myth-and-math",
+      "status": "migrated",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/sip-timing-myth-and-math.md",
+      "old_url_guess": null,
+      "new_slug": "sip-timing-myth-and-math",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/investing/mutual-funds/03-sip-timing-myth-and-math.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/investing/mutual-funds/04-how-to-read-a-factsheet.md",
+      "old_url_guess": "https://oriz.in/money-finance/investing/how-to-read-a-factsheet/",
+      "new_slug": "mutual-funds-india-guide",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/how-to-read-a-factsheet.md",
+      "old_url_guess": null,
+      "new_slug": "mutual-funds-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/investing/mutual-funds/04-how-to-read-a-factsheet.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/investing/portfolio-management/01-bond-market-for-retail-rbi-retail-direct.md",
+      "old_url_guess": "https://oriz.in/money-finance/investing/bond-market-for-retail-rbi-retail-direct/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/bond-market-for-retail-rbi-retail-direct.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/investing/portfolio-management/01-bond-market-for-retail-rbi-retail-direct.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/investing/portfolio-management/02-p2p-lending-platforms-risks.md",
+      "old_url_guess": "https://oriz.in/money-finance/investing/p2p-lending-platforms-risks/",
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/p2p-lending-platforms-risks.md",
+      "old_url_guess": null,
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/investing/portfolio-management/02-p2p-lending-platforms-risks.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/investing/portfolio-management/03-dividend-income-taxation-slab-tds.md",
+      "old_url_guess": "https://oriz.in/money-finance/investing/dividend-income-taxation-slab-tds/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "tax computation; canonical post belongs in tax hub, invest links to it"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/dividend-income-taxation-slab-tds.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/investing/portfolio-management/03-dividend-income-taxation-slab-tds.md; tax computation; canonical post belongs in tax hub, invest links to it"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/01-excel-vs-apps-tracking-net-worth.md",
+      "old_url_guess": "https://oriz.in/money-finance/money-tools/excel-vs-apps-tracking-net-worth/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/excel-vs-apps-tracking-net-worth.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/01-excel-vs-apps-tracking-net-worth.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/02-fear-greed-index-api-tickertape.md",
+      "old_url_guess": "https://oriz.in/money-finance/money-tools/fear-greed-index-api-tickertape/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/fear-greed-index-api-tickertape.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/02-fear-greed-index-api-tickertape.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/03-portfolio-rebalancing-spreadsheet-method.md",
+      "old_url_guess": "https://oriz.in/money-finance/money-tools/portfolio-rebalancing-spreadsheet-method/",
+      "new_slug": "mutual-funds-india-guide",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/portfolio-rebalancing-spreadsheet-method.md",
+      "old_url_guess": null,
+      "new_slug": "mutual-funds-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/03-portfolio-rebalancing-spreadsheet-method.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/04-two-year-audit-your-own-portfolio.md",
+      "old_url_guess": "https://oriz.in/money-finance/money-tools/two-year-audit-your-own-portfolio/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/two-year-audit-your-own-portfolio.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/money-tools/tracking-and-audit/04-two-year-audit-your-own-portfolio.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/personal-finance/emergency-funds/01-emergency-fund-sizing.md",
+      "old_url_guess": "https://oriz.in/money-finance/personal-finance/emergency-fund-sizing/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/emergency-fund-sizing.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/emergency-funds/01-emergency-fund-sizing.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/01-zero-based-budgeting-india.md",
+      "old_url_guess": "https://oriz.in/money-finance/personal-finance/zero-based-budgeting-india/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/zero-based-budgeting-india.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/money-foundations/01-zero-based-budgeting-india.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/02-salary-arrivals-splitting-the-first-10000.md",
+      "old_url_guess": "https://oriz.in/money-finance/personal-finance/salary-arrivals-splitting-the-first-10000/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/salary-arrivals-splitting-the-first-10000.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/money-foundations/02-salary-arrivals-splitting-the-first-10000.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/03-inflation-the-real-number.md",
+      "old_url_guess": "https://oriz.in/money-finance/personal-finance/inflation-the-real-number/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/inflation-the-real-number.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/money-foundations/03-inflation-the-real-number.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/04-sinking-funds-irregular-expenses.md",
+      "old_url_guess": "https://oriz.in/money-finance/personal-finance/sinking-funds-irregular-expenses/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/sinking-funds-irregular-expenses.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/money-foundations/04-sinking-funds-irregular-expenses.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/05-money-blueprint-monthly-review-ritual.md",
+      "old_url_guess": "https://oriz.in/money-finance/personal-finance/money-blueprint-monthly-review-ritual/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/money-blueprint-monthly-review-ritual.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/personal-finance/money-foundations/05-money-blueprint-monthly-review-ritual.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/personal-finance/money-foundations/06-compound-interest-guide.md",
+      "old_url_guess": "https://oriz.in/money-finance/personal-finance/compound-interest-guide/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/01-epf-withdrawal-rules-and-taxes.md",
+      "old_url_guess": "https://oriz.in/money-finance/retirement/epf-withdrawal-rules-and-taxes/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/epf-withdrawal-rules-and-taxes.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/01-epf-withdrawal-rules-and-taxes.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/02-nps-tier-1-vs-tier-2-decoded.md",
+      "old_url_guess": "https://oriz.in/money-finance/retirement/nps-tier-1-vs-tier-2-decoded/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/nps-tier-1-vs-tier-2-decoded.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/02-nps-tier-1-vs-tier-2-decoded.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/03-ppf-vs-elss-15-year-licence.md",
+      "old_url_guess": "https://oriz.in/money-finance/retirement/ppf-vs-elss-15-year-licence/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/ppf-vs-elss-15-year-licence.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/03-ppf-vs-elss-15-year-licence.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/04-retirement-corpus-25x-30x-rule-india.md",
+      "old_url_guess": "https://oriz.in/money-finance/retirement/retirement-corpus-25x-30x-rule-india/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/retirement-corpus-25x-30x-rule-india.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/04-retirement-corpus-25x-30x-rule-india.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/05-annuity-options-lic-of-utility.md",
+      "old_url_guess": "https://oriz.in/money-finance/retirement/annuity-options-lic-of-utility/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/annuity-options-lic-of-utility.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/05-annuity-options-lic-of-utility.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/retirement/retirement-building/06-vrs-and-gratuity-tax-treatment.md",
+      "old_url_guess": "https://oriz.in/money-finance/retirement/vrs-and-gratuity-tax-treatment/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "tax computation; likely tax hub (salary-and-perquisites)"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/vrs-and-gratuity-tax-treatment.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/retirement/retirement-building/06-vrs-and-gratuity-tax-treatment.md; tax computation; likely tax hub (salary-and-perquisites)"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/01-reading-annual-report-first-hour.md",
+      "old_url_guess": "https://oriz.in/money-finance/stocks/reading-annual-report-first-hour/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/reading-annual-report-first-hour.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/01-reading-annual-report-first-hour.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/02-screen-and-shortlist-process.md",
+      "old_url_guess": "https://oriz.in/money-finance/stocks/screen-and-shortlist-process/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/screen-and-shortlist-process.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/02-screen-and-shortlist-process.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/03-value-traps-low-pe-stocks.md",
+      "old_url_guess": "https://oriz.in/money-finance/stocks/value-traps-low-pe-stocks/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/value-traps-low-pe-stocks.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/03-value-traps-low-pe-stocks.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/04-promoter-pledging-red-flags.md",
+      "old_url_guess": "https://oriz.in/money-finance/stocks/promoter-pledging-red-flags/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/promoter-pledging-red-flags.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/04-promoter-pledging-red-flags.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/05-related-party-transaction-detection.md",
+      "old_url_guess": "https://oriz.in/money-finance/stocks/related-party-transaction-detection/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/related-party-transaction-detection.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/05-related-party-transaction-detection.md"
+    },
+    {
+      "old_path": "oriz-site/src/content/library/money-finance/stocks/reading-companies/06-demerger-and-bonus-issue-mechanics.md",
+      "old_url_guess": "https://oriz.in/money-finance/stocks/demerger-and-bonus-issue-mechanics/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest"
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/demerger-and-bonus-issue-mechanics.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "duplicate of oriz-site/src/content/library/money-finance/stocks/reading-companies/06-demerger-and-bonus-issue-mechanics.md"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india/",
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india/part-1-how-it-works.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india/part-1-how-it-works/",
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india/part-2-rbi-regulations.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india/part-2-rbi-regulations/",
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india/part-3-platform-reviews.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india/part-3-platform-reviews/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "named platform reviews; needs the product-naming policy (taxonomy question: never name products vs neutral data tables)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india/part-4-npa-risk-analysis.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india/part-4-npa-risk-analysis/",
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india/part-5-tax-implications.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india/part-5-tax-implications/",
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india/part-6-comparison.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india/part-6-comparison/",
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india/part-7-strategy.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india/part-7-strategy/",
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india-directory/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-1-giants.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-1-giants/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-2-high-yield.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-2-high-yield/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-3-specialized.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-3-specialized/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-4-social-impact.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-4-social-impact/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-5-new-entrants.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-5-new-entrants/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-6-investment-apps.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-6-investment-apps/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-7-performance-analysis.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-7-performance-analysis/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+    },
+    {
+      "old_path": "oriz-site/content/blog/p2p-lending-india-directory/part-8-master-list.mdx",
+      "old_url_guess": "https://oriz.in/blog/p2p-lending-india-directory/part-8-master-list/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "platform directory; needs the product-naming policy and fresh RBI registration checks"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/index.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-01-multi-income-developer-stack.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-01-multi-income-developer-stack/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: careers or business hub"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-02-trading-prerequisites-syllabus.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-02-trading-prerequisites-syllabus/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-03-non-directional-option-strategies.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-03-non-directional-option-strategies/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-04-zero-cost-trading-apis-india.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-04-zero-cost-trading-apis-india/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-05-coding-vs-managed-platforms.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-05-coding-vs-managed-platforms/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-06-deep-dive-managed-algo-platforms.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-06-deep-dive-managed-algo-platforms/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-07-turso-edge-db-architecture.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-07-turso-edge-db-architecture/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: tech hub"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-08-python-paper-trading-engine.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-08-python-paper-trading-engine/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/algo-trading-and-apis or tech"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-09-coding-multi-strategy-bot.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-09-coding-multi-strategy-bot/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/algo-trading-and-apis or tech"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-10-risk-management-adjustments.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-10-risk-management-adjustments/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-11-active-income-freelance-saas.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-11-active-income-freelance-saas/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: business hub"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-13-directional-options-buying-momentum.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-13-directional-options-buying-momentum/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-14-futures-trading-arbitrage-mechanics.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-14-futures-trading-arbitrage-mechanics/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-15-systematic-equity-mtf-swing-trading.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-15-systematic-equity-mtf-swing-trading/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-16-compliance-adsense-launch-checklist.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-16-compliance-adsense-launch-checklist/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: business hub"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-17-complete-passive-investment-stack.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-17-complete-passive-investment-stack/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-18-asset-allocation-simulator.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-18-asset-allocation-simulator/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: invest stocks/derivatives-fno or algo-trading-and-apis (rules, SEBI loss studies, tax only; no strategies)"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/part-19-sovereign-developer-income-roadmap.mdx",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/part-19-sovereign-developer-income-roadmap/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: careers or business hub"
+    },
+    {
+      "old_path": "oriz-site/content/blog/wealth-and-options-automation/verylongprompt.md",
+      "old_url_guess": "https://oriz.in/blog/wealth-and-options-automation/verylongprompt/",
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "target: not an article (a writing prompt); keep until owner review"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+---
+title: "Direct vs regular mutual fund plans: what the commission really costs"
+description: "Direct and regular plans hold the same portfolio. The difference is a yearly trail commission. Here is what that gap costs over 10, 20 and 30 years, when a regular plan can still make sense, and how to switch without wasting tax."
+slug: direct-vs-regular-mutual-fund-plans
+hub: invest
+category: mutual-funds
+subcategory: costs-direct-vs-regular
+tags: [mutual-funds, direct-plan, regular-plan, expense-ratio, trail-commission, switching, capital-gains]
+type: supporting
+tldr: "Every Indian mutual fund scheme has a direct plan and a regular plan with the same portfolio. The regular plan costs more each year because it pays the distributor a trail commission for as long as you hold. On a Rs 10,000 monthly SIP, a 0.8-point gap leaves about Rs 7.4 lakh less after 20 years and about Rs 36.6 lakh less after 30 years in our illustration. A regular plan is worth it only if you get real, ongoing advice. Switching is a sale, so move future SIPs first and shift old units across tax years."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/
+  - https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792659909505.pdf
+  - https://www.amfiindia.com/mutual-fund
+  - https://investor.sebi.gov.in/ssis/staying-invested-04.html
+  - https://www.sbimf.com/docs/default-source/pdf/sbi-mf-tax-reckoner-fy-2026-27.pdf
+  - https://www.mfcentral.com/
+  - https://www.camsonline.com/
+  - https://www.fca.org.uk/
+  - https://www.esma.europa.eu/
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how mutual fund plans and their costs work. It does not recommend any fund, AMC, distributor or platform. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Figures are illustrations. Rules were last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- Since 1 January 2013, SEBI has required every scheme to offer a **direct plan** with no distributor commission, next to the **regular plan** that pays one.
+- Both plans hold exactly the same securities, run by the same manager. Only the expense ratio differs, so their NAVs drift apart a little every day.
+- The gap is a **trail commission**, paid out of the fund's assets every year you stay invested, not a one-time fee.
+- Small yearly gaps grow into large sums over decades because the fee is taken from your whole balance.
+- Switching from regular to direct is a redemption and a fresh purchase. It can create capital gains tax and exit loads, so plan it.
+
+This post is part of the [mutual funds guide](/blog/mutual-funds-india-guide/).
+
+## What is the same and what is different
+
+| | Direct plan | Regular plan |
+| --- | --- | --- |
+| Portfolio | Same | Same |
+| Fund manager | Same | Same |
+| Expense ratio | Lower | Higher, by the distributor's trail |
+| NAV | Higher over time | Lower over time |
+| Who you deal with | AMC, RTA, MF Central, or an app or adviser that offers direct plans | A mutual fund distributor (with an AMFI ARN code), bank or broker |
+| Who pays for advice | You, separately, if you want it | Built into the fund's expenses |
+
+Because the portfolio is identical, the direct plan's better result is not a prediction. It is arithmetic. Before costs the two plans earn the same. After costs the direct plan must come out ahead by roughly the fee gap every year.
+
+## How big is the gap?
+
+The gap varies by fund and by AMC. You can see it yourself: AMCs publish the expense ratio of both plans of every scheme on their websites every day, and AMFI collects scheme data. As a rough pattern:
+
+- **Index funds and ETFs:** both plans are cheap, so the gap is small in rupees. But since low cost is the whole point of an index fund, paying even a little extra for no service is hard to defend.
+- **Active equity funds:** the gap is often well under one percentage point but meaningful. Check the two numbers for the fund you hold.
+- **Debt and liquid funds:** the gap is smaller in points but large compared with what these funds earn.
+
+The SEBI (Mutual Funds) Regulations, 2026 split the expense ratio into a base expense ratio (the fund house's charge, capped in slabs by scheme size) plus brokerage, transaction costs and statutory levies. Distributor commissions come out of the fund's expenses, which is why the regular plan's total is higher.
+
+## The maths over time
+
+Take a Rs 10,000 monthly SIP. Assume the direct plan earns 11% a year after its costs, and the regular plan earns 10.2%, a gap of 0.8 points. These are round numbers chosen to show the effect, not a forecast for any fund.
+
+| Years | Direct plan value | Regular plan value | Gap | Gap as share of direct |
+| --- | --- | --- | --- | --- |
+| 10 | Rs 21.2 lakh | Rs 20.4 lakh | Rs 0.9 lakh | 4.2% |
+| 20 | Rs 81.6 lakh | Rs 74.1 lakh | Rs 7.4 lakh | 9.1% |
+| 30 | Rs 252.8 lakh | Rs 216.2 lakh | Rs 36.6 lakh | 14.5% |
+
+<Chart
+  type="line"
+  title="Rs 10,000 a month: direct vs regular, illustration"
+  xKey="year"
+  xLabel="Years"
+  yLabel="Value in Rs lakh"
+  data={[
+    { year: 0, direct: 0, regular: 0 },
+    { year: 5, direct: 7.9, regular: 7.8 },
+    { year: 10, direct: 21.2, regular: 20.4 },
+    { year: 15, direct: 43.7, regular: 40.8 },
+    { year: 20, direct: 81.6, regular: 74.1 },
+    { year: 25, direct: 145.3, regular: 128.2 },
+    { year: 30, direct: 252.8, regular: 216.2 }
+  ]}
+  series={[
+    { key: "direct", label: "Direct, 11% a year" },
+    { key: "regular", label: "Regular, 10.2% a year" }
+  ]}
+  note="Author's calculation, monthly compounding, SIP invested at the start of each month."
+/>
+
+A lump sum shows the effect even more clearly, because all the money is exposed to the fee for the whole period. Rs 10 lakh invested once, with the same two rates:
+
+| Years | Direct | Regular | Gap | Gap as share of direct |
+| --- | --- | --- | --- | --- |
+| 10 | Rs 28.4 lakh | Rs 26.4 lakh | Rs 2.0 lakh | 7.0% |
+| 20 | Rs 80.6 lakh | Rs 69.8 lakh | Rs 10.9 lakh | 13.5% |
+| 30 | Rs 228.9 lakh | Rs 184.3 lakh | Rs 44.7 lakh | 19.5% |
+
+Notice two things. The gap in rupees keeps growing faster than the years, because the lost amount would itself have compounded. And the SIP gap is smaller than the lump-sum gap only because recent SIP money has not been exposed to the fee for long.
+
+<ToolLink app="money" tool="sip" />
+
+## The trail never stops
+
+The commission in a regular plan is a trail: a percentage of your balance paid to the distributor every year for as long as you stay. A distributor who signed you up ten years ago is still paid on your folio today, even if you have not heard from them since. As your balance grows, the rupee amount of that commission grows too.
+
+SEBI banned upfront commissions in 2018, so the trail is now the main way distributors are paid. That is not wrong in itself. The question is whether you get something for it.
+
+## When a regular plan can make sense
+
+A regular plan is a bundle: the fund plus a person. The bundle can be worth it.
+
+- **You get real advice and you use it.** Someone helps you set an allocation, rebalance, avoid selling in a crash, add nominees and keep papers in order. One bad panic sale can cost more than many years of trail.
+- **The real alternative is nothing.** If you would never set up and run a direct SIP yourself, a regular SIP that you keep going is better than no investing at all.
+- **The amounts are small.** On a small SIP the rupee gap is a few hundred rupees a year. The case for switching grows with your balance.
+
+A simple test once a year: in the last twelve months, did anyone review your portfolio with you, suggest a change with reasons, or check your nominations? If the answer is no, you are paying for advice you do not receive.
+
+## Paying for advice the other way
+
+There is a second model. A **SEBI-registered investment adviser (RIA)** charges you a fee directly and must use direct plans for you. They cannot also earn commissions on the same client. This separates advice from product sales. You can check whether an adviser is registered on SEBI's website. A flat or percentage fee paid openly is often cheaper than a trail on a large portfolio, and you know exactly what you pay.
+
+## How to switch without wasting tax
+
+A switch from a regular plan to the direct plan of the same scheme is treated as selling one and buying the other. Tax and exit loads apply as for any sale.
+
+| What you hold | Tax on switching (tax year 2026-27) |
+| --- | --- |
+| Equity fund units held more than 12 months | 12.5% on long-term gains above Rs 1.25 lakh in the year (all equity long-term gains together) |
+| Equity fund units held 12 months or less | 20% on the gain |
+| Specified (mostly debt) fund units | Slab rate on the gain, however long held |
+
+Add surcharge and cess where they apply. Check the exit load in the scheme document, usually for units held under a year.
+
+A practical order of steps:
+
+1. **Start new money in the direct plan now.** Stop the regular SIP and start a direct SIP. This costs nothing and fixes the future.
+2. **Move old units that carry no tax first.** Units with small gains, or with losses, can move cheaply. Losses can also offset gains.
+3. **Move units past 12 months, within the yearly exemption.** Sell up to the amount that keeps long-term equity gains near Rs 1.25 lakh in each tax year, and buy the direct plan. Repeat next year.
+4. **Leave units under 12 months until they cross 12 months,** unless the gain is tiny.
+5. **Keep a record.** Your capital gains statement from the RTA shows the cost and dates. Units are treated as sold first-in, first-out.
+
+Sometimes doing nothing with the old units is reasonable: if the gains are large and the gap is small, the tax today can outweigh years of fee savings. Run the numbers for your folio.
+
+## How to tell which plan you hold
+
+- Your CAS and account statement show the plan name. Direct plans say "Direct" in the name.
+- If there is an ARN code next to the folio, a distributor is attached. "Direct" folios show no ARN or show "Direct".
+- You can request a free CAS from CAMS, KFintech or MF Central and check every folio at once.
+
+## India and the world
+
+India is not alone in separating advice from products. The UK banned commission on investment advice in 2013 (the Retail Distribution Review), so UK advisers charge clients directly. The EU's MiFID II rules require independent advisers not to keep commissions and require cost disclosure. In the US, many brokers sell funds with no commission and advisers often charge a yearly fee on assets. India's approach keeps both routes open but makes the choice visible: the direct plan exists for every scheme, and the expense ratio of both plans is public.
+
+## Summary
+
+- The direct plan is the same fund with a lower fee.
+- The yearly gap looks small and compounds into a large sum.
+- A regular plan is only worth it if you get advice you would otherwise lack.
+- Switch future money first, then move old units across tax years.
+
+Related: [SIP timing: the myth and the maths](/blog/sip-timing-myth-and-math/) and the [mutual funds guide](/blog/mutual-funds-india-guide/).
+
+## Sources
+
+- SEBI circular of September 2012 on direct plans (effective 1 January 2013).
+- SEBI (Mutual Funds) Regulations, 2026 on expense ratio structure.
+- AMFI scheme data and AMC expense ratio disclosures.
+- SEBI investor education page on tax; AMC tax reckoners for 2026-27.
+- SEBI (Investment Advisers) Regulations, 2013.
+- FCA page on the Retail Distribution Review. ESMA pages on MiFID II investor protection.
+
+All rules last checked on 11 December 2026.
