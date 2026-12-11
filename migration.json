@@ -4,7 +4,7 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 232,
+    "merged": 238,
     "migrated": 89,
     "other": 0
   },
@@ -2573,6 +2573,54 @@
       "status": "merged",
       "hub": "invest",
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the corporate actions post: three records that must agree, ISIN-first ledger example, reconciliation routine."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/cagr-versus-xirr.mdx",
+      "old_url_guess": null,
+      "new_slug": "xirr-twr-portfolio-return-rebalancing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded, same reason as other arthanomy rows). TWR vs XIRR was already covered; added 'CAGR answers a different question' with a recomputed contribution-led example (naive CAGR about 53% vs TWR 6.86% vs XIRR 6.02%)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/compounding-discrete-and-continuous.mdx",
+      "old_url_guess": null,
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into Stage 3 of the planning pillar: recomputed compounding-frequency and EAR table (annual to continuous), discounting note and Rule of 72 accuracy check."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/compounding-over-decades.mdx",
+      "old_url_guess": null,
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into Stage 3: 85% of 40-year value added in the last 20 years, early-10 vs late-30 saver (Rs 3.06 crore vs Rs 1.81 crore, recomputed) and the missed-decade growth factor."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/defining-goals-and-horizons.mdx",
+      "old_url_guess": null,
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into Stage 4 as 'Sizing one goal, step by step' (Rs 20 lakh in 12 years inflates to Rs 40.2 lakh, about Rs 14,400 a month at an assumed 10%) and a goal-ranking rule."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/deflating-returns-with-cpi.mdx",
+      "old_url_guess": null,
+      "new_slug": "inflation-and-real-returns-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into the inflation post as 'Deflating a return from index levels': four-year worked example (3.50% real a year, recomputed), subtraction bias, choice of index, MoSPI CPI rebase to 2024=100 released 12 Feb 2026 (verified via PIB) and linking rules."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/diversification-and-its-mathematics.mdx",
+      "old_url_guess": null,
+      "new_slug": "asset-allocation-diversification-maths-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Two-asset formula was already covered; added an N-asset volatility table recomputed at 20% volatility and 0.3 correlation (floor about 11%) and the point that diversification lowers risk, not expected return."
     }
   ]
 }

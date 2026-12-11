@@ -102,6 +102,21 @@ Four traps catch investors who trust a spreadsheet XIRR blindly:
 
 <ToolLink app="documents" tool="pdf-text" />
 
+### CAGR answers a different question
+
+**CAGR** (compound annual growth rate) uses only two points: a start value, an end value and the time between them. It ignores every rupee added or taken out in between. That is fine for one lump sum with no further cash flows. It is wrong for a portfolio that receives fresh money.
+
+**Author's calculation (fictional).** You invest Rs 1 lakh. The fund returns -10%, +20% and +15% in years 1 to 3. At the start of year 4 you add Rs 4 lakh, and the fund returns +5% in year 4. The portfolio ends at about **Rs 5.50 lakh**.
+
+| Measure | Result | Why |
+| --- | --- | --- |
+| "CAGR" from Rs 1 lakh to Rs 5.50 lakh over 4 years | about **53% a year** | Counts your own Rs 4 lakh deposit as if it were investment growth |
+| Fund's time-weighted return | about **6.86% a year** | Links the four yearly returns, ignoring your cash flows |
+| Your XIRR | about **6.02% a year** | Most of your money was invested only in the weakest-return final year |
+| Actual profit | about **Rs 50,400** on Rs 5 lakh paid in | The rupee outcome behind the percentages |
+
+A portfolio value that rises because you keep adding money can show a huge "CAGR" on a modest return. Use CAGR for a single lump sum or an index level, XIRR for your own money, and the time-weighted return to judge the fund. All three are nominal and before tax unless stated.
+
 ## Staged investing vs lump sum: honest path maths
 
 Investing monthly from salary is not a choice against a lump sum — you cannot invest next month's salary today. The real choice arises when you already hold a lump sum (a bonus, property sale or maturity proceeds) and decide whether to invest it at once or stage it via an STP.

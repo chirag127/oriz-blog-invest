@@ -74,6 +74,24 @@ If debt also falls 10% in the same crisis (for example, credit-risk debt), the p
 
 <ToolLink app="markets" tool="rebalance" />
 
+### Adding more assets: what diversification cannot remove
+
+The expected return of a portfolio is the weighted average of its parts, so diversification does not raise it. What falls is volatility, and only down to a floor set by the average correlation.
+
+**Author's calculation (fictional).** Equal weights in N assets, each with 20% volatility and a correlation of 0.3 with every other:
+
+| Number of assets | Portfolio volatility |
+| --- | --- |
+| 1 | 20.0% |
+| 2 | 16.1% |
+| 5 | 13.3% |
+| 10 | 12.2% |
+| 20 | 11.6% |
+| 50 | 11.2% |
+| 1,000 | 11.0% |
+
+The floor is about 11.0% (20% x the square root of 0.3). Going from 1 to 10 holdings does most of the work; going from 20 to 1,000 barely helps. The part that remains is market-wide risk, which only a different asset class, such as high-quality debt or gold, can dilute. Correlations are estimated from history and tend to rise in a crisis, so the benefit can shrink exactly when you need it.
+
 ## Capital weights are not risk weights
 
 **Author's calculation (fictional).** A Rs 10 lakh portfolio holds 60% in asset A and 40% in asset B. Assume expected returns of 10% and 6%, volatilities of 20% and 10%, and correlation 0.2.
