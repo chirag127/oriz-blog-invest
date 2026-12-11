@@ -88,6 +88,22 @@ The gap between arithmetic and compound growth is **volatility drag**, approxima
 
 At 20% annual volatility (`0.20`), `0.20^2 / 2 = 2%` of drag — turning a 10% average into roughly 8% compound wealth growth. That is why two funds with the same average yearly return do not build the same corpus if one swings wildly.
 
+### Mean, median and the outlier problem
+
+An average is a sum divided by a count, so one extreme year moves it by roughly that year's size divided by the number of years. The **median** (the middle value when the years are sorted) depends only on order, so the size of an outlier cannot move it.
+
+**Author's calculation (fictional), ten yearly returns:** 8%, 12%, -5%, 15%, 10%, 7%, 9%, 11%, -20% and 65%.
+
+| Measure | All ten years | Without the 65% year |
+| --- | --- | --- |
+| Arithmetic mean | 11.20% | 5.22% |
+| Median | 9.50% | 9.00% |
+| Compound (geometric) return | 9.53% | 4.65% |
+
+One exceptional year lifts the mean by about 6 points and more than doubles the compound return, while the median barely moves. Two further measures sit in between: a **trimmed mean** that drops the best and worst year gives 8.38%, and a **winsorised mean** that caps them at the next value (-5% and 15%) gives 7.70%.
+
+What to take from this: when a fund or product quotes a high average, ask for the median and the year-by-year figures. A large gap between mean and median means a few extreme periods drive the headline, and a short history describes the sample, not the future.
+
 ## Worked example: how start dates change the headline
 
 **Author's calculation (fictional).** An asset returns **-20%** in Year 1, **+30%** in Year 2 and **+10%** in Year 3.

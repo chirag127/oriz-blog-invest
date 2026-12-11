@@ -1,0 +1,169 @@
+---
+title: "NPV, IRR and annuity maths for Indian investors: present value, future value and when the percentage misleads"
+description: "The time-value formulas behind SIP, pension, loan and project calculators: present and future value of a level stream, annuity due, perpetuities and growing annuities, net present value in rupees, internal rate of return, the reinvestment assumption, ranking conflicts and multiple IRRs, with worked Indian examples."
+slug: npv-irr-annuity-present-future-value-india
+hub: invest
+category: investor-toolkit
+subcategory: calculators-explained
+tags: [npv, irr, present-value, future-value, annuity, time-value-of-money, sip-maths, calculators]
+type: supporting
+tldr: "A level stream of payments has an exact present value and future value, and both come from one geometric series. In our example, Rs 10,000 a month for 20 years is worth about Rs 11.96 lakh today at 8% a year, Rs 13.96 lakh at 6% and Rs 10.36 lakh at 10%: the discount rate is the whole answer. Paying at the start of each period (annuity due) adds exactly one period of interest. Net present value (NPV) discounts every dated cash flow at your opportunity cost and reports value added in rupees; internal rate of return (IRR) is the rate that makes NPV zero. They can disagree: in our two-project example, the project with the higher IRR (15.24% against 14.87%) has the lower NPV at every rate below about 14.4%. When ranking conflicts or cash flows change sign more than once, trust NPV in rupees."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://investor.sebi.gov.in/
+  - https://www.amfiindia.com/investor-corner
+  - https://www.rbi.org.in/
+  - https://pages.stern.nyu.edu/~adamodar/
+  - https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains the arithmetic behind common finance calculators. Every rate and cash flow below is a fictional input chosen to show the method, not a forecast or a recommendation. A formula is exact; its inputs are not. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Present value (PV)** asks what a future stream is worth today. **Future value (FV)** asks what a stream grows to.
+- **A level stream (annuity)** has a closed-form PV and FV. Paying at the start of each period (**annuity due**) is worth exactly one period of interest more.
+- **A perpetuity** is worth payment divided by rate. A **growing** one is finite only while the discount rate is above the growth rate.
+- **NPV** reports value added in rupees at your opportunity cost. **IRR** is the rate that sets NPV to zero.
+- **IRR can mislead** when projects differ in size or timing, or when cash flows change sign more than once. Then use NPV.
+
+For returns on your own dated SIPs and withdrawals, see [XIRR and time-weighted returns](/blog/xirr-twr-portfolio-return-rebalancing-india/). For valuing a company with the same tools, see [DCF and valuation multiples](/blog/dcf-and-valuation-multiples-india/).
+
+## Present and future value of a level stream
+
+For a payment P each period, a rate i per period and n periods, paid at the end of each period (an **ordinary annuity**):
+
+> PV = P x (1 - (1 + i)^-n) / i
+
+> FV = P x ((1 + i)^n - 1) / i
+
+Both come from adding a geometric series: each payment is the previous one discounted (or grown) by one more factor of (1 + i), and the series sums to the closed forms above.
+
+### Annuity due: paying at the start
+
+If each payment arrives one period earlier, multiply either formula by (1 + i). A SIP that invests on the first of each month is an annuity due; a loan EMI paid at month-end is an ordinary annuity.
+
+**Author's calculation (fictional), monthly rate 1% (about 12.68% a year), 240 months, Rs 10,000 a month:**
+
+| Timing | Future value after 20 years |
+| --- | --- |
+| End of each month | about Rs 98.93 lakh |
+| Start of each month | about Rs 99.91 lakh |
+
+The difference is exactly one month's growth on the whole stream, about 1%.
+
+<ToolLink app="money" tool="sip" />
+
+## The discount rate is the whole answer
+
+**Author's calculation.** What is Rs 10,000 a month for 20 years (240 payments, end of month) worth today?
+
+| Annual discount rate (monthly = annual / 12) | Present value |
+| --- | --- |
+| 6% | about Rs 13.96 lakh |
+| 8% | about Rs 11.96 lakh |
+| 10% | about Rs 10.36 lakh |
+
+The formula is exact. The rate is a choice: a contract rate, a bond yield, or your own estimate of opportunity cost. Always state which one you used. A pension quote, a lease or an insurance "guaranteed income" plan can look rich or poor depending only on that choice.
+
+<Chart
+  type="bar"
+  title="Present value of Rs 10,000 a month for 20 years at three discount rates (Rs lakh)"
+  xKey="rate"
+  xLabel="Annual discount rate"
+  yLabel="Present value (Rs lakh)"
+  data={[
+    { rate: "6%", pv: 13.96 },
+    { rate: "8%", pv: 11.96 },
+    { rate: "10%", pv: 10.36 }
+  ]}
+  series={[{ key: "pv", label: "Present value" }]}
+  note="Author's calculation, end-of-month payments, monthly rate equal to annual rate divided by 12."
+/>
+
+## Perpetuities and growing streams
+
+- **Level perpetuity:** PV = P / i. Rs 1,20,000 a year forever at 6% is worth Rs 20 lakh.
+- **Growing perpetuity:** PV = P / (i - g). If that Rs 1,20,000 grows 4% a year, it is worth Rs 60 lakh. If g reaches or passes i, the formula breaks: it gives an infinite or negative number, not a real value.
+- **Growing annuity for n years:** PV = P / (i - g) x (1 - ((1 + g) / (1 + i))^n).
+
+**Author's calculation (fictional).** A retirement need of Rs 6 lakh in year one, rising 6% a year with inflation for 25 years, discounted at 8%, has a present value of about **Rs 1.12 crore**. The same Rs 6 lakh held flat for 25 years is worth only about **Rs 64 lakh**. Ignoring growth understates the corpus by over 40%. For how corpus rules handle this, see [the 25x and 30x retirement corpus rule](/blog/retirement-corpus-25x-30x-india/).
+
+What the formulas leave out: inflation indexation of the payer, the payer's credit risk, and (for pensions) how long you live. Those need separate judgement.
+
+## Net present value: value added in rupees
+
+NPV discounts every dated cash flow, including the first outlay, at your opportunity cost r:
+
+> NPV = sum of CF_t / (1 + r)^t
+
+A positive NPV means the stream beats the alternative that earns r. The answer is in rupees, so it scales with the size of the decision.
+
+## Internal rate of return: the rate that zeroes NPV
+
+IRR is the r at which NPV equals zero. It has no closed form; calculators find it by trial. Being a percentage makes it easy to compare, and that is also where it goes wrong.
+
+### Worked example: when IRR and NPV disagree
+
+**Author's calculation (fictional).** Two uses of Rs 1,00,000:
+
+- **Project A:** Rs 30,000 a year for 5 years.
+- **Project B:** nothing for four years, then Rs 2,00,000 in year 5.
+
+| Discount rate | NPV of A | NPV of B | Higher NPV |
+| --- | --- | --- | --- |
+| 8% | Rs 19,781 | Rs 36,117 | B |
+| 10% | Rs 13,724 | Rs 24,184 | B |
+| 12% | Rs 8,143 | Rs 13,485 | B |
+| 14% | Rs 2,992 | Rs 3,874 | B |
+| 16% | -Rs 1,771 | -Rs 4,777 | A |
+| **IRR** | **15.24%** | **14.87%** | A |
+
+A has the higher IRR, but B adds more value at every opportunity cost below the **crossover rate of about 14.4%**, because B's money comes later and is more sensitive to the rate. If your realistic alternative earns 10%, B is worth about Rs 10,460 more today despite its lower IRR.
+
+### The reinvestment assumption
+
+IRR implicitly assumes each interim cash flow is reinvested at the IRR itself. NPV assumes reinvestment at r. If you can only reinvest A's yearly Rs 30,000 at 10%, A's ending value is about Rs 1,83,153, a **modified IRR (MIRR) of about 12.87%**, well below its 15.24% IRR and below B's 14.87% (B has no interim cash to reinvest).
+
+### Multiple IRRs
+
+When cash flows change sign more than once, there can be more than one IRR. The flows -1,000, +6,000, -11,000, +6,000 have NPV of zero at **0%, 100% and 200%**. None of these is "the" return. The number of sign changes is the most positive IRRs you can get. In such cases, report NPV at a stated rate.
+
+## Where Indian investors meet these formulas
+
+| Situation | Formula | Watch for |
+| --- | --- | --- |
+| SIP projection | FV of annuity due | Assumed return is an estimate, not a promise |
+| Home loan EMI | PV of ordinary annuity solved for P | Processing fees raise the true rate; see the XIRR post |
+| Pension or annuity quote | PV of level or growing stream | Annuity rate vs inflation; see [annuities vs SWP](/blog/annuities-vs-swp-retirement-income-india/) |
+| "Guaranteed income" insurance plan | IRR of premiums and payouts | Many quote payouts, not the IRR; compute it yourself |
+| Business or property decision | NPV and IRR | Ranking conflicts, multiple IRRs |
+
+## India and the world
+
+These are the same formulas taught in finance courses worldwide and used in US and UK pension and loan disclosures. In the EU, consumer credit rules require an annual percentage rate of charge (APRC), which is an IRR on all borrower cash flows including fees. India has no single equivalent for every retail product, so investors often need to compute the IRR of an insurance or annuity plan themselves.
+
+## Checklist
+
+1. Write down timing (start or end of period), currency and compounding before using any formula.
+2. State the discount rate and why you chose it; test at least two rates.
+3. Check that growth stays below the discount rate in any growing formula.
+4. When comparing projects, compare NPV at your real opportunity cost, not just IRR.
+5. Count sign changes; with more than one, do not trust a single IRR.
+
+## Sources
+
+- SEBI and AMFI investor education material on SIPs and compounding.
+- RBI material on loan and deposit interest conventions.
+- Aswath Damodaran's public corporate finance materials (NYU Stern) for NPV, IRR and MIRR conventions; an academic framework, not Indian law.
+- US SEC investor.gov compound interest calculator, for the comparison.
+- All figures are the author's calculations on fictional inputs.
+
+Last checked on 11 December 2026.

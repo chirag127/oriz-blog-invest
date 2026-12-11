@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 205,
-    "migrated": 88,
+    "merged": 209,
+    "migrated": 89,
     "other": 0
   },
   "items": [
@@ -2349,6 +2349,46 @@
       "status": "migrated",
       "hub": "invest",
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new crypto-scams post (sensitive: true): liquidity pools, honeypots, warning signals, 1% a day compounding (37.78x a year), drained-pool loss, screening steps."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/npv-and-internal-rate-of-return.mdx",
+      "old_url_guess": null,
+      "new_slug": "npv-irr-annuity-present-future-value-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new calculators-explained post: NPV vs IRR two-project example recomputed (IRR 15.24% vs 14.87%, crossover about 14.4%), MIRR 12.87% at 10% reinvestment, multiple-IRR example (0%, 100%, 200%); combined with the annuity article."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/present-and-future-value-of-annuities.mdx",
+      "old_url_guess": null,
+      "new_slug": "npv-irr-annuity-present-future-value-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). PV/FV of ordinary annuity and annuity due, perpetuities, growing annuities (Rs 1.12 crore vs Rs 64 lakh) and discount-rate sensitivity (Rs 13.96 / 11.96 / 10.36 lakh) folded into the new NPV and annuity post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/mean-median-and-outliers.mdx",
+      "old_url_guess": null,
+      "new_slug": "what-investment-return-actually-means-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Mean vs median vs geometric on a fictional ten-year series with one 65% outlier (11.20% / 9.50% / 9.53%; without it 5.22% / 9.00% / 4.65%), trimmed and winsorised means added to the arithmetic-vs-compounding section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/net-worth-tracking-systems.mdx",
+      "old_url_guess": null,
+      "new_slug": "net-worth-tracking-excel-vs-apps",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Update cadence table, monthly net-worth bridge with EMI principal as net-worth neutral (Rs 50 lakh to Rs 50.77 lakh) and the insurance/inheritance exclusion added to the reconciliation section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nomination-and-transmission-setup.mdx",
+      "old_url_guess": null,
+      "new_slug": "nomination-transmission-investments-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Account-by-account yearly nomination audit table and the no-nomination transmission route (succession documents, varying small-value affidavit limits) added to the common mistakes section."
     }
   ]
 }
