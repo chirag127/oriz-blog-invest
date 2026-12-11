@@ -14,7 +14,7 @@ generated:
 - Next.js 16.5.1 App Router, `output: 'export'`, `trailingSlash: true`, `basePath: '/blog/tax'`. Built with webpack (`next build --webpack`).
 - MDX through `fumadocs-mdx` 16.1.1 (macro API). `lib/collections.ts` declares the `posts` collection with `defineDocs({ dir: 'content' })`; the loader turns it into static imports at build time. `source.config.ts` holds global MDX options.
 - `fumadocs-ui` 16.20.4 for MDX parts (headings, tables, Callout, code, InlineTOC) and `fumadocs-core/toc` for the right-hand TOC. The Fumadocs layouts are not used.
-- Shell: `@chirag127/layout` (kit header with global oriz.in sections and settings gear, left sidebar, phone drawer, footer, Ctrl+K Pagefind search). Nothing is sticky.
+- Shell: `@chirag127/layout` 0.2.0 (kit header with global oriz.in sections and settings gear to `https://oriz.in/settings/`, left sidebar that collapses to a 56 px rail and peeks a 256 px overlay on hover or focus, phone drawer, footer, Ctrl+K Pagefind search). Nothing is sticky. Delete `.next` before a build after a kit upgrade, or stale CSS can break the rail.
 - `@chirag127/seo` (metadata, Article, BreadcrumbList, FAQPage, WebSite JSON-LD, sitemap), `@chirag127/consent`, `@chirag127/ads`. All four are vendored tarballs in `vendor/` (file: dependencies) until they are on npm.
 
 ## Routes

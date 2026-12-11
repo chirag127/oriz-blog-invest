@@ -50,7 +50,7 @@ export function HubShell({ nav, footer, children }: HubShellProps) {
         currentPath={pathname}
         linkComponent={Link}
         footer={footer}
-        search={{ loadPagefind, label: 'Search tax guides...', placeholder: 'Search tax guides...' }}
+        search={{ loadPagefind, label: 'Search', placeholder: 'Search tax guides...' }}
         mainClassName="block"
       >
         {children}
