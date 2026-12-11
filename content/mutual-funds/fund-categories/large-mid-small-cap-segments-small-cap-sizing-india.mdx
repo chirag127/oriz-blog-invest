@@ -1,0 +1,142 @@
+---
+title: "Large, mid and small caps in India: how SEBI draws the lines, what free float changes and how much small-cap risk a portfolio can carry"
+description: "How SEBI's rank-based definitions (top 100, 101 to 250, 251 onward) and AMFI's half-yearly list decide large, mid and small caps, full market cap vs free float, how companies move between segments, the small-cap size effect and its liquidity cost, and a position-sizing test for small-cap exposure."
+slug: large-mid-small-cap-segments-small-cap-sizing-india
+hub: invest
+category: mutual-funds
+subcategory: fund-categories
+tags: [market-cap, large-cap, mid-cap, small-cap, free-float, amfi-list, position-sizing, liquidity]
+type: supporting
+tldr: "SEBI defines large caps as the top 100 listed companies by full market capitalisation, mid caps as 101 to 250 and small caps as 251 onward, using a list AMFI publishes every six months; funds must realign within one month of each update. Segment labels describe size rank, not quality or safety. Index weights use free float, so a company with 75% promoter holding counts for a quarter of its full value. Small caps have historically fallen further and taken longer to sell: in our example a 20% small-cap sleeve that falls 55% turns a 30% portfolio fall into 35%, and recovering a 55% fall needs a 122% gain. Size small-cap exposure by the loss you can sit through, not by a backtest."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf
+  - https://www.sebi.gov.in/sebi_data/attachdocs/may-2023/1684994020653.pdf
+  - https://www.amfiindia.com/research-information/other-data/categorization-of-stocks
+  - https://www.niftyindices.com/methodology-document
+  - https://www.spglobal.com/spdji/en/research-insights/spiva/
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how market-cap segments are defined and how size changes risk. It does not name or recommend any fund, index product or stock. Small-cap and mid-cap investments can fall sharply and stay down for years. All portfolio numbers below are the author's illustrations. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Large cap:** companies ranked 1 to 100 by full market capitalisation. **Mid cap:** 101 to 250. **Small cap:** 251 onward.
+- **AMFI publishes the ranked list every six months**, using data to the end of June and December. Funds must realign within **one month** of an update.
+- **Index weights use free float,** the shares not held by promoters and other locked-in holders.
+- **Small caps are riskier in three ways:** deeper falls, slower recoveries and thin trading that makes selling costly.
+- **Size the sleeve by the loss you can absorb,** then check how long you can wait for recovery.
+
+This post goes deeper into the fund categories section of the [mutual funds guide](/blog/mutual-funds-india-guide/).
+
+## What market capitalisation measures
+
+> Market capitalisation = share price x shares outstanding
+
+It is the market's current price for the whole equity of a company. It says nothing about profit, debt or quality. A company can be large because it is highly valued, not because it is large in revenue.
+
+## The regulatory definitions
+
+SEBI's scheme categorisation rules fix the segments by rank, not by a rupee cut-off. SEBI revised the wider categorisation framework in February 2026, but the rank cut-offs stayed the same.
+
+| Segment | Rank by full market cap | Where the list comes from |
+| --- | --- | --- |
+| Large cap | 1 to 100 | AMFI half-yearly list |
+| Mid cap | 101 to 250 | AMFI half-yearly list |
+| Small cap | 251 onward | AMFI half-yearly list |
+
+Rank-based definitions mean the rupee size of the 250th company moves with the market. In a strong year, a company can be pushed into the small-cap bucket simply because others rose faster.
+
+### Why funds need these lines
+
+Each equity category has a minimum allocation to its segment. For example, a small-cap fund must hold at least **65%** in small-cap stocks. Other categories (large cap, mid cap, large and mid cap, multi cap, flexi cap) have their own minimums. Read the exact rule in the fund's scheme information document, because category rules are revised from time to time.
+
+## Full market cap vs free float
+
+Indices such as the broad market indices weight companies by **free-float market cap**: shares that can actually trade, after removing promoter holdings and other strategic or locked-in blocks.
+
+**Author's calculation (fictional).**
+
+| Company | Full market cap | Promoter holding | Free float | Free-float market cap |
+| --- | --- | --- | --- | --- |
+| P | Rs 10,000 crore | 75% | 25% | Rs 2,500 crore |
+| Q | Rs 6,000 crore | 30% | 70% | Rs 4,200 crore |
+
+P ranks above Q in the AMFI list, but Q carries more weight in a free-float index. A fund benchmarked to that index and a fund following the AMFI ranks can therefore hold different weights in the same two companies.
+
+## How a company moves between segments
+
+- **Price moves:** a strong run can lift a small cap into the mid-cap ranks.
+- **New listings:** a large IPO enters near the top and pushes everyone below it down one rank.
+- **Corporate actions:** mergers and demergers change share counts and ranks.
+
+When the AMFI list changes, funds that now hold a stock outside their segment have a month to adjust. Index funds rebalance at index review dates. Segment changes can cause predictable buying and selling around those dates.
+
+## What segment membership does not tell you
+
+- It does **not** say the company is profitable, well governed or cheap.
+- It does **not** say the stock is liquid. Some mid caps trade less than some small caps.
+- It does **not** promise that small caps will outperform. The **size effect** found in older research has been weak or absent in many periods and markets, and backtests often suffer from survivorship bias (failed companies drop out of the data).
+
+## The liquidity price of leaving
+
+**Author's calculation (fictional).** A fund holds Rs 200 crore of one small cap that trades Rs 5 crore a day. If the fund can sell 20% of daily volume without moving the price much:
+
+> Days to exit = 200 / (5 x 0.20) = **200 trading days**
+
+That is most of a year. If many investors redeem at once, the fund sells what it can, often the more liquid holdings first, which leaves remaining investors with a more concentrated, less liquid portfolio. This is why SEBI asks small-cap and mid-cap funds to publish stress-test results on how long it would take to liquidate part of the portfolio.
+
+## Sizing small-cap exposure
+
+**Author's calculation (fictional).** A Rs 20 lakh equity portfolio. In a severe bear market, assume small caps fall 55% and the rest of equity falls 30%.
+
+| Small-cap share of equity | Portfolio fall | Rupee loss |
+| --- | --- | --- |
+| 0% | 30.0% | Rs 6.0 lakh |
+| 20% | 35.0% | Rs 7.0 lakh |
+| 40% | 40.0% | Rs 8.0 lakh |
+
+The small-cap sleeve itself needs a **122% gain** to recover a 55% fall (0.55 / 0.45). See [drawdowns and recovery asymmetry](/blog/drawdowns-recovery-asymmetry-india/).
+
+A simple sizing test:
+
+1. Write down the largest rupee fall in equity you could sit through without selling.
+2. Run the table above with your own numbers.
+3. Hold small caps only with money not needed for at least 7 to 10 years.
+4. Keep the sleeve inside a band and rebalance with new money, not after big rallies.
+
+<Callout type="tip" title="Count overlap first">
+A flexi-cap or multi-cap fund may already hold small caps. Add up your actual small-cap exposure across all funds before adding a dedicated small-cap fund.
+</Callout>
+
+## India and the world
+
+US indices also use free-float weighting, and US small-cap indices are defined by rank or size bands in the same way. Global evidence from regular active-vs-index scorecards shows that most active small-cap funds trail their benchmark over long periods once costs are counted. India's rank-based categories are unusual: in most countries a fund's label is chosen by the manager, while in India SEBI fixes the bucket for every listed company.
+
+## Checklist
+
+1. Check the latest AMFI list date before reading a fund's segment mix.
+2. Read the fund's minimum segment allocation in the scheme information document.
+3. Add up small-cap and mid-cap exposure across every fund you hold.
+4. Read the fund's liquidity stress-test disclosure.
+5. Size the sleeve by a crash test, not by past returns.
+
+Related: [Choosing mutual funds and index funds](/blog/index-funds-tracking-error-active-selection-india/), [Risk, volatility and the Sharpe ratio](/blog/risk-volatility-sharpe-ratio-india/) and [Pump-and-dump in small caps](/blog/pump-and-dump-small-caps-india/).
+
+## Sources
+
+- SEBI circular of 26 February 2026 on categorisation and rationalisation of mutual fund schemes.
+- SEBI Master Circular for Mutual Funds (May 2023) on the half-yearly list and one-month realignment.
+- AMFI categorisation of stocks (half-yearly list).
+- NSE Indices methodology documents on free-float weighting.
+- S&P SPIVA scorecards for global comparison.
+- All portfolio, liquidity and crash numbers are the author's calculations on fictional inputs.
+
+Last checked on 11 December 2026.

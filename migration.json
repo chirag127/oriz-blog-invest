@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 203,
-    "migrated": 82,
+    "merged": 205,
+    "migrated": 88,
     "other": 0
   },
   "items": [
@@ -2285,6 +2285,70 @@
       "status": "merged",
       "hub": "invest",
       "note": "Arthanomy article (no old URL recorded). Folded into the RBI Retail Direct post as a four-layer starter bond portfolio (same-day, DICGC-insured core, sovereign ladder, sized high-grade credit) with an illustrative Rs 10 lakh split."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/understanding-market-capitalisation-segments.mdx",
+      "old_url_guess": null,
+      "new_slug": "large-mid-small-cap-segments-small-cap-sizing-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new fund-categories post: SEBI rank cut-offs (unchanged in the 26 Feb 2026 circular), AMFI half-yearly list and one-month realignment, free float example, segment moves."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/small-cap-equity-and-the-twenty-percent-threshold.mdx",
+      "old_url_guess": null,
+      "new_slug": "large-mid-small-cap-segments-small-cap-sizing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the market-cap segments post: size effect caveats, liquidity exit-days example, crash sizing table recomputed (20% sleeve turns a 30% fall into 35%; 55% fall needs 122%)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/reading-a-shareholding-pattern.mdx",
+      "old_url_guess": null,
+      "new_slug": "shareholding-pattern-promoter-pledge-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new reading-companies post: LODR Reg 31 21-day filing, pledge margin-call table, SEBI 2019 50%/20% encumbrance reasons rule, SCRR 19A 25% public float, two-quarter reading example."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/sebi-and-market-regulation.mdx",
+      "old_url_guess": null,
+      "new_slug": "sebi-exchanges-market-infrastructure-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new demat-brokers-and-protection post: disclosure regulator, perimeter, enforcement ladder, SAT appeals, complaint routing table."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/stock-exchanges-and-market-infrastructure.mdx",
+      "old_url_guess": null,
+      "new_slug": "sebi-exchanges-market-infrastructure-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the SEBI and market infrastructure post: exchange, clearing corporation and depository roles, surveillance, settlement guarantee and investor protection fund limits."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/storing-physical-gold-safely.mdx",
+      "old_url_guess": null,
+      "new_slug": "storing-physical-gold-locker-insurance-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new gold post: RBI locker liability cap of 100 times annual rent, insurance gaps, HUID documentation, yearly cost comparison recomputed."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/pyramid-and-mlm-structures.mdx",
+      "old_url_guess": null,
+      "new_slug": "pyramid-mlm-money-circulation-schemes-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new complaints-and-investor-protection post: structural test, recruitment tree (9,840 people by level 8), commission split example, chit fund distinction, Direct Selling Rules 2021, PCMC Act 1978, BUDS Act 2019, BNS s.316 and s.318."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/scam-tokens-and-rug-pulls.mdx",
+      "old_url_guess": null,
+      "new_slug": "crypto-scam-tokens-rug-pulls-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new crypto-scams post (sensitive: true): liquidity pools, honeypots, warning signals, 1% a day compounding (37.78x a year), drained-pool loss, screening steps."
     }
   ]
 }
