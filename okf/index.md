@@ -7,6 +7,8 @@ license: "MIT"
 
 # Oriz blog tax hub knowledge
 
+- Repository `chirag127/oriz-blog-tax`, the submodule `hubs/oriz-blog-tax` in the blog umbrella `chirag127/oriz-guides`, which is the `guides/` submodule of the top umbrella `chirag127/oriz`. Shared blog assets live in `oriz-guides`.
+
 - [Architecture](architecture.md): Next.js static export, Fumadocs MDX, kit shell, routes, build-time features, ads, hosting.
 - [Commands](commands.md): install, check, build, budget, preview, deploy.
 - [Decisions](decisions.md): taxonomy, layout, frontmatter fields, MDX components, YMYL rules, section-number policy and the migration rules.
