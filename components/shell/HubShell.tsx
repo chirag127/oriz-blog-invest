@@ -33,7 +33,8 @@ export function HubShell({ nav, footer, brandIcon, children }: HubShellProps) {
         footer={footer}
         search={{
           bundlePath: `${BASE_PATH}/pagefind/`,
-          label: 'Search invest guides...',
+          // Short label: the 224 px header button wraps longer text onto two lines.
+          label: 'Search guides...',
           placeholder: 'Search invest guides...',
           onNavigate: navigate,
         }}
