@@ -30,6 +30,8 @@ sources:
   - https://www.indiabudget.gov.in/doc/memo.pdf
   - https://www.irs.gov/individuals/international-taxpayers/tax-treaties
   - https://www.irs.gov/forms-pubs/about-form-w-8-ben
+migratedFrom:
+  - dhanpedia/src/content/taxation/tax-direct-lrs-us-equity-filing-walkthrough.mdx
 ---
 
 <NotAdvice lastChecked="2026-12-11" />
@@ -116,7 +118,21 @@ US companies pay dividends after US withholding.
 
 - Every year you are ROR and hold any of these shares, or a foreign brokerage account, list them in **Schedule FA**, using calendar-year figures. This applies even in years you sold nothing.
 - Use **ITR-2** (or ITR-3 if you also have business income). ITR-1 and ITR-4 do not allow foreign assets.
-- Budget 2026's FAST-DS 2026 scheme names "ESOPs or RSUs" from foreign employment as a typical legacy non-disclosure. If you have missed Schedule FA for past years, see the [Schedule FA guide](/schedule-fa-foreign-assets-black-money-act/).
+- Budget 2026's FAST-DS 2026 scheme names "ESOPs or RSUs" from foreign employment as a typical legacy non-disclosure. If you have missed Schedule FA for past years, see the [FAST-DS 2026 post](/fast-ds-2026-foreign-asset-disclosure/); the window closes on 31 December 2026.
+
+## A full year of a self-bought US portfolio
+
+A resident in the 30% band remits 12,00,000 under LRS in tax year 2026-27 to buy US shares. During the year the portfolio pays 30,000 rupees of dividends, and the investor sells shares bought 30 months earlier for a gain of 4,00,000.
+
+| Layer | What happens | Amount |
+| --- | --- | --- |
+| TCS at remittance | 20% on the 2,00,000 above the 10 lakh threshold | 40,000, credited in the return |
+| US withholding on dividends | 25% with W-8BEN | 7,500 |
+| Indian tax on dividends | 30% plus cess on 30,000 = 9,360, less 7,500 credit | 1,860 more in India |
+| Gain on sale | Held over 24 months: 12.5% plus cess, no 1.25 lakh exemption | 52,000 |
+| Schedule FA | Brokerage account and every holding, calendar-year figures | Disclosure only |
+
+The 40,000 TCS is set against the 53,860 of Indian tax on dividends and gains, along with advance tax for the sale. Pay advance tax in the instalment after the sale; see the [advance tax post](/advance-tax-tax-year-2026-27/).
 
 ```mermaid
 flowchart TD

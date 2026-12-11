@@ -3,10 +3,10 @@
   "generated": "2026-12-11",
   "scope": "Every old item that belongs to the tax hub, from oriz-site src/content/library, oriz-site content/blog and personal-finance-encyclopedia legacy. Old repos were read only; nothing was deleted.",
   "counts": {
-    "merged": 42,
+    "merged": 54,
     "pending": 0,
     "migrated": 29,
-    "total": 71
+    "total": 83
   },
   "items": [
     {
@@ -576,6 +576,102 @@
       "new_slug": "aif-pms-tax-india",
       "status": "migrated",
       "note": "Rewritten: PMS vs AIF Cat I/II pass-through vs Cat III fund-level tax, 10% TDS, Schedule PTI, non-deductible fees; conflicting new form numbers noted rather than guessed."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-capital-gains-rollover-54-54f-54ec.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-capital-gains-rollover-54-54f-54ec/",
+      "new_slug": "capital-gains-tax-india-2026-27",
+      "status": "merged",
+      "note": "Tax rules of 54, 54F and 54EC (time limits, 54F proportional rule, 10 crore and 50 lakh caps) merged as 'Reinvestment exemptions in brief'; the property transaction walkthrough stays in the Home hub (selling-house-capital-gains-india)."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-54ec-tranche-tracker.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-54ec-tranche-tracker/",
+      "new_slug": "capital-gains-tax-india-2026-27",
+      "status": "merged",
+      "note": "6-month window, 5-year lock-in reversal and worked 40 lakh example merged; per-year 50 lakh claim corrected to 50 lakh across the year of sale and the next."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-80c-baskets-regime-decision.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-80c-baskets-regime-decision/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "80C basket, NPS extra slice and regime decision already covered in Parts 5 and 6."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-tax-free-wealth-stack.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-tax-free-wealth-stack/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Full old-regime deduction stack worked at 18 lakh added to Part 6; interest deductions in interest-income-tax-fd-bonds-ncd."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-india-investor-complete.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-india-investor-complete/",
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Overview of regimes, capital gains, debt, gold and reporting; each part already covered by the pillar and capital gains guides."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-advance-itr-final-checklist.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-advance-itr-final-checklist/",
+      "new_slug": "advance-tax-tax-year-2026-27",
+      "status": "merged",
+      "note": "Final ITR checklist added as 'From the last instalment to the return'; instalments and interest already covered."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-direct-lrs-us-equity-filing-walkthrough.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-direct-lrs-us-equity-filing-walkthrough/",
+      "new_slug": "foreign-shares-rsu-espp-tax-india",
+      "status": "merged",
+      "note": "Five-layer worked year (TCS, US withholding, dividend credit, 24-month gain, Schedule FA) added as a section."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "drafts/armm-handbook/14-ch05-tax-foundations.md",
+      "old_url_guess": null,
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Handbook chapter on heads of income, regimes, deductions, exemptions, calendar and worked examples; all topics already in the pillar, advance tax, TCS and ITR posts."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "sources/arthanomy/src/content/articles/equity-long-term-capital-gains-and-section-112a.mdx",
+      "old_url_guess": null,
+      "new_slug": "capital-gains-tax-india-2026-27",
+      "status": "merged",
+      "note": "Section 112A (now 198) rate, 1.25 lakh pooled exemption, grandfathering and 15% surcharge cap already covered."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "sources/arthanomy/src/content/articles/equity-short-term-capital-gains-taxation.mdx",
+      "old_url_guess": null,
+      "new_slug": "capital-gains-tax-india-2026-27",
+      "status": "merged",
+      "note": "Section 111A (now 196) 20% rate, 12-month line and STT condition already covered."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "sources/arthanomy/src/content/articles/tax-regimes-and-the-investor-choice.mdx",
+      "old_url_guess": null,
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "note": "Regime choice for investors, rebate not covering special-rate gains already in Parts 3 and 6."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "sources/arthanomy/src/content/articles/tcs-on-foreign-investment-remittances.mdx",
+      "old_url_guess": null,
+      "new_slug": "tcs-on-lrs-tax-year-2026-27",
+      "status": "merged",
+      "note": "LRS TCS mechanics, recovery through the return and cash-flow examples already covered."
     }
   ]
 }
