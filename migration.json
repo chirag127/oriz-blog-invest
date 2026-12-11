@@ -3,9 +3,9 @@
   "generated": "2026-12-11",
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
-    "pending": 3,
+    "pending": 0,
     "merged": 264,
-    "migrated": 95,
+    "migrated": 98,
     "other": 0
   },
   "items": [
@@ -1449,18 +1449,18 @@
     {
       "old_path": "personal-finance-encyclopedia/book/chapters/ch061.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "hub": "family",
-      "note": "Book chapter \"Partnership, marriage, parenting, and shared money\" (draft, release blocked; never published, so no old URL). No fitting post: shared money and joint finances for couples and parents. Candidate new post for the Family hub (family-money-and-paperwork) or invest planning/household-money-system."
+      "new_slug": "couples-shared-money-joint-finances-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Book chapter \"Partnership, marriage, parenting, and shared money\" (draft, release blocked; never published, so no old URL). Rewritten as an invest household-money-system post: equal vs proportional contribution comparison, joint/reimbursement/ledger set-ups, six-month parental-leave gap (recomputed), monthly money meeting, documenting family money, independent access and NALSA legal aid link."
     },
     {
       "old_path": "personal-finance-encyclopedia/book/chapters/ch062.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "irregular-low-income-cash-buffer-india",
+      "status": "migrated",
       "hub": "invest",
-      "note": "Book chapter \"Low and moderate incomes and financial inclusion\" (draft, release blocked; never published, so no old URL). No fitting post: low and irregular incomes, timing reserves and benefit access. Candidate new invest planning post, linking the Gov hub schemes guide."
+      "note": "Book chapter \"Low and moderate incomes and financial inclusion\" (draft, release blocked; never published, so no old URL). Rewritten as an invest household-money-system post (sensitive: true): weekly timing buffer (recomputed), PMJDY features and overdraft caution, branch-visit access cost (recomputed), PMSBY/PMJJBY/APY table, loan rupee checks, linking the Gov hub schemes guide."
     },
     {
       "old_path": "personal-finance-encyclopedia/book/chapters/ch063.md",
@@ -1473,10 +1473,10 @@
     {
       "old_path": "personal-finance-encyclopedia/book/chapters/ch064.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
-      "hub": "careers",
-      "note": "Book chapter \"Job loss, divorce, bereavement, and recovery\" (draft, release blocked; never published, so no old URL). No fitting post: money triage after job loss, divorce or bereavement. Candidate new post; Careers covers layoffs and Family covers divorce, but neither covers the cash triage."
+      "new_slug": "money-triage-job-loss-divorce-bereavement-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Book chapter \"Job loss, divorce, bereavement, and recovery\" (draft, release blocked; never published, so no old URL). Rewritten as an invest emergency-fund post (sensitive: true): next payment cycle, usable cash only, recomputed 6/9/7-month runway, two-ledger method, event-specific tasks linking Careers, Family and Gov hubs, comparing bridges and recovery order."
     },
     {
       "old_path": "personal-finance-encyclopedia/book/chapters/ch065.md",
