@@ -1,0 +1,140 @@
+---
+title: "NPS asset classes and allocation choices in India: E, C, G, A, active choice, auto choice and MSF"
+description: "How the four NPS asset classes (equity, corporate debt, government securities and alternatives) work as strict mandates, active choice caps by age, the LC25, LC50, LC75 and Balanced Life Cycle glide paths, PFRDA's Multiple Scheme Framework (from October 2025), and how switching works."
+slug: nps-asset-classes-active-vs-auto-choice-india
+hub: invest
+category: retirement-and-savings
+subcategory: nps
+tags: [nps, pfrda, asset-allocation, active-choice, auto-choice, glide-path, retirement]
+type: supporting
+tldr: "Inside the National Pension System, every scheme follows one of four mandates: E (equity), C (corporate debt), G (government securities) and A (alternatives, capped at 5%). Under active choice in the common schemes, non-government subscribers can hold up to 75% in E until age 50, tapering by 2.5 percentage points a year to 50% at 60 and above. Auto choice delegates the mix to a life-cycle fund (LC25, LC50 default, LC75 or Balanced Life Cycle) that holds peak equity to age 35 and reduces it from 36 through 55. From October 2025, PFRDA's Multiple Scheme Framework also permits high-risk schemes with up to 100% equity for non-government subscribers. You can change your asset mix four times a financial year and your pension fund manager once."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.pfrda.org.in/en/schemes/national-pension-system/nps-for-all-citizen-models
+  - https://pfrda.org.in/documents/33652/154008/Circular+on+Introduction+of+MSF+for+Non+govt+Sector+subscribers+under+NPS.pdf
+  - https://pfrda.org.in/documents/33652/154008/Circular+on+Rationalization+of+Nomenclature+of+Auto+Choice+Life+Cycle+Funds+under+the+NPS+Multiple+Choices+of+Investment+under+Common+Schemes.pdf
+  - https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2182253&reg=48&lang=2
+  - https://www.npscra.nsdl.co.in/
+  - https://www.gov.uk/workplace-pensions
+  - https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains NPS asset classes and allocation options for non-government subscribers. It does not name or recommend any pension fund manager or scheme. PFRDA circulars and scheme documents are the final authority on caps and glide paths. The worked return blend below uses fictional assumptions. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Two separate choices:** first how you split your corpus across asset classes, and separately which pension fund manager runs them.
+- **Four mandates in the common schemes:** E (equity), C (corporate debt), G (government securities) and A (alternatives, capped at **5%**).
+- **Active choice** lets non-government subscribers hold up to **75% equity** through age 50, tapering by 2.5 percentage points a year to **50%** at age 60 and above.
+- **Auto choice** moves equity down automatically from age 36 through age 55 across four options: **LC25**, **LC50** (the default), **LC75** and **Balanced Life Cycle (BLC)**.
+- **Multiple Scheme Framework (MSF):** from **1 October 2025**, non-government subscribers can hold multiple approved schemes, including high-risk variants with up to **100% equity**.
+- **Switching:** you can change your asset allocation up to **four times** a financial year and your pension fund manager **once** a financial year.
+
+For Tier 1 vs Tier 2 structure, charges and the December 2025 exit rules, see [NPS Tier 1 vs Tier 2 and exit rules](/blog/nps-tier-1-tier-2-exit-rules/) and the [retirement and small savings guide](/blog/retirement-and-small-savings-india-guide/).
+
+## Four mandates, not four free funds
+
+Each NPS scheme is tied to one asset class and governed by PFRDA investment guidelines and single-issuer position limits. Choosing a scheme is a choice of mandate first and manager second.
+
+| Class | What it holds | Main risk | Common-scheme cap (non-government) |
+| --- | --- | --- | --- |
+| **E** (Equity) | Listed Indian equities under PFRDA eligibility rules | Market drawdowns | Up to 75% to age 50, then tapers to 50% at 60+ |
+| **C** (Corporate debt) | Rated corporate bonds and fixed-income paper | Credit risk and rate moves | Up to 100% |
+| **G** (Government securities) | Central and state government bonds | Interest-rate (duration) risk | Up to 100% |
+| **A** (Alternatives) | Permitted alternative assets such as REITs and InvITs | Liquidity and sector risk | Up to 5% (active choice) |
+
+Judge each scheme only against its own mandate. A G scheme that returns less than an E scheme in a bull market has not failed; it delivered government bonds while E delivered equities.
+
+## Active choice: setting the mix yourself
+
+Under active choice, you enter exact percentages for E, C, G and A that sum to 100%.
+
+- Through age 50, E can be up to **75%**.
+- From age 51 to 60, the E ceiling steps down by **2.5 percentage points each year**, reaching **50% at age 60 and above**.
+- Class A cannot exceed **5%**. C and G can fill the rest in any split you choose.
+
+<Chart
+  type="bar"
+  title="Maximum equity (Class E) cap under NPS active choice by age (common schemes, %)"
+  xKey="age"
+  xLabel="Subscriber age"
+  yLabel="Max equity (%)"
+  data={[
+    { age: "Up to 50", cap: 75.0 },
+    { age: "52", cap: 70.0 },
+    { age: "54", cap: 65.0 },
+    { age: "56", cap: 60.0 },
+    { age: "58", cap: 55.0 },
+    { age: "60+", cap: 50.0 }
+  ]}
+  series={[{ key: "cap", label: "Active choice equity ceiling (%)" }]}
+  note="PFRDA investment guidelines for non-government common schemes. MSF high-risk schemes carry separate limits."
+/>
+
+## Auto choice: the four life-cycle funds
+
+Auto choice hands the mix to a preset glide path. Equity stays at its peak through **age 35**, then steps down each year from **age 36** to its floor at **age 55 and above**.
+
+| Auto-choice option | Peak equity (up to age 35) | Equity floor (age 55 and above) | Notes |
+| --- | --- | --- | --- |
+| **LC25** (Conservative) | 25% | 5% | Lowest equity throughout |
+| **LC50** (Moderate) | 50% | 10% | **Default** when no choice is made |
+| **LC75** (Aggressive) | 75% | 15% | High equity early, sharp taper to 55 |
+| **Balanced Life Cycle (BLC)** | 50% (modified LC50) | 35% | Holds more equity in the 45 to 55 window than LC75 |
+
+A glide path is a risk rule, not a market forecast. It cuts equity as the years left to recover from a crash shrink.
+
+Because most subscribers never change their initial setting, the **LC50 default** shapes more retirement balances than any fund manager's stock picking. A 30-year-old who wants 75% equity and stays on the default leaves 25 percentage points of equity on the table until they switch.
+
+## The Multiple Scheme Framework (from October 2025)
+
+Under PFRDA's **Multiple Scheme Framework (MSF)**, effective **1 October 2025**, pension funds can offer additional approved schemes for non-government subscribers alongside the common schemes, including high-risk variants that can hold **up to 100% equity**. Subscribers can hold multiple schemes under one PRAN, subject to PFRDA guidelines. Check the scheme's asset limits, exit terms and charges in the offer document before moving money into an MSF scheme.
+
+## Worked example: how the mix sets your outcome
+
+**Author's calculation (fictional).** Assume over a long window Class E returns 11%, Class C returns 8% and Class G returns 7.5% (illustrations, not forecasts).
+
+| Mix (E / C / G) | Blended annual return | Typical role |
+| --- | --- | --- |
+| 50% / 30% / 20% | 9.40% | Balanced accumulation |
+| 75% / 15% / 10% | 10.20% | Higher growth, deeper drawdowns |
+| 25% / 35% / 40% | 8.55% | Lower swings, closer to retirement |
+
+The gap between a 25% equity mix and a 75% equity mix (1.65 percentage points a year here) is far larger than the gap between two pension fund managers running the same mandate.
+
+## Switching and rebalancing
+
+- You can change your **asset allocation or investment choice** (active vs auto) up to **four times per financial year** through your CRA login.
+- You can change your **pension fund manager** **once per financial year**.
+- Each switch redeems units in the old scheme and issues units in the new one at the prevailing NAV. Inside Tier 1, switches do not trigger capital gains tax; in Tier 2, treat switches carefully because Tier 2 does not share Tier 1's tax wrapper.
+- Pair NPS with the rest of your household portfolio. If EPF and PPF already cover most of your safe debt (see [asset allocation maths](/blog/asset-allocation-diversification-maths-india/)), holding mostly G inside NPS duplicates that debt.
+
+## India and the world
+
+NPS auto-choice funds work like **target-date funds** in US 401(k) plans and **default lifecycle funds** in UK workplace pensions: a preset glide path trims equity as retirement nears so disengaged savers still de-risk. The main difference is that US and UK target-date funds typically end around 30% to 50% equity at retirement to fight post-retirement inflation, whereas India's older LC25, LC50 and LC75 options taper to 5% to 15% by age 55 — which is why PFRDA added the Balanced Life Cycle option (35% at 55) and the Multiple Scheme Framework.
+
+## Checklist
+
+1. Log in to your CRA portal and check whether your PRAN is sitting on the LC50 default.
+2. Decide your NPS equity share as part of your **whole** portfolio, counting EPF and PPF as debt.
+3. Choose active choice if you want to hold equity higher past age 35, or pick BLC/LC75 if you want an automatic taper.
+4. Keep Class A at 0% to 5% only if you understand its holdings.
+5. Review your allocation once a year; use the four-switches-a-year allowance for planned rebalancing, not market timing.
+
+## Sources
+
+- PFRDA All Citizen Model pages and FAQs on Active Choice, Auto Choice and change limits.
+- PFRDA Circular on Rationalization of Nomenclature of Auto Choice Life Cycle Funds (LC25, LC50, LC75) and PIB release on Balanced Life Cycle (BLC).
+- PFRDA Circular on Introduction of Multiple Scheme Framework (MSF) for Non-Government Sector Subscribers (effective 1 October 2025).
+- NSDL CRA for scheme switching mechanics.
+- US SEC investor.gov (target-date funds) and GOV.UK workplace pensions for comparisons.
+- All return rates in the blended-return table are the author's fictional illustrations.
+
+Last checked on 11 December 2026.
