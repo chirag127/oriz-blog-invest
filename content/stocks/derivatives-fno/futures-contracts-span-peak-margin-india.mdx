@@ -1,0 +1,154 @@
+---
+title: "Futures contracts and margin mechanics in India: SPAN, exposure margin, MTM and peak margin"
+description: "How exchange-traded futures contracts work from first principles: binding obligations, lot size and notional value, cost-of-carry basis, daily mark-to-market settlement, SPAN initial margin, exposure margin, intraday peak-margin snapshots, shortfall penalties and why losses are not capped at your deposit."
+slug: futures-contracts-span-peak-margin-india
+hub: invest
+category: stocks
+subcategory: derivatives-fno
+tags: [futures, margin, span-margin, peak-margin, mark-to-market, derivatives, fno, sebi, leverage]
+type: supporting
+tldr: "A futures contract obliges both buyer and seller to transact at an agreed price on expiry—unlike an option buyer, neither side can walk away. Your posted margin (SPAN initial margin plus exchange exposure margin) is a performance bond, not a cap on losses: on an illustrative Rs 15 lakh contract funded with Rs 1.875 lakh margin (8x leverage), a 12.5% adverse index move wipes out the entire deposit and a 17.5% move leaves you owing Rs 75,000 on top. Exchanges mark positions to market daily, sample intraday peak margins via random snapshots, and penalise margin shortfalls from 0.5% to 5% per day. From late 2024, SEBI also raised minimum index derivative contract sizes to Rs 15 lakh at introduction."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: true
+sources:
+  - https://www.sebi.gov.in/sebi_data/attachdocs/oct-2024/1727786261636.pdf
+  - https://www.nseindia.com/products-services/equity-derivatives
+  - https://www.nseclearing.in/clearing-settlement/equity-derivatives/penalties
+  - https://www.nseclearing.in/risk-management/capital-market/margin-shortfall
+  - https://www.cftc.gov/
+---
+
+<Callout type="warning" title="High-risk leveraged product, education only">
+This post explains the contract structure and margin mechanics of exchange-traded futures in India. It contains no trading strategy, signal or recommendation. Futures carry high leverage and can lose more than the margin you initially deposit; SEBI's studies show roughly 9 in 10 individual F&O traders lose money. The author, Chirag Singhal, is not a SEBI-registered investment adviser or research analyst. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Binding on both sides:** a futures buyer must take (or cash-settle) the contract at expiry and the seller must deliver (or cash-settle). Payoff is linear and symmetric.
+- **Notional exposure, not deposit, sets your risk:** contract value equals `futures price x lot size`. From November 2024, SEBI set the minimum index derivative contract value at introduction to **Rs 15 lakh**.
+- **Margin is a performance bond, not a stop-loss:** SPAN initial margin plus exposure margin protects the clearing corporation; losses beyond your deposit are still owed by you.
+- **Daily mark-to-market (MTM):** profits and losses settle in cash every trading day, so you can be forced out during an adverse swing even if your long-term view later proves right.
+- **Peak margin closes intraday leverage loopholes:** clearing corporations take random intraday snapshots and levy shortfall penalties (0.5%, 1%, or 5% for repeated multi-day shortfalls).
+
+For SEBI's retail F&O loss study, STT changes and tax treatment, read [F&O trading in India: SEBI's loss study and rules](/blog/fno-trading-sebi-loss-study-rules/).
+
+## A futures contract from first principles
+
+When you buy shares in the cash market, you pay 100% of the purchase price up front and own the security in your demat account. A **futures contract** is a standardised exchange agreement to buy or sell a fixed quantity (one **lot**) of an underlying index or stock at an agreed price on a specified expiry date.
+
+| Dimension | Cash-market shares | Exchange-traded futures |
+| --- | --- | --- |
+| Upfront cash required | 100% of purchase value | Fraction of contract value (margin) |
+| Ownership & voting/dividends | Full shareholder rights | None; price exposure only |
+| Expiry | None; hold indefinitely | Fixed monthly expiry (rolling incurs cost) |
+| Daily cash flow | None until you sell | Daily MTM profit/loss settled in cash |
+| Maximum loss (unlevered long) | Limited to amount paid | Can exceed initial margin posted |
+| Settlement in India | T+1 delivery to demat | Index futures: cash settled; single-stock futures: physically settled |
+
+### Cost of carry and the basis
+
+A futures price normally differs from the spot (cash) price. That gap (`Futures price - Spot price`) is the **basis**. In an arbitrage-free market, futures trade near:
+
+> Fair futures price ≈ Spot price x (1 + financing rate - expected dividend yield) for the time to expiry
+
+At expiry, the futures price converges to the spot price. Anyone maintaining a long futures position across months has to **roll** from the expiring contract into the next month, repeatedly paying the carry cost, bid-ask spread, brokerage and STT—a drag that quietly erodes returns compared with holding a low-cost index fund.
+
+## The margin stack: SPAN, exposure and broker buffer
+
+Clearing corporations (such as NSE Clearing and ICCL) stand in the middle of every trade as the central counterparty. To protect the clearing system if a trader defaults, they collect a layered margin stack:
+
+```mermaid
+flowchart TB
+  A[Portfolio of open F&O positions] --> B[SPAN Initial Margin: scenario-based worst 1-day risk]
+  B --> C[Plus Exposure Margin: flat % of notional value]
+  C --> D[Equals Exchange Minimum Upfront Margin]
+  D --> E[Plus Broker House Buffer & MTM Cash Cushion]
+  E --> F[Total collateral you must keep funded]
+```
+
+1. **SPAN (Standard Portfolio Analysis of Risk) Initial Margin.** Rather than charging a flat percentage per leg, SPAN simulates the combined portfolio across multiple price-move and volatility scenarios and sets margin for the worst modelled move. Offsetting positions (such as a hedged spread) therefore attract less SPAN margin than naked positions, though SEBI removed calendar-spread margin benefits on expiry day from 1 February 2025.
+2. **Exposure Margin.** An add-on calculated as a percentage of notional contract value on top of SPAN margin to absorb tail moves beyond the scenario grid. Exchanges set and revise exposure-margin percentages by circular.
+3. **Mark-to-Market (MTM) Margin.** Collected daily in cash to cover realised day-by-day losses.
+4. **Broker house margin.** Brokers may demand more collateral than the exchange floor. Exchange collateral rules also require a cash or cash-equivalent component alongside pledged securities; check the current clearing corporation circular for the ratio.
+
+## Peak margin and shortfall penalties
+
+Previously, some brokers offered steep intraday leverage as long as clients squared off before the closing bell. Under SEBI's **peak-margin framework**, clearing corporations take **random intraday snapshots** during the trading session and compare the highest margin obligation across those snapshots against the margin actually available for the client.
+
+If a shortfall is reported, NSE Clearing's penalty structure for client margin short-collection is:
+
+| Shortfall condition | Daily penalty on shortfall |
+| --- | --- |
+| Shortfall below Rs 1 lakh **and** below 10% of applicable margin | **0.5%** |
+| Shortfall of Rs 1 lakh or more **or** 10% or more of applicable margin | **1.0%** |
+| Short-collection continues beyond 3 consecutive trading days (or repeated monthly instances under exchange circulars) | **5.0% per day** for the continued shortfall |
+
+*Source: NSE Clearing margin shortfall penalty schedule (`nseclearing.in`). Always verify active exchange circulars.*
+
+## Worked example: the move that consumes your entire margin
+
+**Author's calculation (illustrative hypothetical contract; not a live exchange specification).** Suppose a trader buys **1 lot** of a hypothetical index future at **20,000** with a lot size of **75 units**:
+
+- **Notional contract value:** `20,000 x 75 = Rs 15,00,000` (Rs 15 lakh, matching SEBI's minimum contract value threshold at introduction from November 2024).
+- **Assumed total upfront margin (SPAN + Exposure):** 12.5% = **Rs 1,87,500** in cash.
+- **Implied leverage:** `15,00,000 / 1,87,500 = 8x`.
+
+| Index level | Adverse move | Rupee loss (`move x 75`) | Share of Rs 1,87,500 margin consumed |
+| --- | --- | --- | --- |
+| 19,500 | -2.5% (-500 pts) | Rs 37,500 | 20% |
+| 19,000 | -5.0% (-1,000 pts) | Rs 75,000 | 40% |
+| 18,000 | -10.0% (-2,000 pts) | Rs 1,50,000 | 80% (margin call likely) |
+| 17,500 | -12.5% (-2,500 pts) | Rs 1,87,500 | **100% — entire deposit gone** |
+| 16,500 | -17.5% (-3,500 pts) | Rs 2,62,500 | **140% — deposit gone plus Rs 75,000 owed** |
+
+Notice two brutal realities in this table:
+
+1. A **12.5% index drop** is an ordinary market correction—yet at 8x leverage it wipes out **100%** of the posted capital. See [drawdowns and recovery asymmetry](/blog/drawdowns-recovery-asymmetry-india/).
+2. In a gap-down opening (for instance after an overnight global shock), the broker may liquidate the position below 17,500, leaving a debit balance that remains legally recoverable from the client.
+
+## What SEBI's 2024–2026 derivative measures changed
+
+- **Minimum Rs 15 lakh index contract size** at introduction (effective 20 November 2024), reducing micro-sized retail speculation.
+- **One weekly index expiry per exchange** (effective 20 November 2024).
+- **Upfront collection of option premium** from buyers and **removal of calendar-spread margin benefit on expiry day** (effective 1 February 2025).
+- **Extra 2% Extreme Loss Margin (ELM)** on short options on expiry day (effective 20 November 2024) and **intraday monitoring of position limits** (from 1 April 2025).
+- **Higher STT** on futures (0.05%) and options (0.15%) from 1 April 2026 under Budget 2026.
+
+## India and the world
+
+Every major exchange-traded derivatives market—such as CME Group in the US (regulated by the CFTC) and Eurex in Europe—uses the same core plumbing: central-counterparty clearing, portfolio-based initial margin (SPAN or VaR-based models), and daily cash MTM settlement. What makes India unusual is the sheer share of individual retail volume in short-dated equity index derivatives, which is why SEBI layered stricter contract-size floors, upfront collection rules and intraday peak-margin penalties onto the standard global clearing model.
+
+## Frequently asked questions
+
+**Is my maximum loss on a futures trade limited to the margin I deposited?**
+No. Margin is a collateral deposit, not a cap. If the underlying moves sharply against you—especially on an overnight gap—your loss can exceed the margin posted, and you legally owe the remaining shortfall to your broker.
+
+**Why did I get a margin penalty even though I squared off before market close?**
+Under SEBI's peak-margin rules, clearing corporations take random intraday snapshots during the session. If your available collateral was below the required margin during any snapshot, a shortfall penalty applies even if your end-of-day position is zero.
+
+**Why do single-stock futures in India require extra margin near expiry?**
+Single-stock futures in India are physically settled. In the final days before expiry, exchanges levy steep delivery margins to ensure buyers have full cash and sellers have shares in demat if the position is held to settlement.
+
+**What is the difference between SPAN margin and exposure margin?**
+SPAN initial margin is calculated dynamically from simulated price and volatility scenarios across your combined portfolio. Exposure margin is a simpler percentage add-on on notional contract value to guard against extreme moves beyond SPAN's scenarios.
+
+## Checklist
+
+1. Always measure position size by **full notional contract value**, never by the margin required.
+2. Keep substantial spare cash beyond exchange minimums to survive daily MTM swings without forced liquidation.
+3. Verify current lot sizes, delivery-margin schedules and physical-settlement rules directly from exchange circulars before holding any stock derivative near expiry.
+4. Remember that leverage turns recoverable market drawdowns into permanent capital losses.
+
+## Sources
+
+- SEBI Circular dated 1 October 2024 on Measures to Strengthen Equity Index Derivatives Framework (`sebi.gov.in`).
+- NSE Equity Derivatives contract specifications and clearing rules (`nseindia.com`).
+- NSE Clearing margin shortfall and penalty schedules (`nseclearing.in`).
+- US Commodity Futures Trading Commission (`cftc.gov`) for international futures clearing comparison.
+- All notional, leverage and adverse-move tables are the author's illustrative calculations.
+
+Last checked on 11 December 2026.

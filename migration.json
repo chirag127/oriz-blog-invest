@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 148,
-    "migrated": 59,
+    "merged": 151,
+    "migrated": 64,
     "other": 0
   },
   "items": [
@@ -1661,6 +1661,70 @@
       "status": "merged",
       "hub": "invest",
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Merged into the existing bond pricing post: coupon vs current yield vs YTM, discount and premium ordering, reinvestment-rate table, yield to call and yield to worst."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/drawdown-mathematics.mdx",
+      "old_url_guess": null,
+      "new_slug": "drawdowns-recovery-asymmetry-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new planning/goals-and-asset-allocation post: running-peak drawdown, g = d/(1-d) table with recovery years at 10%, 44% path recomputed (78.6% gain, 5.1 years at 12%), reversed-order example, six ways the statistic misleads."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/drawdowns-and-recoveries.mdx",
+      "old_url_guess": null,
+      "new_slug": "drawdowns-recovery-asymmetry-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Duplicate topic of drawdown-mathematics; folded into the same post (+25%/-25% leaves -6.25%, depth vs duration, preparing before the fall)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/long-run-behaviour-of-indian-asset-classes.mdx",
+      "old_url_guess": null,
+      "new_slug": "long-run-indian-asset-class-returns-evidence",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new planning post: uneven Indian data depth table, survivorship, look-ahead, data mining, regime dependence, volatility drag (+50%/-50% = -13.4% CAGR) and 2% vs 6% over 30 years recomputed."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/dividend-yield-funds-and-income-myths.mdx",
+      "old_url_guess": null,
+      "new_slug": "growth-vs-idcw-dividend-yield-funds-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten together with growth-versus-idcw-option-mechanics as one new mutual-funds/fund-categories post: dividend-yield category is a style (65% in dividend-yielding stocks), not an income promise; IDCW vs SWP tax summary."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/growth-versus-idcw-option-mechanics.mdx",
+      "old_url_guess": null,
+      "new_slug": "growth-vs-idcw-dividend-yield-funds-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the growth vs IDCW post; Rs 2 per unit payout example recomputed (Rs 1,00,000 before and after, reinvestment at Rs 98 gives 1,020.41 units)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/liquid-funds-and-instant-redemption-limits.mdx",
+      "old_url_guess": null,
+      "new_slug": "liquid-funds-instant-redemption-exit-load-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new mutual-funds/debt-and-liquid-funds post: 91-day cap, 20% liquid assets, Rs 50,000 or 90% instant-access cap, 7-day graded exit load in rupees, liquid fund vs savings vs FD, credit-paper default example."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/futures-contracts-from-first-principles.mdx",
+      "old_url_guess": null,
+      "new_slug": "futures-contracts-span-peak-margin-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten together with margins-span-exposure-and-peak-margin as one new stocks/derivatives-fno post (sensitive, education only): obligations, basis and roll, Rs 15 lakh contract at 8x leverage table."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/margins-span-exposure-and-peak-margin.mdx",
+      "old_url_guess": null,
+      "new_slug": "futures-contracts-span-peak-margin-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the futures post: SPAN, exposure margin, MTM, peak-margin snapshots and NSE Clearing 0.5%/1%/5% shortfall penalties."
     }
   ]
 }

@@ -1,0 +1,148 @@
+---
+title: "Long-run behaviour of Indian asset classes: how to read history without fooling yourself"
+description: "Why Indian long-run return charts can mislead: shorter usable history across asset classes, survivorship and look-ahead bias, data mining, regime dependence, volatility drag between simple and compound returns, and what history actually supports."
+slug: long-run-indian-asset-class-returns-evidence
+hub: invest
+category: planning
+subcategory: goals-and-asset-allocation
+tags: [asset-classes, historical-returns, survivorship-bias, cagr, volatility-drag, evidence, india]
+type: supporting
+tldr: "A long-run return number is not a law of nature; it is one stretch of history measured one way. India has decades of usable records for broad listed equity and government yields, but thin or uneven long-term series for private credit, real estate and alternatives. Survivorship bias, look-ahead bias, data mining and regime shifts make back-tested averages look smoother than real life. Simple averages also overstate what you keep because volatility drags compound returns down (+50% then -50% averages 0% but compounds at -13.4% a year). Plan using ranges, costs and taxes rather than one headline average."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.rbi.org.in/Scripts/AnnualPublications.aspx
+  - https://investor.sebi.gov.in/
+  - https://www.niftyindices.com/
+  - https://www.mospi.gov.in/
+  - https://shillerdata.com/
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how to interpret long-horizon asset-class evidence and where historical return tables break down. It makes no return forecast and recommends no fund, stock or allocation. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Start and end dates move the story.** Moving a 20-year window by two years can swing a quoted compound return by several percentage points.
+- **Indian data depth is uneven.** Broad equity indices and RBI yield series go back decades, while corporate bonds, REITs, P2P loans and residential property lack comparable long-run total-return series.
+- **Biases polish the past.** Survivorship bias, look-ahead bias and selective reporting make reconstructed returns look steadier than what investors actually lived through.
+- **Regimes change.** Inflation, tax rules, interest rates and starting valuations shift across decades, so a past average is conditional, not permanent.
+- **Compound return sits below simple average.** Because returns multiply, big swings pull CAGR down even when the simple average looks fine.
+
+This post complements [asset allocation and diversification maths](/blog/asset-allocation-diversification-maths-india/) and [index funds and active selection](/blog/index-funds-tracking-error-active-selection-india/).
+
+## What "long run" has to mean first
+
+In everyday pitch decks, "long run" can mean anything from three years to thirty. For an investor, a period is long only when it spans more than one economic regime: rising and falling interest rates, high and moderate inflation, an expansion, a recession or credit freeze, and a full valuation cycle.
+
+Even then, three choices shape every return chart before you read a single number:
+
+1. **Price return vs Total Return Index (TRI).** Leaving out dividends or coupons understates equity and bond returns. Always check whether the series is TRI.
+2. **Nominal vs real.** A 12% nominal return during 8% inflation delivers less purchasing power than a 9% return during 3% inflation. See [inflation and real returns](/blog/inflation-and-real-returns-india/).
+3. **Pre-cost, pre-tax vs what you keep.** Indices pay no expense ratio, brokerage, STT, stamp duty or capital-gains tax.
+
+## The Indian record is shorter than the question
+
+Investors often ask for 50-year comparisons across every Indian asset class. In reality, India's modern market structure is much younger than that:
+
+| Asset class in India | Usable public series | Main data gap |
+| --- | --- | --- |
+| Large-cap listed equity | Broad indices from late 1970s/1990s; TRI widely tracked later | Early decades had very different liquidity, regulation and foreign flows |
+| Government securities and deposits | RBI Handbook of Statistics covers decades of rates and yields | Deposit rates are quoted yields, not total return after reinvestment and tax |
+| Domestic gold | Spot price records go back decades | Import duties, GST and making charges create a wide gap vs raw metal quotes |
+| Listed corporate bonds | Shorter liquid secondary-market history | Illiquid issues and defaults are often missing from clean yield indices |
+| Residential real estate | City price indices exist only for recent decades | Rental yields, maintenance, stamp duty and vacancy are rarely included consistently |
+| REITs, InvITs, P2P, crypto | Less than a decade of Indian market history | Too short to establish a multi-cycle base rate |
+
+Comparing a 30-year equity TRI against a 5-year alternative-asset estimate compares an observed history with a short, cherry-picked sample.
+
+## Four ways history flatters itself
+
+### 1. Survivorship bias
+
+When a database drops delisted companies, merged mutual funds or failed platforms, only the survivors remain in the average. An investor buying in real time did not know which firms would survive.
+
+### 2. Look-ahead bias
+
+Using information that was not known at the start date—such as testing a strategy on today's index members as if you held them twenty years ago—creates paper profits no live investor could have earned.
+
+### 3. Data mining and the file drawer
+
+If researchers test fifty asset mixes or factor rules on the same historical dataset, several will look brilliant by chance. The winners get published in marketing slides; the forty-five dull ones stay in the drawer.
+
+### 4. Regime dependence
+
+India's post-1991 liberalisation, post-2003 infrastructure boom, 2016 inflation-targeting framework under the RBI, and post-2020 domestic SIP wave each created distinct rate and valuation backdrops. An average earned across falling interest rates or rising valuation multiples does not automatically repeat if starting valuations are high.
+
+## Worked example: same endpoint, different journeys
+
+**Author's calculation (illustrative arithmetic, not observed market data).**
+
+### Why simple averages mislead (volatility drag)
+
+Suppose an asset gains 50% in year one and loses 50% in year two:
+
+- Simple average of annual returns: `(+50% - 50%) / 2 = 0%`
+- Wealth path from Rs 100: `100 x 1.50 = 150`, then `150 x 0.50 = 75`
+- Compound annual return (CAGR): `sqrt(0.75) - 1 = -13.4%` a year
+
+Reversing the order (-50% first, then +50%) lands on the exact same Rs 75 and -13.4% CAGR, even though the emotional ride is completely different. Add a third year of +33.3% and Rs 75 returns to Rs 100—a three-year CAGR of 0% that looks calm on a summary sheet while hiding a 50% collapse along the way. See [drawdowns and recovery asymmetry](/blog/drawdowns-recovery-asymmetry-india/).
+
+### Why small rate ranges create huge 30-year gaps
+
+Now suppose someone plans with a real return range of **2% to 6% a year** over 30 years (illustrative arithmetic):
+
+| Assumed annual real return | Value of Rs 1 after 30 years | Value of Rs 10 lakh in today's rupees |
+| --- | --- | --- |
+| 2% | Rs 1.81 | Rs 18.1 lakh |
+| 4% | Rs 3.24 | Rs 32.4 lakh |
+| 6% | Rs 5.74 | Rs 57.4 lakh |
+
+*Author's calculation using `(1 + r)^30`.*
+
+The top of that modest-sounding range produces **more than three times** the purchasing power of the bottom. Presentations usually highlight the midpoint; sound planning stress-tests the lower end of the range.
+
+<ToolLink app="money" tool="lumpsum" />
+
+## What the long-run record actually supports
+
+Even with imperfect data, four structural truths hold up across cycles and countries:
+
+1. **Cash flows and productivity pay for real returns.** Over decades, equity returns track earnings growth, dividends and valuation shifts; bond returns track starting yields and credit losses; assets with no cash flow (such as gold) depend entirely on price changes.
+2. **Higher expected return requires bearing real risk.** Risk is not just day-to-day noise; it is the possibility of losing money or waiting a decade when you need cash.
+3. **Costs and taxes are certain; returns are not.** A 1% annual fee drag or a slab-rate tax hit compounds relentlessly in every market regime; see [direct vs regular mutual fund plans](/blog/direct-vs-regular-mutual-fund-plans/).
+4. **Diversification narrows the range of bad outcomes.** Blending genuinely different exposures—equity, high-grade debt and a modest diversifier—reduces the chance of a single regime derailing a household plan.
+
+## India and the world
+
+Long-run US equity and Treasury records (such as Robert Shiller's dataset back to 1871) and multi-country studies (spanning the US, UK, Europe and Japan) show why single-country history can deceive. The US was one of the twentieth century's strongest surviving equity markets; investors in several other markets faced decades-long real drawdowns after wars, hyperinflation or asset bubbles (such as Japan after 1989). India's post-1991 equity record is encouraging, yet it is still one country over roughly three and a half decades. Using global evidence alongside Indian data keeps expectations grounded and explains why [international diversification under LRS](/blog/lrs-us-stocks-investing-india/) is worth understanding.
+
+## Frequently asked questions
+
+**How many years count as "long run" for Indian equities?**
+Usually at least 10 to 15 years—long enough to span more than one interest-rate, inflation and valuation cycle. Even a 10-year stretch is only one realised path, not a guarantee of future averages.
+
+**Why is CAGR lower than the simple average of yearly returns?**
+Because wealth multiplies rather than adds. Swings up and down erode compound growth by roughly half the variance of returns, so higher volatility pulls CAGR further below the simple average.
+
+**Why should I check TRI instead of a plain price index?**
+A price index excludes dividends paid by companies. The Total Return Index (TRI) assumes dividends are reinvested, which is the only fair basis for comparing funds or measuring long-run equity returns.
+
+**How should I pick a return assumption for a financial goal?**
+Use a conservative real-return range after costs and taxes, and check whether your savings rate still funds the goal at the lower end of that range. Never raise your assumed return just to make a shortfall disappear on paper.
+
+## Sources
+
+- Reserve Bank of India Handbook of Statistics on the Indian Economy (`rbi.org.in`) for historical Indian interest rates, yields and macro series.
+- SEBI investor education portal (`investor.sebi.gov.in`) for risk and long-term investing guidance.
+- NSE Indices methodology (`niftyindices.com`) for Total Return Index (TRI) conventions.
+- MoSPI (`mospi.gov.in`) for Indian CPI inflation data.
+- Robert Shiller long-horizon equity and inflation dataset (`shillerdata.com`) for multi-decade historical context.
+- All return paths and 30-year compounding illustrations are the author's calculations on hypothetical inputs.
+
+Last checked on 11 December 2026.

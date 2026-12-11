@@ -1,0 +1,185 @@
+---
+title: "Drawdowns and recovery asymmetry: why a 50% fall needs a 100% gain"
+description: "How to measure a portfolio drawdown from a running peak, why recovering a loss takes a larger percentage gain than the fall, how depth differs from time under water, and why daily vs monthly data and cash flows change the number."
+slug: drawdowns-recovery-asymmetry-india
+hub: invest
+category: planning
+subcategory: goals-and-asset-allocation
+tags: [drawdown, recovery, risk, volatility, sequence-risk, asset-allocation, portfolio-math]
+type: supporting
+tldr: "A drawdown is the percentage drop from a portfolio's running peak to a later value. Recovering a fall of depth d requires a gain of d / (1 - d) because the recovery starts from a smaller base: a 20% fall needs 25%, a 50% fall needs 100%, and an 80% fall needs 400%. Depth is only half the cost; time spent below the old peak can stretch across years. Maximum drawdown depends on measurement frequency (daily falls look deeper than month-end ones), sample length and inflation, and it describes one past path rather than capping future losses."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://investor.sebi.gov.in/
+  - https://www.amfiindia.com/investor-corner
+  - https://www.mospi.gov.in/
+  - https://www.bis.org/
+  - https://shillerdata.com/
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains drawdown mathematics using constructed, illustrative wealth paths. None of the numbers comes from a specific index or mutual fund, and none is a forecast. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Drawdown** measures how far a portfolio sits below its own highest value so far, as a share of that peak.
+- **Recovery is asymmetric.** Losing a fraction `d` leaves `1 - d`, so returning to the peak needs a gain of `d / (1 - d)`.
+- **Opposite percentages never cancel.** Gaining 25% and then losing 25% leaves you down 6.25%.
+- **Depth and duration are separate costs.** A moderate fall that drags on for years hurts a dated goal more than a brief sharp drop.
+- **Same returns, different order, different experience.** Reversing a sequence keeps the maximum drawdown unchanged on paper, yet one investor finishes at a new high while another ends far below the peak.
+- **Frequency and window matter.** Daily maximum drawdown is deeper than month-end drawdown over the exact same crisis.
+
+This post pairs with [asset allocation and diversification maths](/blog/asset-allocation-diversification-maths-india/) and [long-run Indian asset class returns](/blog/long-run-indian-asset-class-returns-evidence/).
+
+## What a drawdown measures
+
+Volatility describes how widely periodic returns scatter around an average. Drawdown describes the drop an investor actually watches on their statement: the gap between the portfolio's running peak and its current value.
+
+At any time `t`, take the wealth value `W(t)` and the running peak `M(t)`, which is the highest value reached from the start up to time `t`.
+
+> Drawdown at time t = (W(t) / M(t)) - 1
+
+When the portfolio sets a new high, the drawdown is 0%. Whenever it sits below that high, the drawdown is negative. The **maximum drawdown (MDD)** is the deepest point across the entire period studied.
+
+Three details matter in practice:
+
+1. **Running peak, not all-time future peak.** A drop from an earlier local high counts even if the portfolio later climbs much higher.
+2. **Measured against the peak.** A Rs 2 lakh drop from Rs 10 lakh is a 20% drawdown; the same Rs 2 lakh drop from Rs 20 lakh is 10%.
+3. **Ends only on full recovery.** The drawdown episode closes when wealth reaches the old peak again, not when the market stops falling.
+
+## Why recovery is always harder than the fall
+
+If a portfolio drops by a fraction `d` from its peak, it now holds `1 - d` of that peak. To climb back to 1, the required gain `g` must satisfy:
+
+> (1 - d) x (1 + g) = 1
+> Required gain g = d / (1 - d)
+
+Because the recovery percentage is applied to the shrunken base, `g` is always larger than `d`, and it climbs steeply as losses deepen.
+
+| Decline from peak (`d`) | Remaining value per Rs 100 | Gain needed to break even (`g`) | Years to recover at 10% a year |
+| --- | --- | --- | --- |
+| 10% | Rs 90 | 11.1% | 1.1 years |
+| 20% | Rs 80 | 25.0% | 2.3 years |
+| 30% | Rs 70 | 42.9% | 3.7 years |
+| 40% | Rs 60 | 66.7% | 5.4 years |
+| 50% | Rs 50 | 100.0% | 7.3 years |
+| 60% | Rs 40 | 150.0% | 9.6 years |
+| 70% | Rs 30 | 233.3% | 12.6 years |
+| 80% | Rs 20 | 400.0% | 16.9 years |
+| 90% | Rs 10 | 900.0% | 24.2 years |
+
+*Author's calculation. Recovery years assume a steady 10% annual compound rate after the trough using `-ln(1 - d) / ln(1.10)`. Real markets do not grow at a steady rate.*
+
+Doubling a loss from 25% to 50% triples the required recovery gain, from 33.3% to 100%. This arithmetic is also why two equal and opposite moves never cancel. Starting at Rs 100, a +25% gain reaches Rs 125, and a -25% fall takes Rs 125 down to Rs 93.75, a net loss of 6.25%. Reversing the order gives the same Rs 93.75.
+
+<Chart
+  type="line"
+  title="Recovery gain climbs much faster than drawdown depth"
+  xKey="drop"
+  xLabel="Drawdown depth (%)"
+  yLabel="Gain needed to break even (%)"
+  data={[
+    { drop: "10%", gain: 11.1, linear: 10 },
+    { drop: "20%", gain: 25.0, linear: 20 },
+    { drop: "30%", gain: 42.9, linear: 30 },
+    { drop: "40%", gain: 66.7, linear: 40 },
+    { drop: "50%", gain: 100.0, linear: 50 },
+    { drop: "60%", gain: 150.0, linear: 60 },
+    { drop: "70%", gain: 233.3, linear: 70 },
+    { drop: "80%", gain: 400.0, linear: 80 }
+  ]}
+  series={[
+    { key: "gain", label: "Required recovery gain (%)" },
+    { key: "linear", label: "Equal percentage line (%)" }
+  ]}
+  note="Author's calculation using g = d / (1 - d). At an 80% drop, the required gain is five times the drop."
+/>
+
+## Worked example: depth and recovery time on one path
+
+**Author's calculation (illustrative path, not market data).** Start with an index value of 100 and apply eight monthly returns:
+
+| Month | Monthly return | Wealth | Running peak | Drawdown |
+| --- | --- | --- | --- | --- |
+| 0 | — | 100.00 | 100.00 | 0.0% |
+| 1 | +10% | 110.00 | 110.00 | 0.0% |
+| 2 | +20% | 132.00 | 132.00 | 0.0% |
+| 3 | -30% | 92.40 | 132.00 | -30.0% |
+| 4 | -20% | 73.92 | 132.00 | -44.0% |
+| 5 | +10% | 81.31 | 132.00 | -38.4% |
+| 6 | +15% | 93.51 | 132.00 | -29.2% |
+| 7 | +20% | 112.21 | 132.00 | -15.0% |
+| 8 | +20% | 134.65 | 134.65 | 0.0% |
+
+The maximum drawdown is **44.0%**, from the peak of 132.00 to the trough of 73.92. Substituting `d = 0.44` gives `0.44 / 0.56 = 78.6%` gain needed to get back to 132.00.
+
+Now compare recovery time. If this were an annual portfolio earning a steady 12% a year after the trough, time under water would be:
+
+> Recovery years = -ln(1 - 0.44) / ln(1.12) = 0.5798 / 0.1133 = 5.1 years
+
+Notice that the investor still ended the eight-period table up 34.7% overall, yet sat through a 44% fall along the way. A clean endpoint can hide a painful journey.
+
+## Same returns, reversed order
+
+**Author's calculation (illustrative).** Take three returns: +10%, -50% and +150%, then reverse their order.
+
+| Sequence | Wealth path (start 100) | Peak reached | Maximum drawdown | Ending status |
+| --- | --- | --- | --- | --- |
+| +10%, -50%, +150% | 100 -> 110 -> 55 -> 137.5 | 110.0 | -50.0% | New high |
+| +150%, -50%, +10% | 100 -> 250 -> 125 -> 137.5 | 250.0 | -50.0% | 45% below peak |
+
+Both paths finish at 137.5 and both record an exact 50% maximum drawdown, because reversing a block of returns still preserves the worst consecutive block. Yet the lived experience is completely different. If the investor had to withdraw money after the second period, the order of returns decides whether the plan survives; see [SIP timing and crash behaviour](/blog/sip-timing-myth-and-math/) and [annuities vs SWP](/blog/annuities-vs-swp-retirement-income-india/).
+
+<ToolLink app="markets" tool="rebalance" />
+
+## Six ways drawdown statistics mislead
+
+- **Frequency dependence.** Daily NAVs capture intra-month crashes that month-end numbers smooth away. Never compare a daily drawdown against a monthly one.
+- **Window dependence.** A 15-year window includes more crises than a 3-year window, so its maximum drawdown is mechanically larger even when risk has not changed.
+- **Nominal vs real drawdowns.** If Indian CPI inflation runs at 5% to 6% while a portfolio stays flat for four years, nominal drawdown is 0% while real purchasing-power drawdown is about 18% to 21%. See [inflation and real returns](/blog/inflation-and-real-returns-india/).
+- **Index path vs your cash flows.** An index assumes a lump sum with no inflows or outflows. An investor continuing monthly SIPs during a slump has a different personal money-weighted drawdown; measure yours with [XIRR](/blog/xirr-twr-portfolio-return-rebalancing-india/).
+- **Temporary fall vs permanent impairment.** A broad diversified index drawdown is usually a repricing that recovers over time. A single leveraged company or an illiquid credit default can drop 80% and never return.
+- **Leverage turns drawdowns into forced exits.** On a 5x leveraged position, a 20% market drop wipes out 100% of equity and triggers a margin close-out before any recovery can happen. See [futures and margin mechanics](/blog/futures-contracts-span-peak-margin-india/).
+
+## Preparing before the fall
+
+Preparation happens while markets are calm, not during a crash:
+
+1. **Keep near-term money out of volatile assets.** Money needed within three years belongs in safe deposits or short high-quality debt; see [emergency fund sizing](/blog/emergency-fund-india/).
+2. **Test a 35% to 50% equity fall in rupees.** Ask whether you can keep paying bills and keep SIPs running if your equity slice drops by half.
+3. **Avoid borrowing against market-linked portfolios.** Margin loans force sales at the trough.
+4. **Write rebalancing rules in advance.** Shifting new cash into the asset that fell restores target weights without guessing the bottom.
+
+## India and the world
+
+Drawdown asymmetry is pure arithmetic and applies identically in Mumbai, New York and London. What differs across markets is inflation and asset mix. In developed markets with 2% to 3% long-run inflation, nominal and real recovery times sit closer together. In India, where historical inflation has often been 5% to 7%, a long sideways stretch in nominal prices creates a deeper real drawdown. Global investors in broad US or world equity indices have also lived through drawdowns of roughly 50% or more (for example in 2000–2002 and 2008–2009), showing that deep declines are a normal feature of equity ownership everywhere, not a quirk of Indian markets alone.
+
+## Frequently asked questions
+
+**Why does a 50% loss need a 100% gain to recover?**
+Because the gain is calculated on the reduced amount left after the fall. Falling 50% turns Rs 100 into Rs 50; adding Rs 50 back onto a base of Rs 50 is a 100% rise.
+
+**Is maximum drawdown a ceiling on how much I can lose next time?**
+No. Maximum drawdown only reports the deepest peak-to-trough fall in one chosen past window. The next crisis can always be deeper or longer than the sample you checked.
+
+**Why does daily maximum drawdown look worse than monthly maximum drawdown?**
+Monthly data only records end-of-month values and hides intra-month lows. Daily values capture every dip in between, so two drawdown numbers can only be compared when both use the same frequency and window.
+
+**Is a drawdown the same as a permanent loss?**
+No. A drawdown is a decline from a peak that can still recover, which is typical for broad diversified portfolios held without leverage. A permanent loss happens when an issuer defaults, a leveraged position is liquidated at the bottom, or an investor sells in panic and never re-enters.
+
+## Sources
+
+- SEBI investor education portal (`investor.sebi.gov.in`) and AMFI investor corner (`amfiindia.com`) for risk and diversification basics.
+- Ministry of Statistics and Programme Implementation (`mospi.gov.in`) for CPI inflation context when restating nominal drawdowns in real terms.
+- Bank for International Settlements (`bis.org`) research on return distributions and leverage amplification.
+- Robert Shiller long-horizon equity and valuation data (`shillerdata.com`) for historical real drawdown framing.
+- All wealth paths, recovery tables and sequence comparisons are the author's calculations on illustrative inputs.
+
+Last checked on 11 December 2026.
