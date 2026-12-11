@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 173,
-    "migrated": 78,
+    "merged": 177,
+    "migrated": 79,
     "other": 0
   },
   "items": [
@@ -2013,6 +2013,46 @@
       "status": "merged",
       "hub": "invest",
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the risk and Sharpe post: 5-year two-fund example recomputed (Sharpe 0.34 vs 1.65 at 6.5% risk-free), traps table."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/mca-and-the-corporate-registry.mdx",
+      "old_url_guess": null,
+      "new_slug": "reading-annual-report-red-flags",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). MCA21 registry as a second check (master data, AOC-4/MGT-7, DIN, charge register) and four registry red flags added to the document-sources section of the annual report post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/price-to-earnings-ratio-context.mdx",
+      "old_url_guess": null,
+      "new_slug": "value-traps-stock-screening-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Trailing vs forward vs normalised P/E, a one-off gain example (P/E 20 becomes 28.6) and what the ratio cannot see (quality, leverage, cycle, rates) added to the value-traps post's P/E section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/ponzi-scheme-mechanics.mdx",
+      "old_url_guess": null,
+      "new_slug": "investment-scams-red-flags-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Why a Ponzi must end, smooth-returns evidence, early-exit clawback and BUDS Act 2019 added to the scam arithmetic section; worked payout model links to the CIS post (month 66) instead of duplicating it."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/mutual-fund-structure-amc-trust-and-rta.mdx",
+      "old_url_guess": null,
+      "new_slug": "mutual-funds-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Layered checks, not-a-deposit point and governance red flags added to the pillar's structure section, which already had the sponsor/trustee/AMC/custodian/RTA table."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/pump-and-dump-in-small-caps.mdx",
+      "old_url_guess": null,
+      "new_slug": "pump-and-dump-small-caps-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new market-scams post: PFUTP framing, three phases, fictional price/volume/shareholding table recomputed (Rs 40 to 95 to 45), ASM/GSM, SEBI Telegram scalping orders, checklist."
     }
   ]
 }
