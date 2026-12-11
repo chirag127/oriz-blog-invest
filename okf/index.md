@@ -14,4 +14,4 @@ license: "MIT"
 - Posts: `content/<category>/<subcategory>/<slug>.mdx`. Post URLs are flat: `/blog/<slug>/` from the `slug` field.
 - Migration ledger: `migration.json` (one row per old item, with `status` migrated, merged or pending).
 - Site shell, routes, build, checks and deploy: [Site shell](site.md). The public post URL is `oriz.in/blog/invest/<slug>/`.
-- Repo: `chirag127/oriz-blog-invest`, a submodule at `hubs/oriz-blog-invest/` in the blog umbrella `chirag127/oriz-guides` (itself at `guides/` in `chirag127/oriz`). Shared blog rules, taxonomy and cross-hub checks live in `oriz-guides`.
+- Repo: `chirag127/oriz-blog-invest`, a submodule at `hubs/oriz-blog-invest/` in the blog umbrella `chirag127/oriz-guides` (itself at `guides/` in `chirag127/oriz-root`). Shared blog rules, taxonomy and cross-hub checks live in `oriz-guides`.

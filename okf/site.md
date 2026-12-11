@@ -12,8 +12,8 @@ generated:
 ## Stack
 
 - Next.js 16.5.1, `output: 'export'`, `basePath: '/blog/invest'`, `trailingSlash: true`, webpack build.
-- Kit packages vendored as tarballs in `vendor/` (`@chirag127/layout`, `seo`, `consent`, `ads`). To update, copy new tarballs from the `.tarballs/` folder of `chirag127/oriz-kit` (mounted at `kit/` in `chirag127/oriz`) and run `pnpm install`.
-- Repo location: `chirag127/oriz-blog-invest` is a submodule at `hubs/oriz-blog-invest/` in the blog umbrella `chirag127/oriz-guides`, which is mounted at `guides/` in `chirag127/oriz`. Nothing in the build reads paths outside this repo.
+- Kit packages vendored as tarballs in `vendor/` (`@chirag127/layout`, `seo`, `consent`, `ads`). To update, copy new tarballs from the `.tarballs/` folder of `chirag127/oriz-kit` (mounted at `kit/` in `chirag127/oriz-root`) and run `pnpm install`.
+- Repo location: `chirag127/oriz-blog-invest` is a submodule at `hubs/oriz-blog-invest/` in the blog umbrella `chirag127/oriz-guides`, which is mounted at `guides/` in `chirag127/oriz-root`. Nothing in the build reads paths outside this repo.
 - MDX is compiled on the server at build time in `lib/mdx.ts` (`@mdx-js/mdx` evaluate, `remark-gfm`, `rehype-slug`, plus two local remark plugins: Mermaid fences to `<Mermaid>`, first use of each glossary term to `<GlossaryTerm>`).
 - Frontmatter is validated with valibot in `lib/content.ts`. The build fails on a duplicate slug, an unknown category or subcategory, or a slug that collides with a category or reserved route.
 

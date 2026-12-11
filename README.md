@@ -6,7 +6,7 @@ India-first investing and personal finance guides, served at <https://oriz.in/bl
 
 - This repo: `chirag127/oriz-blog-invest`.
 - It is a Git submodule at `hubs/oriz-blog-invest/` in the blog umbrella `chirag127/oriz-guides`.
-- `oriz-guides` is mounted at `guides/` in the top umbrella `chirag127/oriz`.
+- `oriz-guides` is mounted at `guides/` in the top umbrella `chirag127/oriz-root`.
 
 ## Commands
 
