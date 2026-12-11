@@ -33,7 +33,7 @@ export function HubShell({ nav, footer, brandIcon, children }: HubShellProps) {
         footer={footer}
         search={{
           bundlePath: `${BASE_PATH}/pagefind/`,
-          // Short label: the 224 px header button wraps longer text onto two lines.
+          // The kit keeps the label on one line and truncates long text with an ellipsis.
           label: 'Search guides...',
           placeholder: 'Search invest guides...',
           onNavigate: navigate,
