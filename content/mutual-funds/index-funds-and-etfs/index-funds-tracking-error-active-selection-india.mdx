@@ -1,0 +1,152 @@
+---
+title: "Choosing mutual funds and index funds in India: tracking error, active skill and backtest traps"
+description: "How to pick a mutual fund without chasing recent winners: match the mandate and total-return benchmark first, read SEBI's 2% tracking-error and 1.25% tracking-difference rules for passive funds, separate manager skill from luck and factor tilts, and spot survivorship and backtest bias."
+slug: index-funds-tracking-error-active-selection-india
+hub: invest
+category: mutual-funds
+subcategory: index-funds-and-etfs
+tags: [index-funds, etfs, tracking-error, tracking-difference, active-funds, due-diligence, factor-investing, sebi]
+type: supporting
+tldr: "Choose the portfolio job before opening any return table. For index funds and ETFs, inspect both tracking difference (the average gap vs the total-return index) and tracking error (how much that gap bounces around). Under SEBI's Mutual Fund Master Circular (effective April 2026), equity and other non-debt passive funds face a 2% tracking-error limit, while debt index funds and ETFs face a 1.25% one-year average tracking-difference limit, with mandatory daily and monthly disclosures. For active and factor funds, remember that streaks happen by chance, survivorship bias hides closed losers, and high turnover plus costs can erase a gross edge."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1774024028162.pdf
+  - https://investor.sebi.gov.in/understanding_Tracking_error.html
+  - https://www.amfiindia.com/investor-corner
+  - https://www.sebi.gov.in/sebi_data/commondocs/siep_h.html
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains a selection framework, SEBI disclosure rules and statistical pitfalls using hypothetical numbers. It does not name, rank or recommend any fund, AMC or index. Verify current scheme documents and official AMFI/AMC disclosures before investing. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Mandate before returns:** decide the role (broad Indian equity, short-duration debt, or a specific index) before looking at any performance list.
+- **Always compare against a Total Return Index (TRI):** a price-only index leaves out dividends and makes funds look better than they are.
+- **Tracking difference is not tracking error:** tracking difference is the drag; tracking error is the volatility of that drag. Low volatility of steady underperformance is still underperformance.
+- **SEBI's passive-fund limits:** 2% tracking-error cap for non-debt index funds and ETFs; 1.25% annualised one-year tracking-difference threshold for debt index funds and ETFs.
+- **Be sceptical of short active streaks and backtests:** 100 coin-flipping managers still produce three 5-year winners on average, and testing 100 useless rules produces a false hit 99.4% of the time.
+
+This post goes deeper into the fund-selection section of the [mutual funds guide](/blog/mutual-funds-india-guide/). For plan costs, see [direct vs regular mutual fund plans](/blog/direct-vs-regular-mutual-fund-plans/).
+
+## Step 1: Pick the job and the benchmark first
+
+A mutual fund is a container for an allocation decision. Replacing a short-duration debt fund with a long-duration bond fund after a rate rally is not "better fund selection" — it is a silent change in risk.
+
+Before shortlisting any scheme, write down:
+
+1. The exposure you want (asset class, market-cap segment, duration and credit quality).
+2. Your time horizon and liquidity need.
+3. The exact **Total Return Index (TRI)** benchmark that matches that assignment.
+
+Neither "passive" nor "active" guarantees suitability on its own. An index can be narrow, top-heavy or costly to trade. An active fund can hold a broad list of index stocks while charging active fees ("closet indexing"). Read the mandate, portfolio holdings and all-in costs together.
+
+## Step 2: Tracking difference vs tracking error (passive funds)
+
+Investors routinely confuse two numbers on passive-fund factsheets:
+
+- **Tracking difference:** fund total return minus index total return over the same period (some tables flip the sign; always check the footnote). It tells you the **actual return drag** from expenses, cash drag, transaction costs and index rebalancing.
+- **Tracking error:** the standard deviation of the return differences between the fund and its index. It tells you **how bumpy the gap is**, not how large the drag is.
+
+### SEBI's rules for Indian passive funds
+
+Under the **SEBI Master Circular for Mutual Funds** (dated 20 March 2026, effective 1 April 2026, paragraph 4.5.4):
+
+| Passive fund type | Regulatory threshold | Required disclosures (AMC and AMFI sites) |
+| --- | --- | --- |
+| **Equity and other non-debt ETFs / index funds** | **2%** tracking error (annualised standard deviation of daily return differences over rolling 1 year; force majeure exception with trustee notice and corrective action) | Daily tracking error; monthly tracking difference for 1, 3, 5, 10 years and since allotment |
+| **Debt ETFs / debt index funds** | **1.25%** annualised tracking difference averaged over 1 year (breaches reported to trustees with corrective action) | Daily tracking error; monthly tracking difference for 1, 3, 5, 10 years and since allotment |
+
+These thresholds are regulatory guardrails, not promised investor returns.
+
+### Worked example: why zero tracking error is not enough
+
+**Author's calculation (fictional).** An index returns +8%, +12% and -4% over three years. Both funds are direct plans with dividends reinvested and Rs 1,00,000 invested at the start:
+
+| Metric | Index (TRI) | Fund A | Fund B |
+| --- | --- | --- | --- |
+| Year 1 / Year 2 / Year 3 returns | +8.0% / +12.0% / -4.0% | +7.5% / +11.5% / -4.5% | +7.8% / +11.2% / -4.1% |
+| Annual gaps (fund minus index) | — | -0.5, -0.5, -0.5 pp | -0.2, -0.8, -0.1 pp |
+| Mean annual tracking difference | — | -0.50 pp | -0.37 pp |
+| Sample tracking error (annual obs.) | — | **0.00 pp** | **0.38 pp** |
+| **Ending wealth on Rs 1,00,000** | **Rs 1,16,122** | **Rs 1,14,469** | **Rs 1,14,959** |
+
+Fund A has **zero** tracking error in this simplified annual series, yet finishes with less money than Fund B because its drag is consistently larger. Look at both numbers together — and for ETFs, also check the bid-ask spread and premium/discount to iNAV, because crossing a wide spread can cost more than a full year's expense ratio.
+
+## Step 3: Evaluating active and factor funds without fooling yourself
+
+Past outperformance alone is weak evidence of skill. Before paying an active fee or adopting a smart-beta factor index (value, momentum, low volatility, quality), test four questions:
+
+### 1. Was it skill, or just a different risk exposure?
+
+A large-cap or flexi-cap manager who tilts toward smaller companies or lower-rated debt can beat a broad benchmark during a rally simply by taking extra risk. Compare rolling holdings and style over a full cycle, not just the past three years. Factor strategies can underperform the broad market for five years or longer; if you cannot sit through that drought, the factor's historical backtest will not help you.
+
+### 2. Could the streak be pure chance?
+
+**Author's calculation (toy model).** Suppose 100 independent managers each have a 50% chance of beating their benchmark in any year, with zero skill. The expected number who beat it five years in a row is:
+
+> `100 x (0.5)^5 = 3.125`
+
+Three funds out of 100 will print a spotless five-year winning streak purely by coin flips. Real markets are not independent coin flips, which makes checking the process — not just the recent table — even more important.
+
+### 3. Does the table suffer from survivorship bias?
+
+Fund ranking websites usually show only funds that still exist today. Poor performers that were merged into other schemes or wound down disappear from the table, inflating the apparent success rate of active management. Likewise, if a fund changed its mandate or fund manager two years ago, its ten-year history belongs to a different assignment.
+
+### 4. Does the edge survive real costs and turnover?
+
+**Author's calculation (fictional).** Suppose a high-turnover equity strategy shows a 14% gross return against an 11% benchmark. If total annual trades equal four times the starting capital and combined dealing friction (brokerage, STT, stamp duty, impact cost) is 0.5% per rupee traded, implementation friction consumes `4 x 0.5% = 2.0%`. Add a 1.0% management fee and the net return drops to **11.0%** — the entire three-point gross advantage vanishes before investor capital gains tax.
+
+## Step 4: Spotting backtest and data-mining traps
+
+Model portfolios, smart-beta indices and fintech "quant" strategies often advertise spectacular 10-year backtests. Check for five common flaws:
+
+- **Testing too many rules (multiple comparisons):** if an analyst tests 100 useless independent signals at a 5% significance threshold, the chance that at least one looks "statistically significant" by luck alone is `1 - 0.95^100 = 99.4%` (author's calculation).
+- **Survivorship bias:** running a 2015–2025 screen only on stocks still listed in 2026 omits bankruptcies and delistings.
+- **Look-ahead bias:** trading on March financial results in April when those audited numbers were not published until late May.
+- **No untouched out-of-sample period:** tweaking parameters after peeking at the holdout years turns the holdout into another training set.
+- **Ignoring taxes and liquidity:** assuming mid- and small-cap stocks trade at exact closing prices with zero slippage and zero capital gains tax on quarterly churn.
+
+For how this connects to automated trading rules, see [retail algo trading rules in India](/blog/retail-algo-trading-rules-india/).
+
+## A plain one-page scorecard
+
+Instead of complex weighted ratings that pretend to be scientific, separate **disqualifiers** from **preferences**:
+
+| Check | What to inspect | Disqualifier example |
+| --- | --- | --- |
+| Mandate fit | Exact index or SEBI category and portfolio overlap | Already own two funds holding the same top 30 stocks |
+| Cost | Direct-plan TER, tracking difference, exit load, ETF spread | Regular plan or persistent drag far above peers |
+| Implementation | Tracking error (passive) or style consistency (active) | Frequent mandate drift or hidden credit/illiquidity risk |
+| Operations and governance | AMC disclosure quality, liquidity, minimum ticket | Unclear valuation rules or thin ETF trading volume |
+| Evidence | Written process, full-cycle record, costs deducted | Marketing built only on a short hot streak or unverified backtest |
+
+More funds do not mean more diversification when their holdings overlap. For most Indian households, a small core of low-cost broad index funds (plus EPF/PPF/high-grade debt) beats a crowded list of ten overlapping schemes.
+
+## India and the world
+
+SEBI's explicit 2% tracking-error and 1.25% debt tracking-difference disclosure rules are unusually prescriptive compared with US SEC or EU UCITS rules, where passive funds disclose tracking error in prospectuses and annual reports without a single uniform statutory cap. That transparency makes comparing Indian index funds straightforward if you check the AMFI and AMC monthly tracking-difference tables rather than marketing posters.
+
+## Checklist
+
+1. Write down the allocation role and matching TRI benchmark before viewing any return chart.
+2. For passive funds, check both **monthly tracking difference** and **daily tracking error** on AMFI/AMC disclosures.
+3. For ETFs, check average bid-ask spread and price vs iNAV before choosing an ETF over an index mutual fund.
+4. For active or factor funds, check portfolio overlap, turnover, manager tenure and full-cycle performance after direct-plan fees.
+5. Treat any backtested strategy without frozen historical universes, lagged filings and realistic transaction costs as unproved.
+6. Set review triggers around mandate changes, rising costs or changed household goals — never a single weak quarter.
+
+## Sources
+
+- SEBI Master Circular for Mutual Funds (20 March 2026, effective 1 April 2026), paragraph 4.5.4 on tracking error (2% cap for non-debt) and tracking difference (1.25% threshold for debt) disclosures.
+- SEBI Investor Education page on understanding tracking error and historical mutual fund FAQs.
+- AMFI investor corner for scheme disclosures and tracking-difference tables.
+- All worked wealth comparisons, coin-flip streak probabilities and turnover-cost reconciliations are the author's calculations on the stated assumptions.
+
+Last checked on 11 December 2026.

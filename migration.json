@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 0,
-    "merged": 76,
-    "migrated": 47,
+    "merged": 82,
+    "migrated": 51,
     "other": 0
   },
   "items": [
@@ -949,6 +949,86 @@
       "status": "migrated",
       "hub": "invest",
       "note": "Rewritten with SEBI 2023 minor-folio payment rules, the minor-to-major switch, section 99 clubbing under the Income-tax Act 2025, and recomputed SIP numbers. Legacy file; no known public URL."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch002.md",
+      "old_url_guess": null,
+      "new_slug": "sebi-ria-fee-only-adviser-guide-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Behavior, incentives, and financial decisions\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch003.md",
+      "old_url_guess": null,
+      "new_slug": "index-funds-tracking-error-active-selection-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Uncertainty, utility, and evidence\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch020.md",
+      "old_url_guess": null,
+      "new_slug": "index-funds-tracking-error-active-selection-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Due diligence and investment evidence\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch026.md",
+      "old_url_guess": null,
+      "new_slug": "bond-pricing-duration-credit-risk-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Book chapter \"Bond pricing, yields, and interest-rate exposure\" (draft, release blocked; never published, so no old URL). Rewritten as its own post with independently recomputed numbers and dated primary sources."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch028.md",
+      "old_url_guess": null,
+      "new_slug": "bond-pricing-duration-credit-risk-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Credit analysis and fixed-income portfolios\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch030.md",
+      "old_url_guess": null,
+      "new_slug": "index-funds-tracking-error-active-selection-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Book chapter \"Fund selection, indexing, and active management\" (draft, release blocked; never published, so no old URL). Rewritten as its own post with independently recomputed numbers and dated primary sources."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch031.md",
+      "old_url_guess": null,
+      "new_slug": "xirr-twr-portfolio-return-rebalancing-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Book chapter \"Implementation, rebalancing, and performance measurement\" (draft, release blocked; never published, so no old URL). Rewritten as its own post with independently recomputed numbers and dated primary sources."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch054.md",
+      "old_url_guess": null,
+      "new_slug": "sebi-ria-fee-only-adviser-guide-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Book chapter \"Advisers, fees, conflicts, and family governance\" (draft, release blocked; never published, so no old URL). Rewritten as its own post with independently recomputed numbers and dated primary sources."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch069.md",
+      "old_url_guess": null,
+      "new_slug": "xirr-twr-portfolio-return-rebalancing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Loan schedules, IRR, XIRR, and return measurement\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch070.md",
+      "old_url_guess": null,
+      "new_slug": "index-funds-tracking-error-active-selection-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Probability, statistics, and inference\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
     }
   ]
 }

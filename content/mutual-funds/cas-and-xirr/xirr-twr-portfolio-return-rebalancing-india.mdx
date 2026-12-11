@@ -1,0 +1,139 @@
+---
+title: "XIRR, time-weighted returns and rebalancing in India: measuring what you actually earned"
+description: "Why your mutual fund's return is not your return: time-weighted return vs money-weighted XIRR, how Actual/365 XIRR works and when it gives two valid answers, staged investing vs lump sum on falling and rising paths, contribution-first rebalancing, and checking loan schedules for hidden fee drag."
+slug: xirr-twr-portfolio-return-rebalancing-india
+hub: invest
+category: mutual-funds
+subcategory: cas-and-xirr
+tags: [xirr, twr, portfolio-returns, rebalancing, sip, lump-sum, loan-math, cas]
+type: supporting
+tldr: "Account growth is not investment return: a deposit is not profit and a withdrawal is not a loss. Use time-weighted return (TWR) to judge a fund or manager independent of cash timing, and money-weighted return (XIRR, Actual/365) to measure your own rupee experience. The same portfolio can show -0.50% annualised TWR and -3.71% XIRR if you added money right before a fall. XIRR can also have two valid roots when cash flows flip signs twice, so always check rupee wealth alongside percentages. To rebalance without unnecessary tax, direct new contributions to the lagging asset first."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://support.microsoft.com/en-us/office/xirr-function-de1242ec-6477-445b-b11b-a303ad9adc9d
+  - https://www.amfiindia.com/investor-corner
+  - https://www.sebi.gov.in/sebi_data/commondocs/siep_h.html
+  - https://openstax.org/books/principles-finance/pages/7-2-time-value-of-money-tvm-basics
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains portfolio return maths, rebalancing mechanics and loan schedule checks using fictional INR numbers before taxes and fees unless stated. It does not recommend any fund, lender or timing strategy. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Time-weighted return (TWR)** removes the effect of when you added or withdrew cash; use it to evaluate a fund against its benchmark.
+- **Money-weighted return (XIRR)** weights every period by how many rupees you had at risk; use it to measure your own investor experience.
+- **XIRR is a mathematical root, not magic:** cash flows that switch signs more than once can have **two valid XIRRs** (for example, both 10% and 20%).
+- **Staged deployment vs lump sum** is a path trade-off, not a guaranteed win: staging helps if prices fall and lags if prices rise.
+- **Rebalance with new cash first** to restore your target asset mix while minimising capital gains tax and exit loads.
+- **Check loan fees against net disbursement:** a processing fee deducted up front raises your true borrowing rate well above the quoted rate.
+
+This post pairs with the [mutual funds guide](/blog/mutual-funds-india-guide/) and [SIP timing: the myth and the maths](/blog/sip-timing-myth-and-math/).
+
+## Time-weighted vs money-weighted returns
+
+Two investors in the exact same mutual fund can end with very different results depending on when they put money in.
+
+- **Time-weighted return (TWR):** splits the timeline at every deposit or withdrawal, computes the subperiod return `r_j`, and links them multiplicatively: `R_TW = (1 + r_1)(1 + r_2)... - 1`. Note that +10% followed by -10% equals **-1.0%**, never 0%.
+- **Money-weighted return (IRR / XIRR):** finds the annual rate `r` that makes the present value of all dated cash flows (investments as negative numbers, redemptions and current portfolio value as positive numbers) equal zero.
+
+### Worked example: same fund, two different returns
+
+**Author's calculation (fictional).** You invest Rs 1,00,000 at the start of Year 1. The fund gains **+10%** in Year 1 to Rs 1,10,000. You then add another **Rs 1,00,000**, bringing the portfolio to Rs 2,10,000. In Year 2 the fund falls **-10%**, ending at **Rs 1,89,000**.
+
+| Measure | Calculation | Result | What it answers |
+| --- | --- | --- | --- |
+| Total net profit / loss | Rs 1,89,000 minus Rs 2,00,000 paid in | **-Rs 11,000** | Actual rupee outcome |
+| Cumulative TWR | `1.10 x 0.90 - 1` | **-1.00%** | Fund's linked path |
+| Annualised TWR | `sqrt(0.99) - 1` | **-0.50% a year** | Fund's yearly rate |
+| **Money-weighted (XIRR)** | Solves `-100k - 100k/(1+r) + 189k/(1+r)^2 = 0` | **-3.71% a year** | Your rupee-weighted experience |
+
+Why is your XIRR more than seven times worse than the fund's annualised TWR? Because twice as much capital sat in the fund during the losing year. Neither number is "wrong" — they answer different questions. Always report total contributions, withdrawals, ending rupee value and the time horizon beside any percentage.
+
+<ToolLink app="money" tool="xirr" />
+
+## How XIRR works — and when it can mislead
+
+Standard spreadsheet XIRR (such as Excel's `XIRR`) discounts each dated cash flow `C_j` on calendar date `d_j` using an **Actual/365** denominator (365 even in leap years):
+
+> `sum of C_j / (1 + r)^((d_j - d_0) / 365) = 0`
+
+Three traps catch investors who trust a spreadsheet XIRR blindly:
+
+1. **Annualising short periods magnifies noise.** A +4% gain over 20 days annualises to over +100% XIRR. Never compare a three-month XIRR against a ten-year index return.
+2. **Multiple valid roots.** When cash flows change sign more than once (outflow, then big inflow, then outflow), the equation can have more than one valid rate.
+   - **Worked example (fictional):** `-Rs 1,00,000` on 1 Jan 2021, `+Rs 2,30,000` on 1 Jan 2022, and `-Rs 1,32,000` on 1 Jan 2023 (365 days apart). Writing `x = 1 + r`, the equation factors cleanly as `100,000(x - 1.1)(x - 1.2) = 0`. Both **10% and 20%** solve the equation with zero error! A spreadsheet returns whichever root its 10% starting guess hits first.
+3. **Missing or duplicated entries.** A single unrecorded dividend payout or duplicated SIP line in your Consolidated Account Statement (CAS) can swing XIRR by several percentage points. Reconcile units and rupee totals first.
+
+<ToolLink app="documents" tool="pdf-text" />
+
+## Staged investing vs lump sum: honest path maths
+
+Investing monthly from salary is not a choice against a lump sum — you cannot invest next month's salary today. The real choice arises when you already hold a lump sum (a bonus, property sale or maturity proceeds) and decide whether to invest it at once or stage it via an STP.
+
+**Author's calculation (fictional).** You hold **Rs 1,20,000** today. Compare investing all Rs 1,20,000 immediately with staging Rs 40,000 across three equal dates (assuming zero interest on idle cash, no taxes or fees):
+
+| Market path (NAVs at dates 1, 2, 3) | Immediate lump sum | Staged (3 x Rs 40,000) | Difference |
+| --- | --- | --- | --- |
+| **Falling path:** Rs 100 -> Rs 80 -> Rs 60 | 1,200 units = **Rs 72,000** | 1,566.67 units (avg cost Rs 76.60) = **Rs 94,000** | Staging ahead by Rs 22,000 (still down Rs 26,000) |
+| **Rising path:** Rs 100 -> Rs 120 -> Rs 140 | 1,200 units = **Rs 1,68,000** | 1,019.05 units = **Rs 1,42,667** | Lump sum ahead by Rs 25,333 |
+
+Staging does not guarantee a profit on a falling market; it only softens the loss at the cost of trailing a rising market. Its real job is behavioural: helping you stay invested without panicking on day one. If you stage a lump sum, park the waiting cash in a liquid or overnight fund, pre-commit the transfer dates, and do not keep delaying until the market "feels safe".
+
+## Rebalancing: restoring risk without wasting tax
+
+Rebalancing is a **risk-control tool**, not a promised return booster. In a long bull run, selling winners to buy debt can trail a drifting portfolio — until a crash arrives and the over-weight equity hurts your goal.
+
+**Author's calculation (fictional).** A Rs 10 lakh portfolio has a **60% equity / 40% debt** policy (Rs 6 lakh / Rs 4 lakh). Equity rises 20% while debt stays flat:
+
+- Portfolio is now **Rs 11.2 lakh**: Rs 7.2 lakh equity (**64.3%**) and Rs 4.0 lakh debt (**35.7%**).
+- **Method 1 (sell and switch):** target equity is 60% of Rs 11.2 lakh = Rs 6.72 lakh. You sell **Rs 48,000** of equity and move it to debt. This may trigger exit load or capital gains tax.
+- **Method 2 (contribution-first):** if you have **Rs 80,000** of new savings, put all Rs 80,000 into debt. Total wealth becomes Rs 12.0 lakh: Rs 7.2 lakh equity (**60.0%**) and Rs 4.8 lakh debt (**40.0%**) — exact policy restored with **zero sales and zero tax**.
+
+| Rebalancing method | How it works | Trade-off |
+| --- | --- | --- |
+| Calendar | Check once a year on a fixed month (such as January) | Simple, low effort; can miss large mid-year swings |
+| Threshold (band) | Act whenever an asset drifts by 5 percentage points | Tighter risk control; needs periodic monitoring |
+| Hybrid + cash-flow first | Check quarterly or annually; trade only beyond a 5-point band, using new SIPs/bonuses first | Keeps tax and turnover low for most Indian households |
+
+When equity sales are unavoidable, check whether gains fit inside the yearly **Rs 1.25 lakh** equity LTCG exemption under the Income-tax Act, 2025, and never mechanically add to an impaired single stock just because its weight dropped.
+
+<ToolLink app="markets" tool="rebalance" />
+
+## Bonus check: reconciling a loan schedule and upfront fees
+
+The same cash-flow identity checks whether a loan quote matches its real cost. For a fixed-rate loan of principal `P`, periodic rate `i` and `n` end-of-period payments:
+
+> `EMI = P x i / (1 - (1 + i)^(-n))`
+
+**Author's calculation (fictional).** A Rs 10,00,000 loan at **1% per month** for 12 months (effective annual rate `1.01^12 - 1 = 12.68%`), zero fees:
+
+- Exact monthly payment: **Rs 88,848.79**.
+- Month 1 split: Rs 10,000 interest and Rs 78,848.79 principal.
+- Total interest over 12 months: **Rs 66,185.46** (sum of principal repaid must equal Rs 10,00,000).
+- **Now add a 2% processing fee (Rs 20,000) withheld from disbursement:** you receive Rs 9,80,000 today while paying the same twelve instalments of Rs 88,848.79. Solving the IRR on your actual cash flows lifts the monthly rate to 1.32% — an effective annual cost of **17.06%**, more than four percentage points above the headline rate!
+
+Always compute loan cost on **net cash actually received** after processing fees, stamp charges and bundled insurance. The Banking hub's [loans guide](/blog/banking/loans-india-complete-guide/) covers borrower rights and RBI Key Fact Statement (KFS) disclosures.
+
+## Checklist
+
+1. Pull one free Consolidated Account Statement (CAS) each year and reconcile units and dates before computing XIRR.
+2. Judge a fund against its TRI benchmark using **time-weighted** returns; judge your own progress using **XIRR** plus ending rupee wealth.
+3. Ignore annualised XIRRs on holdings younger than one year, and check rupee profit whenever cash flows flip signs.
+4. Set a written rebalancing band (such as 5 percentage points) and route fresh savings to the underweight asset before selling.
+5. For any loan, put net disbursement and every dated payment into an XIRR sheet to see the true all-in borrowing rate.
+
+## Sources
+
+- Microsoft Excel `XIRR` function documentation (Actual/365 day-count convention and iterative solver limits).
+- OpenStax *Principles of Finance*, section 7.2 on time value of money and annuity equations.
+- AMFI investor corner and SEBI investor education FAQs on NAV and mutual fund performance measurement.
+- All return comparisons, dual-root XIRR equations, rebalancing bridges and loan schedules are the author's calculations on the stated assumptions.
+
+Last checked on 11 December 2026.

@@ -1,0 +1,154 @@
+---
+title: "Bond pricing, duration and credit risk in India: reading fixed income beyond the coupon"
+description: "Why a bond's coupon is not its yield: clean price vs dirty price and accrued interest, worked Macaulay and modified duration and convexity maths, corporate credit underwriting beyond interest coverage, expected loss vs promised yield, and SEBI's Potential Risk Class matrix for debt funds."
+slug: bond-pricing-duration-credit-risk-india
+hub: invest
+category: gold-and-alternatives
+subcategory: bonds-and-gsecs
+tags: [bonds, g-secs, duration, convexity, ytm, credit-risk, debt-funds, prc-matrix, rbi]
+type: supporting
+tldr: "A bond is a dated sequence of promised cash flows, not an interest-rate label. Buying an 8% coupon bond above or below face value changes its yield to maturity, and settling between coupon dates adds accrued interest (clean price vs dirty price). Modified duration estimates how much a bond's price falls when yields rise; convexity refines that estimate. For corporate bonds, a high headline coupon often hides refinancing gaps or default risk: a 3% default chance with 40% recovery turns a 6.38% promised yield into a 4.47% expected return. When using Indian debt mutual funds, check SEBI's 3x3 Potential Risk Class (PRC) matrix for maximum duration and credit risk."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=711
+  - https://www.sebi.gov.in/sebi_data/attachdocs/jun-2021/1623068571719.pdf
+  - https://www.rbiretaildirect.org.in/
+  - https://www.amfiindia.com/investor-corner
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains bond pricing maths, credit-risk checks and SEBI debt-fund disclosures using hypothetical INR examples before taxes and dealing costs. It does not recommend any bond, issuer, platform or debt fund. Check actual scheme documents and security terms before investing. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Coupon is not yield:** yield to maturity (YTM) depends on the price you pay relative to face value and assumes all promises are paid on time.
+- **Clean price vs dirty price:** quoted bond prices usually exclude accrued interest; your settlement bill includes it.
+- **Duration measures rate sensitivity:** a 1 percentage-point rise in yields lowers a bond's price roughly by its modified duration in per cent.
+- **Holding to maturity protects nominal principal (if no default), not real buying power or early exit value.**
+- **Underwrite corporate bonds on cash flow, not just ratings:** check whether operating cash covers both interest and maturing principal, and keep any single issuer small.
+- **In debt funds, read SEBI's PRC matrix** (A-I through C-III) to see the maximum interest-rate and credit risk the fund can legally take.
+
+This post is the technical companion to [bonds and G-Secs through RBI Retail Direct](/blog/bonds-gsecs-rbi-retail-direct-india/).
+
+## Clean price, accrued interest and the settlement bill
+
+When you buy a bond between two coupon dates, the seller has earned part of the upcoming coupon, but the buyer will receive the full coupon on payment day. To settle fairly, the buyer pays the seller that earned share up front as **accrued interest**.
+
+- **Clean price:** the quoted market price without accrued interest.
+- **Dirty price:** clean price plus accrued interest — the amount that actually leaves your account (before brokerage and charges).
+
+**Worked example (fictional).** Face value Rs 1,00,000, half-yearly coupon Rs 4,000, assumed 180-day coupon period, settling after 60 convention-counted days:
+
+- Accrued interest = `Rs 4,000 x (60 / 180) = Rs 1,333.33`.
+- At a clean quote of 99.20 per Rs 100 face, clean value is Rs 99,200 and **dirty settlement amount is Rs 1,00,533.33**.
+
+Accrued interest is a settlement adjustment, not extra profit. Always verify the exact day-count basis and ex-coupon dates in the security's term sheet.
+
+## Worked example: price, yield, duration and convexity
+
+**Author's calculation (fictional).** Consider a plain, non-callable bond with Rs 1,00,000 face value, three annual coupons of Rs 8,000 (8% coupon), and Rs 1,00,000 repaid at the end of year 3. Settled right after a coupon date (zero accrued interest):
+
+| Required annual yield | Exact bond price | Current yield (Rs 8,000 / price) | Price change vs 10% yield |
+| --- | --- | --- | --- |
+| 8.0% | Rs 1,00,000.00 | 8.00% | +5.23% |
+| 9.0% | Rs 97,468.71 | 8.21% | +2.57% |
+| **10.0% (base)** | **Rs 95,026.30** | **8.42%** | **0.00%** |
+| 11.0% | Rs 92,668.86 | 8.63% | -2.48% |
+
+Notice why prices fall when yields rise: if new bonds offer 10%, an old 8% bond must sell below face value so its total return matches 10%. At a 10% yield, current yield (8.42%) understates the 10% YTM because it ignores the Rs 4,973.70 gain when the bond redeems at Rs 1,00,000.
+
+### Duration and convexity on the same bond (at 10% yield)
+
+- **Macaulay duration:** the present-value-weighted average time to cash flows = **2.78 years**. (It is not a "payback date".)
+- **Modified duration:** `Macaulay / (1 + y) = 2.7774 / 1.10` = **2.52 years**. For a +1 percentage-point jump in yield (`+0.01`), first-order price change is approximately `-2.52%`.
+- **DV01 (rupee move per 1 basis point):** `95,026.30 x 2.5249 x 0.0001` = about **Rs 24** per Rs 1 lakh face value.
+- **Convexity:** **8.94**. Adding the convexity term (`+0.5 x 8.94 x 0.01^2 = +0.045%`) estimates the price at 11% as **Rs 92,669.48** — within a rupee of the exact Rs 92,668.86.
+
+<Chart
+  type="line"
+  title="Price of a 3-year 8% Rs 1,00,000 bond as required yield moves"
+  xKey="yield"
+  xLabel="Required annual yield (%)"
+  yLabel="Bond price (Rs)"
+  data={[
+    { yield: "8%", price: 100000 },
+    { yield: "9%", price: 97469 },
+    { yield: "10%", price: 95026 },
+    { yield: "11%", price: 92669 }
+  ]}
+  series={[{ key: "price", label: "Exact bond price (Rs)" }]}
+  note="Author's calculation for a non-callable bond paying Rs 8,000 annually for 3 years plus Rs 1,00,000 at maturity."
+/>
+
+### Where simple duration breaks down
+
+Duration assumes a neat parallel shift in the yield curve and fixed cash flows. In real markets:
+
+- **Yield curves twist:** short and long rates do not always move together.
+- **Callable bonds** cap your upside: if rates fall, the issuer can call the bond back early and refinance cheaper.
+- **Floating-rate bonds** still carry credit-spread risk, reset lags and liquidity risk even when duration looks close to zero.
+- **Credit spreads** on corporate bonds can widen sharply even when RBI policy rates stay flat.
+
+## Credit analysis: underwriting repayment, not the coupon
+
+When you buy a corporate bond or NCD, you are a lender. Accounting profit does not pay coupons — cash does.
+
+### Check debt service, not just interest coverage
+
+**Author's calculation (fictional).** A manufacturer generates Rs 80 lakh of operating cash flow and needs Rs 25 lakh of maintenance capex, leaving **Rs 55 lakh** of cash. This year it owes Rs 15 lakh of interest and Rs 50 lakh of maturing principal:
+
+- Interest coverage looks comfortable: `55 / 15 = 3.67x`.
+- Total debt-service coverage is below 1: `55 / (15 + 50) = 0.85x` — a **Rs 10 lakh refinancing gap**.
+- If unrestricted cash is only Rs 8 lakh, the firm must borrow new money or sell assets to avoid default. A profitable business can still default during a credit freeze.
+
+### Promised yield vs expected return
+
+**Author's calculation (fictional).** Consider a one-year zero-coupon corporate bond promising Rs 1,00,000, priced at **Rs 94,000**. Suppose there is a 3% chance of default at year-end with Rs 40,000 immediate recovery (60% loss given default):
+
+- **Promised YTM:** `1,00,000 / 94,000 - 1` = **6.38%**.
+- **Expected payout:** `0.97 x 1,00,000 + 0.03 x 40,000` = **Rs 98,200** (expected loss Rs 1,800).
+- **Expected one-year return:** `98,200 / 94,000 - 1` = **4.47%**.
+
+Worse, you never experience "3% of a default". You either get paid in full or lose Rs 54,000 on that single bond. And delayed insolvency recovery lowers present value even further.
+
+### Sizing credit positions and spread stress
+
+- **Spread shock:** on a Rs 10 lakh corporate bond portfolio with 4-year spread duration, a 150-basis-point widening in credit spreads causes a first-order drop of roughly `Rs 10,00,000 x 4 x 0.015 = Rs 60,000`.
+- **Position cap by affordable loss:** if you can afford at most a Rs 50,000 hit from one issuer defaulting with 40% recovery (60% loss), your maximum position in that issuer is `Rs 50,000 / 0.60` = **Rs 83,333** — not 20% of a Rs 10 lakh portfolio.
+- **Check group and job overlap:** five bonds from companies under one promoter group, or bonds issued by your own employer's industry, are one concentrated bet, not five diversified ones.
+- **Read "secured" carefully:** check which entity owns the collateral, who ranks ahead of you, and what the collateral sells for in distress. Ratings are a starting input, not insurance.
+
+## Reading SEBI's Potential Risk Class (PRC) matrix for debt funds
+
+If you use Indian debt mutual funds instead of single bonds, SEBI requires every debt scheme to declare a **3 x 3 Potential Risk Class (PRC) matrix** showing the **maximum** interest-rate risk and **maximum** credit risk the fund manager is permitted to take:
+
+| Interest-rate risk (Macaulay Duration) | Class A: Credit Risk Value 12 or more (highest credit quality) | Class B: Credit Risk Value 10 or more (moderate) | Class C: Credit Risk Value below 10 (higher credit risk) |
+| --- | --- | --- | --- |
+| **Class I:** MD up to 1 year | **A-I** (lowest max risk; e.g. overnight, liquid, ultra-short) | **B-I** | **C-I** |
+| **Class II:** MD up to 3 years | **A-II** | **B-II** | **C-II** |
+| **Class III:** Any MD (above 3 years) | **A-III** (high rate risk, high credit quality; e.g. gilt funds) | **B-III** | **C-III** (highest max risk) |
+
+Match the cell to your goal: emergency reserves and under-3-year money belong in high-credit, short-duration cells (such as A-I or B-I), not C-III. For debt fund taxation (slab rate for funds acquired on or after 1 April 2023), see the [mutual funds guide](/blog/mutual-funds-india-guide/) and the Tax hub's [capital gains guide](/blog/tax/capital-gains-tax-india-2026-27/).
+
+## Checklist before buying a bond or debt fund
+
+1. Confirm face value, coupon schedule, maturity, call/put options and exact clean vs dirty settlement price.
+2. Match the bond's maturity (or fund's Macaulay duration) to when you actually need the cash.
+3. For corporate bonds, verify operating cash flow against interest **plus** principal maturing over the next 24 months.
+4. Cap any single corporate group so a default with conservative recovery stays within an affordable rupee loss.
+5. For debt mutual funds, check the SEBI **PRC cell** and monthly portfolio holdings before looking at trailing 1-year returns.
+
+## Sources
+
+- Reserve Bank of India (RBI), *Government Securities Market — A Primer* (sections 22 and 24–29 on clean/dirty prices, accrued interest, YTM, duration and fixed-income risks).
+- SEBI Circular of 7 June 2021 on the Potential Risk Class (PRC) Matrix for debt mutual fund schemes (Macaulay Duration classes I–III and Credit Risk Value classes A–C).
+- RBI Retail Direct portal and AMFI investor corner.
+- All bond pricing, duration, convexity, cash-coverage and expected-loss calculations are the author's calculations on the stated assumptions.
+
+Last checked on 11 December 2026.
