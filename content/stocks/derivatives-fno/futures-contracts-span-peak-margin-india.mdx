@@ -49,6 +49,16 @@ When you buy shares in the cash market, you pay 100% of the purchase price up fr
 | Maximum loss (unlevered long) | Limited to amount paid | Can exceed initial margin posted |
 | Settlement in India | T+1 delivery to demat | Index futures: cash settled; single-stock futures: physically settled |
 
+### Read the contract specification, not the product name
+
+An Indian derivative is defined entirely by its exchange specification: underlying, lot size, tick size, strike interval (for options), expiry day, quotation unit and settlement type. Lot size is what turns a quoted price into money at stake:
+
+> Contract value = futures price x lot size
+
+**Author's calculation (illustrative lot).** At a futures price of 24,000 and a lot of 75, one contract is worth **Rs 18 lakh**. A 1% move is Rs 18,000 of profit or loss. An option on the same lot quoted at a premium of 150 costs Rs 11,250 to buy, but writing (selling) it exposes you to the full Rs 18 lakh contract.
+
+Lot sizes, expiry days and contract-size rules are revised by the exchanges within SEBI's framework (SEBI's November 2024 measures raised minimum index contract sizes and limited weekly expiries). Do not rely on a number from an article, including this one. Before any trade, open the current contract specification on the NSE or BSE website and the latest exchange circular, and note its effective date.
+
 ### Cost of carry and the basis
 
 A futures price normally differs from the spot (cash) price. That gap (`Futures price - Spot price`) is the **basis**. In an arbitrage-free market, futures trade near:

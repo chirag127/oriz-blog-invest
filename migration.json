@@ -4,7 +4,7 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 209,
+    "merged": 216,
     "migrated": 89,
     "other": 0
   },
@@ -2389,6 +2389,62 @@
       "status": "merged",
       "hub": "invest",
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Account-by-account yearly nomination audit table and the no-nomination transmission route (succession documents, varying small-value affidavit limits) added to the common mistakes section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/bonus-issues-and-share-splits.mdx",
+      "old_url_guess": null,
+      "new_slug": "corporate-actions-bonus-split-demerger-buyback",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded, same reason as other arthanomy rows). Bonus and split mechanics were already covered; added a restate-every-per-share-number table (EPS, DPS, cost, target prices, P/E) and the bonus-is-not-a-dividend point."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/building-a-research-tracking-file.mdx",
+      "old_url_guess": null,
+      "new_slug": "value-traps-stock-screening-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into Stage 4 (sizing and the journal) as a per-holding tracking file: field table, append-only rule, source per number, return-lane label, scheduled reviews."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/buying-gold-online-safely.mdx",
+      "old_url_guess": null,
+      "new_slug": "gold-jewellery-hallmarking-making-charges-resale-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into the jewellery hallmarking post: five-step seller/metal/price/delivery/returns check, fake-storefront red flags, payment hygiene and complaint routes (NCH 1915, e-Daakhil, cybercrime.gov.in, 1930). No seller named."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/buying-us-stocks-from-india.mdx",
+      "old_url_guess": null,
+      "new_slug": "lrs-us-stocks-investing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into the LRS post as 'Owning US shares day to day': hours, T+1 settlement (SEC), order types, fractional shares, corporate actions, custody, and a recomputed currency example (10% USD gain becomes 13.98% in rupees). Dividend withholding and reporting were already covered."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/choosing-a-broker-and-brokerage-costs.mdx",
+      "old_url_guess": null,
+      "new_slug": "stock-market-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Broker evaluation and cost stack were already in the pillar; added flat-fee vs percentage crossover maths (Rs 20 at 0.1% = Rs 20,000; at 0.03% about Rs 66,667) and the funding/pledge leg. No broker named."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/contract-specifications-and-lot-sizes.mdx",
+      "old_url_guess": null,
+      "new_slug": "futures-contracts-span-peak-margin-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into the futures margin post (sensitive): contract specification fields, contract value = price x lot (Rs 18 lakh at 24,000 x 75, illustrative), and a rule to read the current exchange specification and circular rather than any article."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/depositories-and-holdings-infrastructure.mdx",
+      "old_url_guess": null,
+      "new_slug": "trade-settlement-demat-clearing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into the settlement post: two depositories reached through DPs, record hygiene, and the exchange Investor Protection Fund as a capped backstop (NSE Rs 35 lakh per investor per defaulting member after 13 Aug 2024, verified on NSE)."
     }
   ]
 }
