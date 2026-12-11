@@ -1,0 +1,154 @@
+---
+title: "Ultra-short and short-duration debt funds in India: the duration bands, the four risks and what the extra yield pays for"
+description: "How SEBI's Macaulay duration bands define ultra-short (3 to 6 months), low (6 to 12 months) and short-duration (1 to 3 years) debt funds, how a rate move and a credit event hit each one, why a higher yield than cash is compensation rather than a gift, tax at slab rate, and how to place these funds on a maturity ladder."
+slug: ultra-short-and-short-duration-funds-india
+hub: invest
+category: mutual-funds
+subcategory: debt-and-liquid-funds
+tags: [debt-funds, ultra-short-duration, short-duration, macaulay-duration, interest-rate-risk, credit-risk, prc-matrix]
+type: supporting
+tldr: "SEBI defines debt fund categories by the Macaulay duration of the portfolio: ultra-short 3 to 6 months, low duration 6 to 12 months and short duration 1 to 3 years. Duration tells you roughly how much the NAV moves when yields move: in our example a 1 percentage point rise in yields costs an ultra-short fund about 0.4% and a short-duration fund about 2.3%. Interest-rate risk is only one of four risks; credit, liquidity and concentration risk depend on what the fund holds, which the PRC matrix and the monthly portfolio show. Any yield above a liquid fund is payment for one of these risks. Gains on debt funds bought from April 2023 are taxed at your slab rate whatever the holding period."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/sebi_data/attachdocs/feb-2026/1772079826878.pdf
+  - https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1752835259617.pdf
+  - https://investor.sebi.gov.in/
+  - https://www.amfiindia.com/investor-corner
+  - https://www.rbi.org.in/
+  - https://www.incometaxindia.gov.in/
+  - https://www.investor.gov/introduction-investing/investing-basics/glossary/bond-funds
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how short-term debt fund categories work. It does not name or recommend any fund. Debt funds are not deposits: their NAV can fall, and a default in the portfolio can cause a sudden loss. All numbers below are the author's illustrations, not forecasts. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- SEBI sorts debt funds by **Macaulay duration**, a weighted average time to the portfolio's cash flows.
+- **Ultra-short:** 3 to 6 months. **Low duration:** 6 to 12 months. **Short duration:** 1 to 3 years.
+- Duration controls **interest-rate risk** only. Credit, liquidity and concentration risk depend on the holdings.
+- A yield above a **liquid fund** or a **T-bill** is payment for extra risk, not a free gain.
+- Gains on debt funds bought on or after **1 April 2023** are taxed at your **slab rate**, with no long-term benefit.
+
+This post sits between the [liquid funds guide](/blog/liquid-funds-instant-redemption-exit-load-india/) and the [bond pricing and duration guide](/blog/bond-pricing-duration-credit-risk-india/).
+
+## The duration bands
+
+SEBI's scheme categorisation rules define each short-term debt category by a band. SEBI revised the categorisation framework in February 2026 and some category names changed, but the duration bands stayed the same. Check the exact category name in the scheme information document.
+
+| Category | Band | Typical job |
+| --- | --- | --- |
+| Overnight | 1-day securities | Parking for days |
+| Liquid | Securities up to 91 days maturity | Emergency fund layer, near-cash |
+| Ultra-short duration | Macaulay duration 3 to 6 months | Money needed in roughly 6 to 12 months |
+| Low duration | Macaulay duration 6 to 12 months | Money needed in roughly 1 year |
+| Money market | Money market instruments up to 1 year maturity | Short goals, high-quality paper |
+| Short duration | Macaulay duration 1 to 3 years | Money needed in roughly 2 to 3 years |
+
+A band limits the **average**, not each holding. An ultra-short fund can hold some paper longer than six months if shorter paper pulls the average back into the band.
+
+## What duration does and does not tell you
+
+Duration gives a first estimate of the NAV change for a change in yields:
+
+> Price change ≈ - Modified duration x Change in yield
+
+Modified duration is roughly Macaulay duration divided by (1 + yield).
+
+**Author's calculation (fictional).** Two funds, both with a portfolio yield to maturity of 7.0%:
+
+| Fund | Macaulay duration | Modified duration | NAV effect of yields +1 point | NAV effect of yields -1 point |
+| --- | --- | --- | --- | --- |
+| Ultra-short | 0.4 years | about 0.37 | about -0.4% | about +0.4% |
+| Short duration | 2.5 years | about 2.34 | about -2.3% | about +2.3% |
+
+The ultra-short fund barely notices a rate move. The short-duration fund can lose a quarter's accrual in a few weeks if yields jump. Neither number says anything about defaults.
+
+## The four risks, separated
+
+| Risk | What causes a loss | Where to look |
+| --- | --- | --- |
+| Interest rate | Yields rise after you buy | Macaulay duration in the factsheet |
+| Credit | An issuer is downgraded or defaults | Rating mix, PRC matrix class (A, B or C) |
+| Liquidity | The fund must sell paper in a thin market to meet redemptions | Share of hard-to-sell paper, fund size, investor concentration |
+| Concentration | One issuer or group is a large share of the fund | Top holdings in the monthly portfolio |
+
+SEBI's **Potential Risk Class (PRC) matrix** puts each debt fund in a cell by maximum interest-rate risk and maximum credit risk. The [bond pricing post](/blog/bond-pricing-duration-credit-risk-india/) explains how to read it.
+
+When a held bond defaults, SEBI allows a fund to **segregate** it into a separate portfolio (a side pocket). Existing investors get units in the side pocket and may recover something later, but the main NAV falls on the day of segregation.
+
+## Worked example: a rate move and a credit event
+
+**Author's calculation (fictional).** Assume each fund has a portfolio yield of 7.0% for the ultra-short and 7.4% for the short-duration fund, and an expense ratio of 0.4%. Over one year:
+
+| Scenario | Ultra-short | Short duration |
+| --- | --- | --- |
+| Yields flat | about 6.6% | about 7.0% |
+| Yields up 1 point early in the year | about 6.2% | about 4.7% |
+| Yields down 1 point early in the year | about 7.0% | about 9.3% |
+| A 2% holding defaults with no recovery, yields flat | about 4.6% | about 5.0% |
+
+To keep the arithmetic simple, the table applies the one-time price change from duration and ignores the slightly higher (or lower) accrual after the move. In real life the higher accrual after a rise slowly wins back part of the loss.
+
+The short-duration fund earns 0.4 points more when nothing happens. It pays for that with a wider range of outcomes. A single default wipes out roughly four months of accrual in either fund.
+
+## Why a higher yield than cash is compensation
+
+If a liquid fund yields about 6.2% and an ultra-short fund about 6.9%, the 0.7-point gap comes from somewhere:
+
+- **longer paper**, which carries more rate risk;
+- **lower-rated paper**, which carries more credit risk; or
+- **less liquid paper**, which is harder to sell under stress.
+
+A fund that shows a much higher yield than peers in the same category is usually taking more of one of these. Read the portfolio before you read the return.
+
+<Callout type="tip" title="Match the band to the date">
+Pick the category whose duration is shorter than the time until you need the money. A short-duration fund for money needed in four months exposes the goal to a rate shock it has no time to recover from.
+</Callout>
+
+## Placing these funds on a maturity ladder
+
+| Money needed in | Usual home |
+| --- | --- |
+| Days to 3 months | Savings account, overnight or liquid fund |
+| 3 to 12 months | Liquid, ultra-short, low-duration or money market fund; T-bills |
+| 1 to 3 years | Short-duration or money market fund, bank FD, G-secs maturing near the date |
+| Over 3 years | Depends on the goal; see the [asset allocation guide](/blog/asset-allocation-diversification-maths-india/) |
+
+For direct government paper instead of a fund, see [Treasury bills, SDLs and RBI Retail Direct auctions](/blog/treasury-bills-sdl-retail-direct-auction-india/).
+
+## Tax (summary)
+
+- Units of debt funds bought on or after **1 April 2023** are **specified mutual funds**. Gains are taxed at your slab rate, whatever the holding period.
+- Units bought before that date follow older rules on sale. The Tax hub owns the detail.
+- A fund defers tax until you sell, while bond interest and FD interest are taxed every year. That deferral can matter over several years.
+
+## India and the world
+
+US bond funds publish duration and credit quality in the same way, and US investors also face price falls when rates rise, as many did in 2022. India's version is stricter on labels: SEBI fixes the duration band for each category, so an "ultra-short" fund in India cannot drift into long bonds the way a loosely named fund can elsewhere.
+
+## Checklist
+
+1. Note the date you need the money.
+2. Choose a category whose duration band is shorter than that date.
+3. Read the PRC class, the rating mix and the top ten holdings.
+4. Compare yield with peers; ask why if it is much higher.
+5. Use direct plans to keep the expense ratio low; see [direct vs regular plans](/blog/direct-vs-regular-mutual-fund-plans/).
+6. Remember the slab-rate tax when comparing with an FD.
+
+## Sources
+
+- SEBI circular of 26 February 2026 on categorisation and rationalisation of mutual fund schemes, and the July 2025 consultation paper.
+- SEBI investor education and AMFI investor corner on debt fund risks and segregated portfolios.
+- RBI for policy rate context.
+- Income Tax Department for the specified mutual fund rule.
+- US SEC investor.gov glossary on bond funds for comparison.
+- All yields, durations and scenario returns are the author's calculations on fictional inputs.
+
+Last checked on 11 December 2026.

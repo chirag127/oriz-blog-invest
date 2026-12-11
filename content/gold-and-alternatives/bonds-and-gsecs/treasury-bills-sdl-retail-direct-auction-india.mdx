@@ -1,0 +1,176 @@
+---
+title: "Treasury bills, SDLs and RBI Retail Direct auctions: yield conventions, bidding and what you actually pay"
+description: "How Treasury bill discount pricing turns one price into three different yields, how a non-competitive bid on RBI Retail Direct is allotted and settled, why accrued interest can make you pay above face value, and what the extra yield on a state development loan does and does not pay you for."
+slug: treasury-bills-sdl-retail-direct-auction-india
+hub: invest
+category: gold-and-alternatives
+subcategory: bonds-and-gsecs
+tags: [t-bills, sdl, g-secs, rbi-retail-direct, auctions, yield, risk-free-rate]
+type: supporting
+tldr: "A Treasury bill pays no coupon. You buy it below face value and get face value at maturity, so the price is the whole deal. The same price can be quoted as a discount rate, a simple yield or a compound yield: a 91-day bill at Rs 98.60 is 5.54%, 5.70% or 5.82% depending on the label, so compare on one convention. On RBI Retail Direct you bid non-competitively from Rs 10,000 and are allotted at the auction's weighted average price, not the cut-off. For a dated bond you also pay accrued interest, so the cash debited can be above face value. A state development loan usually yields a little more than a central bond of the same maturity, mostly for lower liquidity and fragmented issues rather than a priced default risk."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://rbiretaildirect.org.in/
+  - https://www.rbi.org.in/scripts/FAQView.aspx?Id=145
+  - https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=11175&Mode=0&fn=2757
+  - https://dbie.rbi.org.in/
+  - https://www.ccilindia.com/
+  - https://www.incometaxindia.gov.in/
+  - https://www.treasurydirect.gov/
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how government securities are priced, auctioned and settled. Every price and yield below is a made-up example for the arithmetic, not an auction result or a forecast. It does not recommend any security. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- A **Treasury bill (T-bill)** is a zero-coupon IOU of the central government for 91, 182 or 364 days. You pay less than face value and get face value back.
+- One price gives **three yields**: a discount rate, a simple yield and a compound yield. They differ, so compare like with like.
+- On **RBI Retail Direct** you place a **non-competitive bid** from **Rs 10,000**. You get the auction's **weighted average** price, not the cut-off price.
+- For a dated bond, the cash you pay is **clean price plus accrued interest**, which can be above face value.
+- A **state development loan (SDL)** usually yields a little more than a central bond. Most of that gap pays for **lower liquidity**, not for a real chance of default.
+
+This post goes deeper than the overview in [Bonds for retail investors in India](/blog/bonds-gsecs-rbi-retail-direct-india/). For duration and credit risk, see [bond pricing, duration and credit risk](/blog/bond-pricing-duration-credit-risk-india/).
+
+## What a Treasury bill is
+
+The RBI auctions T-bills for the Government of India in three tenors: 91, 182 and 364 days. There is no coupon. The gap between the price you pay and the face value you receive is the entire return.
+
+Three things follow from that design:
+
+- **No accrued interest.** When a bill changes hands, the price is the whole payment.
+- **Duration equals time to maturity.** There is only one cash flow, so a 91-day bill has a duration of 91 days.
+- **No credit risk in rupee terms.** The issuer is the sovereign borrowing in its own currency. Inflation risk and reinvestment risk still apply.
+
+The RBI publishes an issuance calendar and announces each auction's notified amount in advance. Auctions for T-bills are held on a weekly cycle.
+
+## One price, three yields
+
+For a bill with face value F, price P and t days to maturity:
+
+> Simple yield = (F - P) / P x 365 / t
+
+> Discount rate = (F - P) / F x 360 / t
+
+> Compound yield = (F / P)^(365 / t) - 1
+
+**Author's calculation (fictional).** A 91-day bill with face value Rs 100 is bought at Rs 98.60.
+
+| Convention | Working | Yield |
+| --- | --- | --- |
+| Discount rate | (1.40 / 100) x 360 / 91 | 5.54% |
+| Simple yield | (1.40 / 98.60) x 365 / 91 | 5.70% |
+| Compound yield | (100 / 98.60)^(365 / 91) - 1 | 5.82% |
+
+On Rs 1,00,000 of face value you pay Rs 98,600 and receive Rs 1,00,000. The Rs 1,400 gain is the only number that does not depend on a convention.
+
+<Callout type="tip" title="Compare a T-bill with an FD on the same basis">
+A bank FD at 6.50% compounded quarterly has an effective annual yield of about 6.66%. Compare that figure with the T-bill's compound yield, not with its discount rate.
+</Callout>
+
+## Reading an auction result
+
+An auction result reports the notified amount, the bids received, the cut-off price and yield, the weighted average price and yield, and any amount left with primary dealers. Read it in this order:
+
+1. **Notified amount and bids received.** Bids far above the notified amount mean strong demand.
+2. **Competitive vs non-competitive.** Professionals quote prices in the competitive segment. Retail bids sit in the non-competitive segment.
+3. **Cut-off.** The lowest accepted price, which is the highest yield the government agreed to pay.
+4. **Weighted average.** The price non-competitive bidders actually get.
+
+A cut-off yield above the secondary-market yield on a similar bill means bidders asked for more compensation that week.
+
+## How a Retail Direct bid works
+
+RBI Retail Direct, launched in November 2021, lets a resident individual open a free **Retail Direct Gilt (RDG) account** directly with the RBI. You need a PAN, KYC documents, a savings bank account, a mobile number and an email address.
+
+| Rule | What it means |
+| --- | --- |
+| Minimum bid | Rs 10,000, in multiples of Rs 10,000 |
+| Bid type | Non-competitive: you state an amount, not a price |
+| Allotment price | Weighted average of accepted competitive bids |
+| Segment cap (dated G-secs) | Non-competitive bids are capped at 5% of the notified amount; if demand is higher, allotment is scaled down |
+| Per-investor cap (dated G-secs) | One bid of up to Rs 2 crore face value per security per auction |
+| Instruments | T-bills, dated G-secs, SDLs and Sovereign Gold Bonds when issued |
+
+Check the current limits in each auction notice and on the portal, because they are revised from time to time.
+
+### What is actually debited for a dated bond
+
+**Author's calculation (fictional).** You bid for Rs 1,00,000 face value of a reissued 7.00% bond.
+
+| Item | Per Rs 100 of face value |
+| --- | --- |
+| Weighted average clean price | Rs 99.20 |
+| Accrued interest (about 91 days at 7%) | Rs 1.77 |
+| Dirty price you pay | Rs 100.97 |
+| **Cash debited for Rs 1,00,000 face** | **Rs 1,00,970** |
+
+The clean price is below Rs 100, yet you pay more than face value, because the seller (here the government) has earned part of the next coupon. You get that accrued part back with the next coupon. Your yield is a little above 7% because the clean price is below par.
+
+### Leaving before maturity
+
+You can sell on the platform through the NDS-OM odd-lot and request-for-quote segments. Small orders can trade at a wider spread than you expect. If yields have risen since you bought, you sell below what you paid, even though the government's promise to repay face value never changed.
+
+## State development loans: what the extra yield pays for
+
+An SDL is a dated bond issued by a state government. The RBI runs the auctions, and retail investors can bid on Retail Direct in the same way.
+
+**Author's calculation (fictional).** A 10-year bond with a 7% coupon paid half-yearly and Rs 1,000 face value:
+
+| Issuer | Yield demanded | Price |
+| --- | --- | --- |
+| Central government | 7.00% | Rs 1,000.00 |
+| State government | 7.25% | Rs 982.43 |
+
+A 0.25 percentage point gap is Rs 2,500 a year of extra income on Rs 10 lakh. What does it pay for?
+
+| Driver | What it is |
+| --- | --- |
+| Liquidity | Each state issues many separate lines, so any one line trades less |
+| Fragmentation | No single SDL builds the depth of a central benchmark |
+| Fiscal perception | The market adds a little for states it sees as stretched |
+| Supply and demand | Heavy issuance in a short window can widen the gap; banks' statutory demand narrows it |
+
+Three of these four are about market plumbing, not about a state failing to pay. The spread also does not price hidden items such as guarantees given to state-owned companies or off-budget borrowing. Read a state's debt and deficit from RBI's state finances data, not from memory.
+
+<Callout type="info" title="Hold to maturity, or price the exit">
+If you hold an SDL to maturity, its thin secondary market matters less. If you may need to sell, treat the extra yield as payment for a harder exit.
+</Callout>
+
+## Tax (summary)
+
+- **T-bill discount** and **bond interest** are taxed as income at your slab rate.
+- **Gains on sale** of bonds before maturity follow the capital gains rules for the holding period. The Tax hub owns the detail.
+- At a 30% slab, a 7% yield keeps about 4.9% after tax.
+
+## India and the world
+
+The US TreasuryDirect site sells bills, notes and bonds directly to individuals, and US bills are also bought at a discount. US money-market quotes often use the discount basis, so the same caution about conventions applies. India's Retail Direct adds direct access to state bonds, which most countries do not offer to retail savers.
+
+## Checklist
+
+1. Write down which yield convention a quote uses before comparing it.
+2. Compare a T-bill's compound yield with an FD's effective yield.
+3. Expect allotment at the weighted average, not the cut-off.
+4. For dated bonds, budget for accrued interest in the cash debited.
+5. Treat the SDL spread mainly as payment for liquidity.
+6. Match maturity to the date you need the money.
+
+Related: [Bonds for retail investors](/blog/bonds-gsecs-rbi-retail-direct-india/), [Bond pricing and credit risk](/blog/bond-pricing-duration-credit-risk-india/) and [Emergency fund in India](/blog/emergency-fund-india/).
+
+## Sources
+
+- RBI Retail Direct portal and RBI FAQ on the scheme.
+- RBI notification on non-competitive bidding in government securities auctions.
+- RBI Database on Indian Economy (DBIE) for yield series and state finances.
+- CCIL for NDS-OM secondary-market data.
+- US TreasuryDirect for comparison.
+- All prices, yields and debits above are the author's calculations on fictional inputs.
+
+Last checked on 11 December 2026.

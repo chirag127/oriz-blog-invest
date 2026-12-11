@@ -1,0 +1,165 @@
+---
+title: "Risk, volatility and the Sharpe ratio in India: what the numbers measure and where they mislead"
+description: "Working definitions of expected return and risk, why safe high returns invite suspicion, how to compute and annualise standard deviation, how to build and read the Sharpe ratio, and why volatility alone misses drawdowns and permanent loss."
+slug: risk-volatility-sharpe-ratio-india
+hub: invest
+category: planning
+subcategory: goals-and-asset-allocation
+tags: [risk, volatility, standard-deviation, sharpe-ratio, risk-free-rate, drawdowns, portfolio-math]
+type: supporting
+tldr: "Expected return is an average across possible outcomes, not a promise. Risk has several meanings: volatility, drawdown, permanent loss and missing a goal date. Standard deviation measures how widely returns scatter around their average, and annualising monthly volatility by the square root of 12 assumes returns are independent. The Sharpe ratio divides excess return over the risk-free rate (such as a T-bill yield) by standard deviation: in our 5-year example two portfolios both average 10%, yet one has a Sharpe of 0.34 and the other 1.65. Both numbers depend heavily on the sample window and treat upside swings the same as crashes, so read them alongside drawdowns and real-world risks."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://investor.sebi.gov.in/
+  - https://www.amfiindia.com/investor-corner
+  - https://dbie.rbi.org.in/
+  - https://www.nseindia.com/
+  - https://www.investor.gov/introduction-investing/investing-basics/what-risk
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how financial risk, standard deviation and the Sharpe ratio are defined and calculated. All return series below are fictional illustrations. Past volatility and Sharpe ratios do not predict future outcomes, and no fund or strategy is recommended. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Expected return** is the probability-weighted average of possible outcomes, not what you will earn in a given year.
+- **Risk is not one thing.** Volatility, drawdown, permanent loss and falling short of a dated goal are four different problems.
+- **Risk is the price of return.** In open markets, a higher expected return compensates for bearing risk you cannot diversify away; a "safe high return" is a red flag.
+- **Standard deviation** measures return scatter around the mean. It is easy to compute, but it treats big gains and big crashes symmetrically.
+- **The Sharpe ratio** measures excess return per unit of volatility: `(Return - Risk-free rate) / Standard deviation`. It is sensitive to the period chosen and can be flattered by smooth-looking, illiquid assets.
+
+See also [what an investment return actually means](/blog/what-investment-return-actually-means-india/), [drawdowns and recovery asymmetry](/blog/drawdowns-recovery-asymmetry-india/) and [asset allocation and diversification maths](/blog/asset-allocation-diversification-maths-india/).
+
+## Four meanings of risk
+
+Fund factsheets print one risk number. Real households face four:
+
+| Meaning of risk | What goes wrong | What captures it |
+| --- | --- | --- |
+| Volatility | Prices swing sharply up and down | Standard deviation |
+| Drawdown | Peak-to-trough drop and years spent below the old peak | Maximum drawdown and recovery time |
+| Permanent loss | A borrower defaults, a business fails, or a scam takes the money | Credit analysis, diversification, verification |
+| Shortfall risk | The portfolio is worth less than the bill on the goal date | Goal-horizon matching and stress tests |
+
+A short-term deposit has near-zero volatility, yet high shortfall risk if it loses to inflation over 20 years. An illiquid private bond can show zero price volatility until the day it defaults.
+
+## Risk as the price of return
+
+In a competitive market, an asset that pays more than a default-free government security of the same horizon is paying you to hold something uncomfortable:
+
+- **Equity risk premium:** company profits fluctuate and shares can drop 30% to 50% in a downturn.
+- **Term premium:** long bonds lose price when interest rates rise.
+- **Credit spread:** corporate borrowers can be downgraded or default.
+- **Illiquidity premium:** assets that cannot be sold quickly trade cheaper.
+
+### Risks that are not paid
+
+Not every risk brings higher expected return. Holding one stock instead of a diversified index adds company-specific risk that the market does not pay you to take, because other investors diversify it away. Paying high fees or taking leverage without a margin of safety also adds risk without raising expected return.
+
+### Risk vs uncertainty, and why "safe high returns" invite suspicion
+
+In statistics, **risk** has a rough distribution you can estimate from history. **Uncertainty** is what happens when the rules, the tax law, the credit cycle or an untested product breaks the old pattern.
+
+When an offer promises **15% to 20% a year with "no risk"**, ask a plain question: if a borrower could get money safely at 7% to 9% from a bank or the bond market, why would it pay you 18%? Almost always, the answer is either hidden credit/liquidity risk or a scheme paying old investors from new money. See [investment scams and red flags](/blog/investment-scams-red-flags-india/).
+
+## Standard deviation as volatility
+
+**Standard deviation** measures how far periodic returns stray from their average. For a sample of N returns r₁, r₂, ..., rₙ with mean m:
+
+> Sample variance = sum of (rᵢ - m)² divided by (N - 1)
+
+> Standard deviation = square root of sample variance
+
+### Worked example: twelve monthly returns
+
+**Author's calculation (fictional).** Twelve monthly percentage returns for an illustrative fund:
+
+`2.1, -3.4, 4.0, 1.2, -1.8, 3.1, 0.6, -4.5, 5.2, 2.4, -0.9, 1.6`
+
+| Step | Value |
+| --- | --- |
+| Mean monthly return | 0.80% |
+| Sample monthly standard deviation | 2.94% |
+| Annualised volatility (2.94% x √12) | **about 10.20%** |
+
+The **square-root-of-time rule** (multiplying monthly standard deviation by √12, or daily by √252) assumes returns are independent and identically distributed across periods. Real markets have volatility clustering — calm months followed by stormy months — so an annualised number from a quiet year understates crisis risk.
+
+### Where standard deviation misleads
+
+- **Upside counts as risk.** A sudden +15% month increases standard deviation just like a -15% month.
+- **Fat tails.** Market crashes happen far more often than a bell curve predicts.
+- **Order is ignored.** Shuffling the twelve monthly returns gives the exact same standard deviation, even though putting all the negative months in a row creates a deep drawdown.
+- **Smoothing hides risk.** Assets priced quarterly or at book value (unlisted shares, real estate, some credit funds) show artificially low standard deviation.
+
+## The Sharpe ratio: reward per unit of risk
+
+Introduced by William Sharpe in 1966, the Sharpe ratio asks how much **excess return** an investment earned over a risk-free yardstick for each unit of volatility:
+
+> Sharpe ratio = (Portfolio return - Risk-free rate) / Portfolio standard deviation
+
+In India, the short-term **risk-free anchor** is usually the 91-day or 364-day **Treasury bill** yield (or an overnight MIBOR/TREPS rate on factsheets). See [Treasury bills as the risk-free anchor](/blog/treasury-bills-sdl-retail-direct-auction-india/).
+
+### Worked example: same average return, different Sharpe
+
+**Author's calculation (fictional).** Five annual returns for two funds, using an illustrative risk-free rate of **6.5%**:
+
+| Year | Fund A | Fund B |
+| --- | --- | --- |
+| Year 1 | +14% | +10% |
+| Year 2 | -6% | +7% |
+| Year 3 | +22% | +12% |
+| Year 4 | +8% | +9% |
+| Year 5 | +12% | +12% |
+| **Simple average return** | **10.0%** | **10.0%** |
+| **Compounded CAGR** | **9.60%** | **9.98%** |
+| **Sample standard deviation** | **10.30%** | **2.12%** |
+| **Sharpe ratio (excess / SD)** | **0.34** | **1.65** |
+
+Notice two things. First, Fund B earns the same 10% average with far smaller swings, so its Sharpe ratio is nearly five times higher. Second, because volatility drags down compounding, Fund B also ends with more money (Rs 160.93 per Rs 100 invested vs Rs 158.14 for Fund A).
+
+### Where the Sharpe ratio misleads
+
+| Trap | Why it happens |
+| --- | --- |
+| Short or cherry-picked windows | Three bull-market years make an aggressive fund look like a high-Sharpe genius |
+| Different risk-free rates | Comparing a factsheet using 6.5% with one using 4% distorts the ranking |
+| Negative excess returns | When a fund trails the T-bill, higher volatility makes a negative Sharpe look *less* negative — never rank negative Sharpe ratios |
+| Tail-risk strategies | Selling deep out-of-the-money options or holding illiquid credit produces tiny monthly swings and a dazzling Sharpe — until one blow-up erases years of gains |
+| Leverage invariance | Doubling a portfolio with borrowing at the risk-free rate leaves the Sharpe ratio unchanged, while doubling the risk of ruin |
+
+Sharpe himself warned against ranking funds on a single short sample of past returns. Use the ratio to compare funds inside the **same category** over the **same full market cycle**, never across asset classes with different liquidity.
+
+<Callout type="tip" title="Read three numbers together">
+Before comparing two funds in the same category, read (1) rolling 3-year and 5-year returns, (2) maximum drawdown and recovery time, and (3) expense ratio and portfolio holdings — alongside the Sharpe ratio.
+</Callout>
+
+## India and the world
+
+Mutual fund factsheets in India commonly publish standard deviation, beta and Sharpe ratio for equity funds over rolling three-year periods, much like Morningstar sheets in the US and Europe. The main difference for Indian readers is the risk-free rate: India's rupee T-bill rate has usually been higher than US or Euro rates, so an Indian equity fund needs a higher rupee return to post the same Sharpe ratio as a US fund.
+
+## Checklist
+
+1. Name which risk matters most for your goal: volatility, drawdown, default or inflation shortfall.
+2. Treat any promise of high return with low risk as a warning sign, not an opportunity.
+3. Check the measurement period and frequency behind any volatility or Sharpe number.
+4. Never compare Sharpe ratios across different categories or between liquid and illiquid assets.
+5. Never rank negative Sharpe ratios.
+6. Pair volatility with maximum drawdown and a simple crash stress test.
+
+Related: [Drawdowns and recovery asymmetry](/blog/drawdowns-recovery-asymmetry-india/), [What an investment return actually means](/blog/what-investment-return-actually-means-india/) and [Choosing mutual funds and index funds](/blog/index-funds-tracking-error-active-selection-india/).
+
+## Sources
+
+- SEBI investor education and AMFI investor corner on mutual fund risk measures and factsheet disclosures.
+- RBI Database on Indian Economy (DBIE) for Treasury bill yields as the rupee risk-free anchor.
+- NSE index methodology and historical data.
+- US SEC investor.gov primer on investment risk for comparison.
+- Worked return series, standard deviations and Sharpe ratios are the author's calculations on fictional inputs.
+
+Last checked on 11 December 2026.
