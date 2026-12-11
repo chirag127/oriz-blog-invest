@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 157,
-    "migrated": 64,
+    "merged": 160,
+    "migrated": 70,
     "other": 0
   },
   "items": [
@@ -1773,6 +1773,78 @@
       "status": "merged",
       "hub": "invest",
       "note": "Handbook draft chapter (never published, so no old URL). Emergency fund and sinking fund topics already covered by emergency-fund-india and sinking-funds-irregular-expenses. Added the RBI NSFI 2025-30 two-month liquid savings anchor (verified) and the separate-pots rule with a link to the sinking funds post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/hallmarking-and-purity-assurance.mdx",
+      "old_url_guess": null,
+      "new_slug": "gold-jewellery-hallmarking-making-charges-resale-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten with gold-jewellery-resale-and-exchange and jewellery-as-an-investment as one new gold post: three-mark hallmark and HUID, seven permitted gold grades incl. 9K, twice-the-difference compensation rule, BIS Care check."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/gold-jewellery-resale-and-exchange.mdx",
+      "old_url_guess": null,
+      "new_slug": "gold-jewellery-hallmarking-making-charges-resale-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the jewellery post: resale on metal content minus deduction, compare offers on net rupees per gram of fine gold, exchange vs buyback."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/jewellery-as-an-investment.mdx",
+      "old_url_guess": null,
+      "new_slug": "gold-jewellery-hallmarking-making-charges-resale-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the jewellery post: round trip recomputed (Rs 1,18,750 paid, Rs 97,000 back, 22.4% gold rise to break even) and break-even chart by making charge."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/filing-a-complaint-on-sebi-scores.mdx",
+      "old_url_guess": null,
+      "new_slug": "sebi-scores-smart-odr-complaint-guide-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new investor-toolkit/complaints-and-investor-protection post: entity-first, one-year window, 21-day ATR, two reviews, evidence bundle, SMART ODR conciliation fees, unregistered-entity routes."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/fake-telegram-and-whatsapp-advisory-groups.mdx",
+      "old_url_guess": null,
+      "new_slug": "fake-advisory-groups-guaranteed-returns-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten with guaranteed-return-claims-and-red-flags as one new stocks/market-scams-and-red-flags post: group anatomy, three-step independent check (SEBI list, @valid UPI, own broker), reporting incl. Chakshu."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/guaranteed-return-claims-and-red-flags.mdx",
+      "old_url_guess": null,
+      "new_slug": "fake-advisory-groups-guaranteed-returns-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the advisory groups post: guarantee as a bounded liability table, soft wording, return-lane grading, 3% a month = 42.6% a year recomputed."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/insider-trading-and-its-consequences.mdx",
+      "old_url_guess": null,
+      "new_slug": "insider-trading-upsi-rules-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new stocks/market-scams-and-red-flags post: UPSI, connected persons and tip recipients, trading window, contra trade, SDD, Section 15G (min Rs 10 lakh, up to Rs 25 crore or 3x profit) and Section 24."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/how-a-share-reaches-your-demat-account.mdx",
+      "old_url_guess": null,
+      "new_slug": "trade-settlement-demat-clearing-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new stocks/demat-brokers-and-protection post: ISIN, novation, netting example, T+1 pay-in and pay-out, direct payout since 14 October 2024, block mechanism, auctions."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/invit-structure-explained.mdx",
+      "old_url_guess": null,
+      "new_slug": "invit-structure-cash-flows-concession-life-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new reits-and-invits post: roles, assets, SPV cash flow, 90% rule, concession-life IRR recomputed (9% payout on 15 years left = about 4.0% a year)."
     }
   ]
 }

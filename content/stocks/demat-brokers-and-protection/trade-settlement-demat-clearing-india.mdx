@@ -1,0 +1,145 @@
+---
+title: "How a share reaches your demat account: ISIN, clearing, T+1 settlement and direct payout"
+description: "What happens between pressing buy and seeing shares in your demat account in India: depositories and DPs, the ISIN, matching and novation by the clearing corporation, netting, pay-in and pay-out on T+1, direct payout to your demat since October 2024, when you legally own the share, and how pledges, corporate actions and transmission use the same record."
+slug: trade-settlement-demat-clearing-india
+hub: invest
+category: stocks
+subcategory: demat-brokers-and-protection
+tags: [demat, settlement, t-plus-1, clearing-corporation, isin, depository, nsdl, cdsl, pledge]
+type: supporting
+tldr: "Your shares sit with a depository (NSDL or CDSL) through a depository participant; the broker is only the front door. Every security has an ISIN, so settlement moves a quantity of a specific ISIN. When your order matches, the clearing corporation novates the trade and becomes buyer to every seller and seller to every buyer, so one seller's default does not cost you the shares. Obligations are netted and settled on T+1. Since 14 October 2024, the clearing corporation credits bought shares directly to your demat account on the settlement day instead of via the broker's pool account. Ownership passes when your demat is credited, and pledges, bonuses, splits and transmission all work on that depository record."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/legal/circulars.html
+  - https://nsdl.co.in/
+  - https://www.cdslindia.com/
+  - https://www.nseindia.com/
+  - https://www.nseclearing.in/
+  - https://www.sec.gov/
+---
+
+<Callout type="info" title="General information">
+This post explains how Indian equity trades settle. It names and recommends no broker or depository participant. Timings follow SEBI and exchange circulars, which change; check your broker's settlement calendar for exact times. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Depository, not broker, holds the record.** NSDL and CDSL keep the legal record; your depository participant (DP) maintains your demat account.
+- **ISIN identifies the security.** Settlement moves "100 units of ISIN X", not a company name.
+- **Novation protects you.** The clearing corporation becomes the counterparty to both sides of every trade.
+- **Netting shrinks the plumbing.** Many trades become one net obligation per member per security.
+- **T+1 settlement.** Shares bought on Monday settle on Tuesday.
+- **Direct payout since 14 October 2024.** Bought shares go from the clearing corporation straight into your demat account on the settlement day.
+
+For the wider picture of exchanges, brokers and costs, see the [Indian stock market guide](/blog/stock-market-india-guide/).
+
+## The players
+
+| Entity | Role |
+| --- | --- |
+| Stock exchange (NSE, BSE) | Matches buy and sell orders |
+| Clearing corporation (NSE Clearing, Indian Clearing Corporation) | Novates, nets, collects margin and settles |
+| Stock broker (clearing member or via one) | Places your order and handles funds |
+| Depository (NSDL, CDSL) | Keeps the electronic ownership record |
+| Depository participant (DP) | Runs your demat account at the depository |
+
+## From order to demat, step by step
+
+```mermaid
+flowchart LR
+  A[You place a buy order] --> B[Exchange matches it with a seller]
+  B --> C[Clearing corporation novates: buyer to every seller, seller to every buyer]
+  C --> D[Netting into obligations per member and ISIN]
+  D --> E[Pay-in: seller's shares and buyer's funds on T+1]
+  E --> F[Pay-out: shares credited directly to your demat on T+1]
+```
+
+1. **Match.** Your order meets a seller's order on the exchange. A contract note follows the same day.
+2. **Novation.** The clearing corporation steps in as central counterparty. You now have a claim on the clearing corporation, not on the unknown seller.
+3. **Netting.** Across the day, each member's buys and sells in each ISIN are netted, so only the net quantity and net funds move.
+4. **Pay-in (T+1).** Sellers' shares (already blocked in their demat accounts) and buyers' funds reach the clearing corporation.
+5. **Pay-out (T+1).** Shares go directly into the buyer's demat account and funds go to the seller's broker.
+
+## When do you legally own the share?
+
+A matched trade is a binding contract, but **ownership** passes when the depository credits your demat account. Until then you have a contractual right to receive the shares, backed by the clearing corporation's settlement guarantee.
+
+Before October 2024, bought shares first landed in the broker's pool account and were then passed on, which created a window for misuse of client securities. SEBI's direct payout rule removed that step for the equity cash segment.
+
+## Selling: the block mechanism
+
+When you sell, the shares are **blocked** in your own demat account for the trade and moved only for settlement, instead of being transferred early to the broker. If the trade does not happen, the block is released.
+
+## Worked example: netting across a day
+
+**Illustrative.** A broker's clients trade one ISIN during a day:
+
+| Client | Buy | Sell |
+| --- | --- | --- |
+| A | 500 | 0 |
+| B | 0 | 300 |
+| C | 200 | 0 |
+| D | 0 | 100 |
+| Total | 700 | 400 |
+
+The broker's net obligation at the clearing corporation is **300 shares to receive** (700 minus 400). Clients B and D's shares still leave their own accounts, and A and C still receive their own quantities; netting reduces what moves through the system, not what each client gets.
+
+## The same record does everything else
+
+| Event | How the depository record handles it |
+| --- | --- |
+| Bonus, split, rights | Credited to holders on the record date (see [corporate actions](/blog/corporate-actions-bonus-split-demerger-buyback/)) |
+| Margin pledge | Shares stay in your demat but are marked as pledged to the broker or clearing corporation |
+| Freeze | You can freeze your demat to stop debits |
+| Transmission on death | The nominee or legal heir gets the holding transferred after documentation (see [nomination and transmission](/blog/nomination-transmission-investments-india/)) |
+| Dematerialisation | Old physical certificates are converted through your DP and the company's registrar |
+
+## When settlement fails
+
+If a seller does not deliver, the clearing corporation runs an **auction** to buy the shares. If the auction also fails, the trade is closed out at a price set by exchange rules, and the defaulting seller pays penalties. The buyer is protected by the clearing corporation's guarantee and its settlement guarantee fund.
+
+## India and the world
+
+| Market | Standard cash equity settlement |
+| --- | --- |
+| India | T+1 since January 2023 (optional same-day T+0 for a limited set of stocks) |
+| United States | T+1 since May 2024 |
+| United Kingdom and EU | T+2, moving to T+1 in October 2027 |
+
+India was early among large markets to move to T+1, and its direct payout and block mechanism keep client securities in client accounts throughout.
+
+## Frequently asked questions
+
+**If my broker goes bust, are my shares safe?**
+Shares in your own demat account belong to you and are held at the depository, not on the broker's balance sheet. Unsettled funds and pledged securities can be more complex; claims go through the exchange's processes.
+
+**Why do I see the shares in my holdings only the next day?**
+Because cash equity settles on T+1. Your broker may show them as "T1 holdings" until the depository credit.
+
+**What is an ISIN?**
+A 12-character International Securities Identification Number that uniquely identifies a security. Different share classes and bonds of one company have different ISINs.
+
+**Can I sell shares the same day I buy them?**
+That is an intraday trade, settled in cash by netting. Selling shares bought the previous day before they are credited is a "BTST" trade, which carries short-delivery risk.
+
+## Checklist
+
+1. Check that your contract note and demat statement match each trade.
+2. Watch the depository's SMS and email alerts for every debit.
+3. Review pledges and revoke the ones you no longer need.
+4. Keep nominations updated on the demat account.
+
+## Sources
+
+- SEBI circulars on T+1 settlement, direct payout of securities to client demat accounts (effective 14 October 2024) and the block mechanism.
+- NSDL and CDSL investor pages on demat accounts, pledges and transmission.
+- NSE and NSE Clearing pages on clearing, settlement and auctions.
+- SEC page on T+1 in the United States for the comparison.
+- The netting table is an illustrative example.
+
+Last checked on 11 December 2026.

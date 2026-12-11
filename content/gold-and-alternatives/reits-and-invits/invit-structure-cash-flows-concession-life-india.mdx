@@ -1,0 +1,171 @@
+---
+title: "How InvITs work in India: trust structure, where the cash comes from and why concession life matters"
+description: "A closer look at Infrastructure Investment Trusts: sponsor, manager, trustee and project manager, what an InvIT may own, how SPV interest, dividends and loan repayments become distributions, the 90% rule, traffic and tariff risk, and why a finite toll concession means part of every payout is your capital coming back."
+slug: invit-structure-cash-flows-concession-life-india
+hub: invest
+category: gold-and-alternatives
+subcategory: reits-and-invits
+tags: [invits, infrastructure, distributions, concession, sebi, yield, toll-roads, transmission]
+type: supporting
+tldr: "An InvIT is a SEBI-regulated trust that owns infrastructure through special purpose vehicles (SPVs): toll roads, power transmission lines, pipelines, renewable plants and similar assets. A sponsor seeds it, an investment manager runs it, a trustee protects unit holders and a project manager operates the assets. Cash flows up from the SPVs as interest, dividends and loan repayments, and the trust must distribute at least 90% of net distributable cash flows. The risk is different from a REIT: traffic, tariff resets and counterparty payments instead of office rents. Many assets have a finite concession; when a toll road returns to the government after, say, 20 years, the asset is worth nothing to the trust, so part of each distribution must be treated as return of capital. In our example, a 9% distribution on a 15-year remaining concession is closer to a 4% return if nothing is reinvested."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/legal/regulations/
+  - https://www.nseindia.com/
+  - https://www.bseindia.com/
+  - https://www.incometaxindia.gov.in/
+  - https://www.reit.com/
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how InvITs are structured and how to read their cash flows. It does not name or recommend any trust. Distributions are not guaranteed and unit prices can fall. All numbers are the author's illustrative calculations. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Same trust skeleton as a REIT:** sponsor, investment manager, trustee, plus a project manager for the assets.
+- **Owns infrastructure through SPVs:** roads, transmission lines, gas pipelines, telecom towers, renewable plants and similar.
+- **90% distribution rule:** at least 90% of net distributable cash flows must be paid out, so the payout is structural, not a board's discretionary dividend.
+- **Different risks from REITs:** traffic volumes, tariff and toll resets, payment delays from state utilities, and refinancing.
+- **Concession life matters:** an asset that goes back to the government at the end of its concession must return your capital through the distributions themselves.
+
+For the REIT side and SM REITs, read [REITs, InvITs and SM REITs in India](/blog/reits-invits-sm-reits-india/).
+
+## Who does what
+
+| Role | Job |
+| --- | --- |
+| Sponsor | Sets up the trust and transfers assets into it; must hold a minimum stake for a lock-in period |
+| Investment manager | Makes investment and financing decisions |
+| Trustee | A SEBI-registered debenture trustee that oversees the manager for unit holders |
+| Project manager | Operates and maintains the assets |
+| Valuer | Independently values the assets, which sets the published NAV |
+
+## What an InvIT can own
+
+SEBI's InvIT Regulations require most of the trust's value to sit in completed, revenue-generating infrastructure, with limits on under-construction projects. Typical assets:
+
+| Asset type | How revenue is earned | Main risk |
+| --- | --- | --- |
+| Toll roads | Tolls per vehicle, revised by formula | Traffic, toll policy, concession end |
+| Annuity roads | Fixed payments from a government authority | Payment delays, counterparty |
+| Power transmission | Availability-based tariffs under long contracts | Regulatory tariff resets |
+| Gas pipelines and towers | Contracted capacity or rent | Customer concentration |
+| Renewable plants | Power purchase agreements | Generation, offtaker payments |
+
+## How cash reaches you
+
+```mermaid
+flowchart LR
+  A[Asset revenue: tolls, tariffs, rent] --> B[SPV pays operating costs and its own debt]
+  B --> C[SPV pays the trust interest, dividends and loan repayments]
+  C --> D[Trust pays its expenses and borrowing costs]
+  D --> E[At least 90% of net distributable cash flow to unit holders]
+```
+
+Because the SPVs pay the trust through loans as well as equity, a distribution usually mixes:
+
+- **interest** from SPV loans;
+- **dividends** from SPV equity;
+- **repayment of SPV loans** (return of capital);
+- sometimes other income.
+
+Each part is taxed differently in your hands. The Tax hub owns the computation; the REIT post has a summary table.
+
+## Why a distribution is not the same as a dividend yield
+
+A company's dividend comes from profits on assets that can be replaced and grow. A toll road under a concession agreement typically goes back to the government at the end of the term. On that date its value to the trust is nil. So the distribution has to do two jobs: pay you a return **and** return your capital.
+
+## Worked example: a 9% distribution on a shrinking asset
+
+**Author's calculation (illustrative).** You buy InvIT units for Rs 1,00,000. The trust holds one toll road with **15 years** left on its concession and pays a steady **9%** (Rs 9,000 a year). Assume no reinvestment, no new assets and no value at the end.
+
+- Total cash received over 15 years: `9,000 x 15 = Rs 1,35,000`.
+- Your money back at the end: Rs 0.
+- The internal rate of return that equates Rs 1,00,000 today with Rs 9,000 a year for 15 years is about **4.0% a year**.
+
+| Remaining concession | Steady 9% distribution: implied annual return if the asset ends at nil |
+| --- | --- |
+| 10 years | about -1.9% |
+| 15 years | about 4.0% |
+| 20 years | about 6.4% |
+| 30 years | about 8.1% |
+| Perpetual asset | 9.0% |
+
+*Author's calculation using the annuity formula. Real trusts acquire new assets, refinance and grow tolls, so outcomes differ. The point is to check remaining asset life before treating a distribution as income.*
+
+<Chart
+  type="line"
+  title="What a 9% InvIT distribution earns when the asset ends at nil"
+  xKey="years"
+  xLabel="Years of concession left"
+  yLabel="Implied annual return (%)"
+  data={[
+    { years: "10", ret: -1.9, headline: 9 },
+    { years: "15", ret: 4.0, headline: 9 },
+    { years: "20", ret: 6.4, headline: 9 },
+    { years: "25", ret: 7.5, headline: 9 },
+    { years: "30", ret: 8.1, headline: 9 }
+  ]}
+  series={[
+    { key: "ret", label: "Implied return (%)" },
+    { key: "headline", label: "Headline distribution (%)" }
+  ]}
+  note="Author's calculation: Rs 1,00,000 paid, Rs 9,000 a year received, nothing at the end."
+/>
+
+## How to read an InvIT
+
+1. **Remaining asset life.** Look for the weighted average remaining concession or contract life in the trust's presentations.
+2. **Distribution mix.** How much is interest, dividend and capital repayment?
+3. **Counterparties.** Who pays the trust: drivers (traffic risk), a national authority, or state utilities with a history of delays?
+4. **Leverage.** SEBI caps borrowings, with higher limits only for trusts that meet rating and track-record conditions. Higher debt means more refinancing risk when rates rise.
+5. **Price versus NAV.** Buying above NAV lowers your yield on price; buying below can mean the market doubts the valuation.
+6. **Acquisition pipeline.** A trust that keeps buying assets can extend its life, but each deal needs checking.
+
+## India and the world
+
+| Market | Comparable vehicle |
+| --- | --- |
+| India | SEBI-regulated public and private InvITs, listed on NSE and BSE |
+| United States | Master limited partnerships (MLPs) for pipelines; listed infrastructure funds |
+| Australia, Canada, Singapore | Listed infrastructure trusts and business trusts with similar pass-through structures |
+
+The global lesson is the same: a high yield on a depleting asset is partly your own capital coming back. Investors abroad often compare a trust's yield with its remaining asset life for this reason.
+
+## Frequently asked questions
+
+**Is an InvIT distribution guaranteed?**
+No. The 90% rule sets how much of net distributable cash flow must be paid out, not how much cash the assets will produce.
+
+**Why do InvIT prices fall when interest rates rise?**
+Their cash flows look like long bonds, so higher rates make existing distributions less attractive, and higher borrowing costs can reduce cash for unit holders.
+
+**What happens when a toll concession ends?**
+The road usually returns to the government. Unless the trust has bought other assets, the income from that road stops.
+
+**Are InvITs safer than shares?**
+They have different risks, not none. Traffic, tariffs, counterparties, leverage and concession life can all reduce payouts and prices.
+
+## Checklist
+
+1. Find the weighted remaining asset life.
+2. Split distributions into interest, dividend and capital repayment.
+3. Check counterparties and leverage.
+4. Compare price with NAV.
+5. Treat a part of every payout on a finite asset as capital returned.
+
+## Sources
+
+- SEBI (Infrastructure Investment Trusts) Regulations and related circulars on SEBI's regulations page.
+- NSE and BSE listing pages for traded InvIT units and disclosures.
+- Income Tax Department for the treatment of business trust distributions (summary only).
+- Nareit (reit.com) for global listed real asset context.
+- All return calculations and the chart are the author's illustrative calculations.
+
+Last checked on 11 December 2026.
