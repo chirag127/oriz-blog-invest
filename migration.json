@@ -3,10 +3,10 @@
   "generated": "2026-12-11",
   "scope": "Every old item that belongs to the tax hub, from oriz-site src/content/library, oriz-site content/blog and personal-finance-encyclopedia legacy. Old repos were read only; nothing was deleted.",
   "counts": {
-    "merged": 35,
+    "merged": 39,
     "pending": 0,
-    "migrated": 19,
-    "total": 54
+    "migrated": 22,
+    "total": 61
   },
   "items": [
     {
@@ -440,6 +440,62 @@
       "new_slug": "youtube-creator-income-tax-india",
       "status": "merged",
       "note": "Duplicate of the oriz-site twin; follows its status."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/international/international-dtaa-country-rate-reference.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/international-dtaa-country-rate-reference/",
+      "new_slug": "dtaa-treaty-rates-trc-form-41",
+      "status": "migrated",
+      "note": "Rewritten for tax year 2026-27: domestic vs treaty rates for individuals, TRC and Form 41 sequence, worked NRO example, capital gains caveat."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/international/international-nri-tax-residency-tds-dtaa.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/international-nri-tax-residency-tds-dtaa/",
+      "new_slug": "dtaa-treaty-rates-trc-form-41",
+      "status": "merged",
+      "note": "India-source scope, no rebate, no Form 121 and ITR map merged into the DTAA post; residency tests already in nri-residential-status-rnor-guide."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-fastds-2026-declaration.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-fastds-2026-declaration/",
+      "new_slug": "fast-ds-2026-foreign-asset-disclosure",
+      "status": "migrated",
+      "note": "Rewritten against the department FAST-DS FAQ: window, two categories, limits, costs, steps."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-fastds-valuation-guard-due-diligence.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-fastds-valuation-guard-due-diligence/",
+      "new_slug": "fast-ds-2026-foreign-asset-disclosure",
+      "status": "merged",
+      "note": "31 March 2026 valuation date, Rule 3 methods and the 20% tolerance merged as a section."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-black-money-act-exposure.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-black-money-act-exposure/",
+      "new_slug": "fast-ds-2026-foreign-asset-disclosure",
+      "status": "merged",
+      "note": "Cost of doing nothing under the Black Money Act merged as a section."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-fema-exchange-control-exposure.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-fema-exchange-control-exposure/",
+      "new_slug": "fast-ds-2026-foreign-asset-disclosure",
+      "status": "merged",
+      "note": "FEMA section 13 penalty and section 15 compounding merged as 'FEMA is a separate question'; unverified 2025 fee-cap claim dropped."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/international/international-gift-city-ifsc-tax-timing-deep-dive.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/international-gift-city-ifsc-tax-timing-deep-dive/",
+      "new_slug": "gift-city-ifsc-funds-tax",
+      "status": "migrated",
+      "note": "Rewritten: fund-level vs investor-level tax, TCS, Schedule FA, section 76 comparison; live scheme list dropped as it changes."
     }
   ]
 }
