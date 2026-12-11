@@ -4,7 +4,7 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 151,
+    "merged": 157,
     "migrated": 64,
     "other": 0
   },
@@ -1725,6 +1725,54 @@
       "status": "merged",
       "hub": "invest",
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the futures post: SPAN, exposure margin, MTM, peak-margin snapshots and NSE Clearing 0.5%/1%/5% shortfall penalties."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/real-estate/real-estate-reit-invit-dividend-timing-tax.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/real-estate-reit-invit-dividend-timing-tax/",
+      "new_slug": "reits-invits-sm-reits-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL is a guess, indexing not checked). Folded into the REIT post as 'The 12-month clock and the price you pay': 12-month LTCG clock for listed business trust units (CBDT FAQ), premium/discount-to-NAV yield table recomputed, reinvest-or-spend note. Detailed 115UA/194LBA tax computation left to the Tax hub (boundary rule)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/real-estate/real-estate-reit-invit.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/real-estate-reit-invit/",
+      "new_slug": "reits-invits-sm-reits-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (URL is a guess, indexing not checked). Folded into the REIT post: net property income worked example (Rs 1 crore flat, NPI 2.09%), leverage carry maths (Rs 80 lakh loan at 8.5%, about Rs 4.71 lakh a year negative carry), title, encumbrance, RERA and approvals checklist. Numbers recomputed; old unsourced repo-rate figure dropped."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/retirement-fire/retirement-fire-annuities.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/retirement-fire-annuities/",
+      "new_slug": "retirement-corpus-25x-30x-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (URL is a guess, indexing not checked). Corpus maths, 4% rule, buckets and annuities were already covered by retirement-corpus-25x-30x-india and annuities-vs-swp-retirement-income-india. Added a recomputed sequence-risk table (same three bad years early vs late: about 19.5 vs 43 years of corpus life)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/retirement-fire/retirement-nps-exit-annuity-tax-deep-dive.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/retirement-nps-exit-annuity-tax-deep-dive/",
+      "new_slug": "nps-tier-1-tier-2-exit-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (URL is a guess, indexing not checked). Folded into the NPS post: withdrawal limit (80%) vs tax exemption (60% of corpus, NPS Trust; the old article wrongly said 60% of contributions), worked split on Rs 2.08 crore, deferral up to 85 (PFRDA amended regulations), annuity-type table and quote-gap maths."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/drafts/armm-handbook/10-ch01-money-system.md",
+      "old_url_guess": null,
+      "new_slug": "zero-based-budgeting-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Handbook draft chapter (never published, so no old URL). Household cash flow statement, balance sheet worked example and behavioural-traps table folded into zero-based-budgeting-india. Money-creation and currency-note history left out as off-topic for an investing hub."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/drafts/armm-handbook/11-ch02-emergency-sinking.md",
+      "old_url_guess": null,
+      "new_slug": "emergency-fund-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Handbook draft chapter (never published, so no old URL). Emergency fund and sinking fund topics already covered by emergency-fund-india and sinking-funds-irregular-expenses. Added the RBI NSFI 2025-30 two-month liquid savings anchor (verified) and the separate-pots rule with a link to the sinking funds post."
     }
   ]
 }
