@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 0,
-    "merged": 74,
-    "migrated": 44,
+    "merged": 76,
+    "migrated": 47,
     "other": 0
   },
   "items": [
@@ -909,6 +909,46 @@
       "status": "merged",
       "hub": "invest",
       "note": "Writing prompt, not an article. Its reusable points (same code for backtest and paper trading, net-of-cost metrics, drawdown, secrets handling) merged into the algo rules post; broker, API and LLM vendor names dropped. Source file stays in oriz-site until the owner deletes it."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/first-salary-allocation-system.md",
+      "old_url_guess": null,
+      "new_slug": "first-salary-investing-order-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Rewritten as the investing-order post (gap before payday, reserve, first SIP, half-of-raise rule). Legacy file from the archived arac repo; no known public URL. The budget split and first credit card live in the Careers hub post first-salary-and-raise-system-india."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/lifestyle-inflation-50-percent-raise-rule.md",
+      "old_url_guess": null,
+      "new_slug": "raise-routing-step-up-sip-lifestyle-inflation",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Rewritten with recomputed numbers (10% assumed return). Legacy file from the archived arac repo; no known public URL."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/lifestyle-inflation-early-career.md",
+      "old_url_guess": null,
+      "new_slug": "raise-routing-step-up-sip-lifestyle-inflation",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Split rule, recurring-cost table and EMI ceiling folded into the raise-routing post. Legacy file; no known public URL."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/student-budget-hostel-pg-flat-costs.md",
+      "old_url_guess": null,
+      "new_slug": "student-investing-minor-to-major-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Budget essentials folded into the student investing post; the full cost sheet is the Careers hub post student-money-before-first-job-india. Legacy file; no known public URL."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/legacy/rupee-realism/articles/student-investing-500-sip-minor-accounts.md",
+      "old_url_guess": null,
+      "new_slug": "student-investing-minor-to-major-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Rewritten with SEBI 2023 minor-folio payment rules, the minor-to-major switch, section 99 clubbing under the Income-tax Act 2025, and recomputed SIP numbers. Legacy file; no known public URL."
     }
   ]
 }
