@@ -3,10 +3,10 @@
   "generated": "2026-12-11",
   "scope": "Every old item that belongs to the tax hub, from oriz-site src/content/library, oriz-site content/blog and personal-finance-encyclopedia legacy. Old repos were read only; nothing was deleted.",
   "counts": {
-    "merged": 41,
+    "merged": 42,
     "pending": 0,
-    "migrated": 26,
-    "total": 67
+    "migrated": 29,
+    "total": 71
   },
   "items": [
     {
@@ -544,6 +544,38 @@
       "new_slug": "esop-tax-india-listed-unlisted-startup",
       "status": "merged",
       "note": "FMV rules, startup deferral (48 months per department schedule; old 60-month claim dropped) and worked examples merged; numbers recomputed."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-senior-citizen-regime-decision.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-senior-citizen-regime-decision/",
+      "new_slug": "senior-citizen-tax-regime-india",
+      "status": "migrated",
+      "note": "Rewritten for tax year 2026-27: age bands, old-regime extras, worked retiree comparison, Form 121, advance tax exemption, 75-plus relief."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "sources/arthanomy/src/content/articles/interest-income-taxation-and-section-80tta.mdx",
+      "old_url_guess": null,
+      "new_slug": "interest-income-tax-fd-bonds-ncd",
+      "status": "migrated",
+      "note": "Rewritten: slab tax on interest, cumulative FD accrual, old 80TTA/80TTB limits, section 393(1) TDS thresholds."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "sources/arthanomy/src/content/articles/ncd-and-bond-interest-taxation.mdx",
+      "old_url_guess": null,
+      "new_slug": "interest-income-tax-fd-bonds-ncd",
+      "status": "merged",
+      "note": "Bond and NCD coupon TDS, listed 12-month LTCG, and section 76 (old 50AA) rule for unlisted debentures and market-linked debentures merged as sections."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-aif-pcc-115bb-deep-dive.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-aif-pcc-115bb-deep-dive/",
+      "new_slug": "aif-pms-tax-india",
+      "status": "migrated",
+      "note": "Rewritten: PMS vs AIF Cat I/II pass-through vs Cat III fund-level tax, 10% TDS, Schedule PTI, non-deductible fees; conflicting new form numbers noted rather than guessed."
     }
   ]
 }
