@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 146,
-    "migrated": 54,
+    "merged": 148,
+    "migrated": 59,
     "other": 0
   },
   "items": [
@@ -1605,6 +1605,62 @@
       "status": "merged",
       "hub": "invest",
       "note": "Book chapter \"Index, reading pathways, and maintenance guide\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/unregistered-collective-investment-schemes.mdx",
+      "old_url_guess": null,
+      "new_slug": "unregistered-collective-investment-schemes-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new investor-toolkit post: SEBI Act s.11AA test, Rs 100 crore deeming rule, wrappers, 3%-a-month payout model recomputed (cash runs out in month 66), complaint routes."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/wallet-custody-self-versus-custodial.mdx",
+      "old_url_guess": null,
+      "new_slug": "crypto-wallet-custody-self-vs-custodial-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new crypto/custody-and-security post (education only, sensitive). Adds MiCA Article 75 comparison and Indian inheritance gap."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/what-an-investment-return-actually-is.mdx",
+      "old_url_guess": null,
+      "new_slug": "what-investment-return-actually-means-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new planning post: four return lanes, compounding, volatility drag, window choice, SEBI TRI and CAGR ad rules, costs, tax and inflation. Numbers recomputed."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/what-drives-gold-prices.mdx",
+      "old_url_guess": null,
+      "new_slug": "what-drives-gold-prices-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new gold post: real rates, USD/INR, ETF flows, WGC central-bank purchases 2022-2025, customs duty raised to 15% from 13 May 2026 (Notification 15/2026-Customs)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/writing-an-investment-policy-statement.mdx",
+      "old_url_guess": null,
+      "new_slug": "investment-policy-statement-template-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new planning post with an eight-section household IPS template and a recomputed Rs 50 lakh rebalancing clause."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/xirr-for-multi-date-cash-flows.mdx",
+      "old_url_guess": null,
+      "new_slug": "xirr-twr-portfolio-return-rebalancing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Merged into the existing XIRR post: irregular multi-date ledger (10.47% Actual/365), ledger-mistake table, NPV for multi-root ledgers, nominal and gross caveat."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/yield-to-maturity-versus-current-yield.mdx",
+      "old_url_guess": null,
+      "new_slug": "bond-pricing-duration-credit-risk-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Merged into the existing bond pricing post: coupon vs current yield vs YTM, discount and premium ordering, reinvestment-rate table, yield to call and yield to worst."
     }
   ]
 }

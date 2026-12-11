@@ -1,0 +1,161 @@
+---
+title: "Crypto wallet custody in India: self-custody vs custodial exchanges, key loss and inheritance"
+description: "An education-only comparison of keeping crypto on an exchange versus holding your own private keys: counterparty risk vs operational risk, seed phrases and hardware wallets, what self-custody cannot protect against, defensive practices, estate access for Indian families and EU MiCA rules."
+slug: crypto-wallet-custody-self-vs-custodial-india
+hub: invest
+category: crypto
+subcategory: custody-and-security
+tags: [crypto, self-custody, custodial-wallet, private-keys, seed-phrase, hardware-wallet, inheritance, counterparty-risk]
+type: supporting
+tldr: "A crypto asset is controlled by whoever holds its private key. Leaving tokens on an exchange swaps key management for counterparty risk: you hold a claim on the company, with no deposit insurance or securities investor-protection fund in India. Self-custody removes the exchange but leaves you with permanent operational risk: a lost seed phrase, a compromised device or a wrong transfer cannot be reversed by any bank or regulator. Self-custody also turns inheritance into an operational problem, because a will alone cannot produce a missing key. Neither model removes market, protocol or phishing risk; choose a setup you can actually maintain and document for your family."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: true
+sources:
+  - https://fiuindia.gov.in/
+  - https://www.rbi.org.in/
+  - https://www.sebi.gov.in/
+  - https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-75-providing-custody-and
+  - https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng
+  - https://www.iosco.org/
+  - https://cybercrime.gov.in/
+---
+
+<Callout type="warning" title="Education only, high risk">
+This post explains custody models and defensive practices for crypto assets. It does not recommend any coin, exchange, wallet or custody method, and it is not legal, tax or investment advice. Nothing here explains how to bypass security or hide assets from any legal process. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- A crypto wallet does not store coins; it stores or derives the **private key** that moves tokens on a public ledger.
+- **Custodial holding (an exchange)** means the company controls the keys and you hold a claim against it.
+- **Self-custody** means you control the keys. No exchange failure can freeze your tokens, and no institution can recover them if you lose the key.
+- In India, neither model carries DICGC deposit insurance, a SEBI investor protection fund or an ombudsman that can reverse a transfer.
+- **Inheritance fails by default in self-custody:** a written will passes legal ownership, not the seed phrase needed to access the tokens.
+- Self-custody protects only against exchange failure; it does not protect against price crashes, smart-contract bugs or scams you sign yourself.
+
+This post builds on [crypto in India explained](/blog/crypto-basics-india-risks/) and pairs with [VDA tax and reporting](/blog/crypto-tax-reporting-summary-india/).
+
+## What a wallet actually holds
+
+A crypto asset lives as an entry on a blockchain, never inside a phone or a USB stick. A wallet is software or hardware that holds key material, shows balances and signs transfers.
+
+- **Private key:** the cryptographic secret that authorises a transfer. Possession of the key is control of the tokens.
+- **Seed phrase (recovery phrase):** a human-readable list of words that rebuilds the wallet's keys. It is not a password you can reset; anyone who reads it controls the balance.
+- **Hardware wallet:** a dedicated device that keeps key material offline and displays the transfer details on its own screen before signing. It cuts down malware risk on phones and laptops, but still needs a physical backup and user discipline.
+
+## Custodial vs self-custody side by side
+
+| Feature | Custodial (exchange or custodian) | Self-custody (software or hardware wallet) |
+| --- | --- | --- |
+| Who controls the private key | The platform | You |
+| What you legally hold | A contractual claim on the company | Direct control of the key |
+| Primary failure mode | Platform insolvency, hack or withdrawal freeze | Lost backup, device malware, signing error |
+| Blast radius | All customers share one balance sheet | Isolated to your own setup |
+| Recovery after error | Depends on platform rules and insolvency process | None; loss is permanent |
+| Inheritance | Platform's death-claim process for heirs | Impossible unless heirs have a safe way to reach the backup |
+| Indian investor safety net | FIU-IND AML registration only; no DICGC or SEBI IPF | None |
+
+Notice the real trade-off. You are not choosing between "safe" and "unsafe". You are choosing between **counterparty risk** (a company fails) and **operational risk** (you or your setup fails).
+
+```mermaid
+flowchart TB
+  H[Crypto holding] --> C[Custodial exchange]
+  H --> S[Self-custody wallet]
+  C --> C1[Risk: insolvency, freeze, platform hack]
+  C --> C2[Recovery: legal claim, often partial and slow]
+  S --> S1[Risk: lost seed phrase, malware, user error]
+  S --> S2[Recovery: none; permanent loss]
+```
+
+## Worked example: why the loss shapes differ
+
+**Author's calculation (fictional).** These numbers show the arithmetic of each failure mode and are not a record of any platform or wallet.
+
+| Scenario on a Rs 10,00,000 holding | Value left | What can still happen |
+| --- | --- | --- |
+| Self-custody seed phrase lost or destroyed | Rs 0 | Nothing; even if the token triples later, the loss stays 100% |
+| Custodial venue fails and returns a hypothetical 70% in distribution | Rs 7,00,000 | Partial, delayed and shared across creditors |
+| Token price falls 80% (either custody model) | Rs 2,00,000 | Needs a **400% gain** (`1 / (1 - 0.80) - 1`) just to break even |
+
+A 90% price fall needs a **900% gain** to recover. Custody risk stacks on top of market risk instead of replacing it.
+
+## Defensive practices
+
+These steps reduce single points of failure without exposing keys.
+
+1. **Keep seed phrases offline and private.** Write them on durable material stored physically. Never photograph them, save them in cloud notes, email them or type them into any website or "support" chat.
+2. **Verify every transfer on the signing device.** Check the destination address and amount on the hardware screen, not only on a browser window that malware can alter.
+3. **Test recovery once before holding large sums.** Confirm with a tiny test amount that your written backup actually restores the same address.
+4. **Remove single points of failure.** One paper copy in one cupboard, known only to one person, can be lost to fire, flood or illness.
+5. **Consider multi-signature for larger self-custodied balances.** Requiring two of three separate keys removes single-key loss or theft, at the cost of extra setup care.
+6. **Keep tax and acquisition records separate from keys.** List dates, rupee costs, wallet addresses and FIU-registered exchange statements for Schedule VDA reporting and for your executor, without putting the seed phrase in the same file.
+7. **Build a calm custody architecture.** Moving tokens in a panic during a market crash is when address and network mistakes happen.
+
+## The inheritance gap in Indian households
+
+With bank accounts, demat holdings and mutual funds, Indian law gives families a nomination and transmission process (see [nomination and transmission of investments in India](/blog/nomination-transmission-investments-india/)). Self-custodied crypto has no registrar and no nominee button.
+
+- A will can say who inherits the tokens, yet an executor without the recovery plan cannot move a single rupee of them.
+- Writing the seed phrase directly inside a will is also unsafe, because wills pass through witnesses, lawyers and probate courts.
+- A practical plan separates **discovery** (a family asset map noting that the holding exists and where instructions live) from **access** (how trusted heirs or executors assemble the recovery pieces only after death or incapacity), and checks that the person expected to run the steps can follow them.
+
+## What self-custody does not protect against
+
+- **Price drops.** A 70% crash hits a hardware wallet the same as an exchange account.
+- **Protocol or smart-contract failures.** If a token or DeFi contract has a bug or loses its peg, self-custody does not save its value.
+- **Authorised scams.** If a phishing site tricks you into signing a malicious approval, the transfer is valid and final.
+- **Legal tracing and attachment.** Public blockchains leave permanent trails; law enforcement can trace and attach assets under Indian law, including the Prevention of Money Laundering Act, 2002.
+- **Your own incapacity.** Without a documented plan, an accident or sudden death locks the holding permanently.
+
+## Splitting models is allowed
+
+You do not have to put everything in one bucket. Small or actively traded balances on an FIU-registered exchange carry simpler operations and tax statements, while long-term holdings in self-custody avoid exchange balance-sheet risk. Any split should match your actual ability to keep offline backups safely over years.
+
+## India and the world
+
+| Region | Custody rule snapshot |
+| --- | --- |
+| India | Exchanges must register with FIU-IND for anti-money-laundering compliance; no dedicated statutory crypto custody segregation or investor-protection rule |
+| European Union | Under MiCA (Regulation (EU) 2023/1114), Article 75 requires licensed crypto-asset service providers offering custody to segregate client crypto-assets from their own holdings both legally and on the ledger, shielding them from the provider's creditors in insolvency |
+| United States and UK | Custody rules are enforced through licensing, client-asset rules and strict retail promotion warnings, without removing blockchain finality in self-custody |
+
+Even where law mandates legal segregation for custodians, self-custody remains entirely the holder's responsibility everywhere.
+
+## Frequently asked questions
+
+**Is self-custody always safer than an exchange?**
+No. It removes exchange failure risk and replaces it with key-loss and operational risk. If you are likely to lose a backup or fall for a phishing signature, self-custody can lose 100% faster than a regulated venue.
+
+**Can a lost seed phrase ever be recovered?**
+No. There is no password reset, customer support desk or regulator that can rebuild a lost private key.
+
+**Does keeping crypto on an FIU-registered Indian exchange protect my balance if the exchange fails?**
+No. FIU-IND registration is an anti-money-laundering obligation, not deposit insurance or a capital-adequacy guarantee.
+
+**How should I document self-custodied crypto for my family?**
+Note the existence of the holding and acquisition records in your family asset map, and store recovery instructions so heirs can access the backup after death without exposing the seed phrase while you are alive.
+
+## Checklist
+
+1. Decide honestly whether exchange counterparty risk or personal key-loss risk is harder for you to manage.
+2. Never photograph, cloud-sync or share a seed phrase with anyone.
+3. Verify addresses on the signing device and send a tiny test transfer first.
+4. Keep full rupee acquisition records for Schedule VDA and estate files.
+5. Put a tested inheritance plan in place before holding meaningful value in self-custody.
+
+Related: [Crypto in India explained](/blog/crypto-basics-india-risks/), [Nomination and transmission of investments in India](/blog/nomination-transmission-investments-india/) and [Investment scams and red flags in India](/blog/investment-scams-red-flags-india/).
+
+## Sources
+
+- Financial Intelligence Unit - India (fiuindia.gov.in) for VDA service provider AML registration.
+- Reserve Bank of India (rbi.org.in) and SEBI (sebi.gov.in) for the boundary of regulated Indian deposit and securities investor protection.
+- Regulation (EU) 2023/1114 (MiCA), Article 75, and ESMA interactive single rulebook on custody and client-asset segregation.
+- IOSCO policy framework on retail investor protection in crypto-asset markets.
+- National cybercrime reporting portal (cybercrime.gov.in).
+- All rupee loss and drawdown recovery examples are the author's calculations on fictional inputs.
+
+Last checked on 11 December 2026.

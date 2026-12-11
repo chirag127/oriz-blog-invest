@@ -1,0 +1,196 @@
+---
+title: "Unregistered collective investment schemes in India: the SEBI test, the usual wrappers and how to check before you pay"
+description: "How plantation, plot, timeshare, cattle and 'task income' schemes collect public money as collective investment schemes without SEBI registration, the four-part test in section 11AA of the SEBI Act, the Rs 100 crore deeming rule, the arithmetic of a promised monthly payout, and where to complain."
+slug: unregistered-collective-investment-schemes-india
+hub: invest
+category: investor-toolkit
+subcategory: complaints-and-investor-protection
+tags: [collective-investment-schemes, cis, ponzi, sebi, buds-act, chit-funds, investor-protection, complaints]
+type: supporting
+tldr: "A collective investment scheme pools money from many people, is managed by a promoter, and promises them a return while they play no part in running it. Under section 11AA of the SEBI Act such a scheme needs SEBI registration, and any unregistered pool of Rs 100 crore or more is deemed to be one unless another law already covers it. Plots, plantations, timeshares and 'task income' apps are wrappers around the same structure. A fixed 3% a month payout funded by Rs 1 crore of new money a month runs out of cash in month 66 in our example, even with no theft at all. Check the exact legal name on SEBI's registers and alerts, pay only into accounts of a regulated entity, and if you have paid, report to 1930, the state Economic Offences Wing and SEBI SCORES."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: true
+sources:
+  - https://investor.sebi.gov.in/pdf/acts.pdf
+  - https://www.sebi.gov.in/sebi_data/faqfiles/oct-2024/1729231283214.pdf
+  - https://www.indiacode.nic.in/handle/123456789/17487
+  - https://sachet.rbi.org.in/
+  - https://scores.sebi.gov.in/
+  - https://cybercrime.gov.in/
+  - https://www.fca.org.uk/scamsmart
+  - https://www.investor.gov/
+---
+
+<Callout type="warning" title="General information, not legal advice">
+This post explains how unregistered pooled schemes are built so that you can recognise one. It does not name or accuse any company or person, and whether a particular arrangement is a collective investment scheme is a question for SEBI and the courts. If you have already paid, call the cybercrime helpline 1930 first. The author, Chirag Singhal, is not a lawyer or a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- Pooling money is legal when a law governs it: mutual funds, insurers, banks, registered chit funds and companies all pool money.
+- A **collective investment scheme (CIS)** under section 11AA of the SEBI Act needs **SEBI registration** before it collects a rupee.
+- **Rs 100 crore rule:** any unregistered pooling of Rs 100 crore or more is deemed a CIS, unless it falls in an excluded category such as chit business or insurance.
+- **The wrapper changes, the shape does not:** plots, plantations, timeshares, goats or cattle, "task income" apps and franchise profit shares.
+- **A fixed monthly payout is a growing debt.** In our example a 3% a month promise drains a scheme fed by Rs 1 crore a month by month 66.
+- **Check the exact legal name** on SEBI's lists and alerts, and pay only into a regulated entity's own account.
+
+This post goes deeper into one pattern from [investment scams and red flags in India](/blog/investment-scams-red-flags-india/).
+
+## The four-part test in section 11AA
+
+Section 11AA of the SEBI Act, 1992 treats a scheme or arrangement as a CIS when all four of these are true:
+
+1. **Pooled contributions.** Money from investors is pooled and used for the scheme.
+2. **Expectation of a return.** People contribute to get profit, income, produce or property.
+3. **Managed for them.** The property or investment is managed on behalf of the investors.
+4. **No day-to-day control.** The investors do not run the operation themselves.
+
+Two more parts of the same section matter in practice:
+
+- **Section 11AA(2A):** an unregistered pooling of funds with a corpus of **Rs 100 crore or more** is deemed a CIS, unless sub-section (3) excludes it.
+- **Section 11AA(3) exclusions:** co-operative society schemes, NBFC deposits, insurance contracts, EPF-law schemes, company deposits under the Companies Act, Nidhi deposits, chit business and mutual fund subscriptions. Each of these sits under its own law and regulator.
+
+SEBI's CIS FAQs repeat the same tests and point to the SEBI (Collective Investment Schemes) Regulations, 1999 for registration. Very few entities hold that registration, so a pitch that says "approved" without a SEBI CIS registration number should stop you.
+
+## Where the line falls
+
+| Arrangement | Why it is or is not a CIS | Who regulates it |
+| --- | --- | --- |
+| Mutual fund | A CIS-like pool, but excluded because SEBI regulates it under the mutual fund rules | SEBI |
+| Registered chit fund | Excluded chit business; members bid for a rotating pot | State Registrar of Chits under the Chit Funds Act, 1982 |
+| Bank or NBFC deposit | Excluded deposit; a contractual debt | RBI |
+| Insurance policy | Excluded insurance contract | IRDAI |
+| Small partnership where every partner runs the business | Partners control the business, so test 4 fails | Partnership or LLP law |
+| Plot, plantation or timeshare "with assured returns" | Pooled, managed by the promoter, return promised, buyers passive | Needs SEBI CIS registration; usually has none |
+
+The label is not the test. A scheme that calls itself a "chit", "committee" or "society" but is not registered under that law gets none of that law's protection.
+
+## The wrappers
+
+Each wrapper gives you something to picture so that you stop asking who controls the money.
+
+| Wrapper | The pitch | What you usually hold |
+| --- | --- | --- |
+| Agricultural plots | "Own land, we develop it and buy back at double" | A booking receipt, not registered title |
+| Plantations and agro-forestry | "Teak or sandalwood harvest in 10 years" | A service agreement; the harvest comes after the money has gone |
+| Livestock and dairy | "Buy a goat or cow, we rear it and pay you monthly" | A contract with the promoter |
+| Timeshare or resort weeks | "Rental income from your holiday unit" | A membership, not a property |
+| "Task income" and e-commerce slots | "Buy a vendor slot, earn daily commission for clicks" | An app balance |
+| Franchise or profit share | "Share of profits, we run everything" | A promise to pay |
+
+Two features repeat across all of them. The return is fixed, even though it is described as business income. And the exit is controlled and priced by the promoter.
+
+## How the money moves
+
+```mermaid
+flowchart LR
+  A[New contributors pay in] --> B[Accounts controlled by the promoter]
+  B --> C[Payouts to earlier contributors]
+  B --> D[Agent commissions]
+  B --> E[Promoter and associates]
+  B --> F[Little or no real asset]
+  C --> G[Testimonials and referrals]
+  G --> A
+```
+
+When the business does not earn the promised return, the only source of payouts is newer money. That is the structure of a Ponzi scheme. It can look healthy for years because the person showing you the numbers also makes them.
+
+## Worked example: what a fixed 3% a month really needs
+
+**Author's calculation (fictional).** A scheme promises **3% a month** on the money you put in, paid monthly. New contributions arrive at a steady **Rs 1 crore a month**, the scheme invests in nothing that earns money, and nobody withdraws principal yet.
+
+- 3% a month compounds to about **42.6% a year** (`1.03^12 - 1`). No regulated product offers that.
+- The monthly payout is 3% of the money raised so far. It equals the Rs 1 crore inflow when the base reaches about **Rs 33.3 crore** (`1 / 0.03`), in month 34.
+- After that, each month pays out more than it takes in. The cash saved in the early months runs out in **month 66**, when the base is Rs 66 crore.
+- Any principal withdrawals bring the collapse forward, which is why these schemes usually fail in the first month when redemptions exceed new money.
+
+So even an honest operator who stole nothing could not pay. In reality commissions and diversion of money shorten the life further. This is arithmetic, not a forecast of any real scheme.
+
+## Five questions before you contribute
+
+1. **Is there a SEBI CIS registration for this exact scheme?** Not for a sister company or a different activity.
+2. **Whose account receives the money?** A regulated entity's own account, or a person or an associate? The second answer ends the discussion.
+3. **What document do you get?** Units, registered title or a share certificate, or only a booking form and a service agreement?
+4. **Where does the return come from?** If the answer is vague, it comes from new members.
+5. **What is your exit?** Who sets the exit price, and what would you own if the promoter stopped answering calls?
+
+## How to check in ten minutes
+
+| Check | Where |
+| --- | --- |
+| Registered CIS and other SEBI intermediaries | sebi.gov.in, "Recognised intermediaries" lists, searched by the exact legal name on your agreement |
+| SEBI orders against the entity, its directors and promoters | sebi.gov.in, "Enforcement" orders |
+| Suspicious deposit-taking schemes | RBI's Sachet portal, sachet.rbi.org.in |
+| Company status and directors | MCA company master data |
+| Payment handle of a SEBI-registered intermediary | SEBI Check and @valid UPI handles (see the scams post) |
+
+An entity registered for one activity is not thereby allowed to run a pooled scheme. Registration is permission for a defined activity only.
+
+## Laws that apply
+
+| Law | What it does |
+| --- | --- |
+| SEBI Act, 1992, sections 11AA and 12(1B) | Defines a CIS and bars running one without registration |
+| SEBI (Collective Investment Schemes) Regulations, 1999 | Registration, disclosure and winding-up rules |
+| Banning of Unregulated Deposit Schemes Act, 2019 | Bans deposit schemes outside any regulating law; a state Competent Authority can attach assets |
+| Prize Chits and Money Circulation Schemes (Banning) Act, 1978 | Bans money circulation and chain schemes |
+| Chit Funds Act, 1982 | Governs genuine chit funds |
+| Bharatiya Nyaya Sanhita, 2023 | Cheating and criminal breach of trust, in force since 1 July 2024 |
+
+## If you have already paid
+
+1. **Act within hours.** Call **1930** or report on **cybercrime.gov.in**, and tell your bank. Fast reports can freeze money in transit.
+2. **Keep the paper trail:** agreements, receipts, bank and UPI statements showing the receiving account, agent names and phone numbers, and full chat history.
+3. **File with the state Economic Offences Wing** or the local police. BUDS Act and money circulation complaints usually go there.
+4. **Complain to SEBI** on **SCORES** about an unregistered CIS, especially if the entity appears in a SEBI alert.
+5. **Expect partial recovery at best.** Winding-up and attachment can only distribute what is traced, and unsecured contributors often rank behind others.
+6. **Ignore "recovery agents"** who ask for a fee. They are often part of the same fraud.
+
+## India and the world
+
+| Country | How the same structure is caught |
+| --- | --- |
+| India | SEBI Act section 11AA four-part test, Rs 100 crore deeming rule, BUDS Act for deposits |
+| United States | The "investment contract" test from the 1946 Howey case, which began with citrus grove sales; such offers are securities and need SEC registration or an exemption |
+| United Kingdom | Operating an unauthorised collective investment scheme is a criminal offence under the Financial Services and Markets Act 2000; the FCA runs ScamSmart and a warning list |
+
+The common idea is the same everywhere: if you hand money to someone else's managed pool in the hope of profit, the law treats it as an investment product, whatever it is called.
+
+## Frequently asked questions
+
+**Is pooling money from many people illegal in India?**
+No. Mutual funds, insurers, banks and registered chit funds pool money legally. Running a collective investment scheme without SEBI registration is what is illegal.
+
+**How is a registered chit fund different from a "committee"?**
+A registered chit is governed by the Chit Funds Act, 1982: members pay in, one member takes the pot each period, and the foreman must give security. An informal "committee" that promises fixed returns has none of these protections.
+
+**If I can visit the land, is my money safe?**
+No. Seeing land is not owning it. Check whether you hold registered title in your name or only a booking form, and whether the land is mortgaged.
+
+**Does SEBI registration make a scheme safe?**
+No. Registration brings disclosure, records and a supervisor, so someone is accountable. A registered product can still lose money, but an unregistered one leaves you with only a promise.
+
+## Checklist
+
+1. Never invest in a fixed high monthly payout from a "business".
+2. Match the exact legal name on the agreement against SEBI's lists and orders.
+3. Pay only into a regulated entity's own account.
+4. Ask what document proves your ownership.
+5. If you paid, report within hours and keep every record.
+
+Related: [Investment scams and red flags in India](/blog/investment-scams-red-flags-india/), [Alternative investments that promise 12% to 20%](/blog/alternative-investments-high-return-claims-india/) and [P2P lending after the RBI rules](/blog/p2p-lending-india-rbi-rules/).
+
+## Sources
+
+- Securities and Exchange Board of India Act, 1992, sections 11AA and 12(1B) (SEBI investor website copy).
+- SEBI FAQs on Collective Investment Schemes after the May 2022 amendments to the CIS Regulations, 1999.
+- Banning of Unregulated Deposit Schemes Act, 2019 (India Code).
+- RBI Sachet portal, SEBI SCORES and the national cybercrime portal.
+- FCA ScamSmart and the US SEC investor.gov fraud pages for the comparison.
+- The payout model is the author's calculation on fictional inputs.
+
+Last checked on 11 December 2026.

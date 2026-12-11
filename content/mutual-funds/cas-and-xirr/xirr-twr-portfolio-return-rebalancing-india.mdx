@@ -34,7 +34,7 @@ This post explains portfolio return maths, rebalancing mechanics and loan schedu
 - **Rebalance with new cash first** to restore your target asset mix while minimising capital gains tax and exit loads.
 - **Check loan fees against net disbursement:** a processing fee deducted up front raises your true borrowing rate well above the quoted rate.
 
-This post pairs with the [mutual funds guide](/blog/mutual-funds-india-guide/) and [SIP timing: the myth and the maths](/blog/sip-timing-myth-and-math/).
+This post pairs with the [mutual funds guide](/blog/mutual-funds-india-guide/), [what an investment return actually is](/blog/what-investment-return-actually-means-india/) and [SIP timing: the myth and the maths](/blog/sip-timing-myth-and-math/).
 
 ## Time-weighted vs money-weighted returns
 
@@ -64,12 +64,41 @@ Standard spreadsheet XIRR (such as Excel's `XIRR`) discounts each dated cash flo
 
 > `sum of C_j / (1 + r)^((d_j - d_0) / 365) = 0`
 
-Three traps catch investors who trust a spreadsheet XIRR blindly:
+Because the exponents are uneven fractions, the equation has no closed-form algebra solution — software solves it iteratively from a starting guess. With a single contribution and a closing value, XIRR reduces to CAGR; with irregular SIPs, top-ups and withdrawals, it is the money-weighted rate that reconciles your entire ledger.
 
-1. **Annualising short periods magnifies noise.** A +4% gain over 20 days annualises to over +100% XIRR. Never compare a three-month XIRR against a ten-year index return.
-2. **Multiple valid roots.** When cash flows change sign more than once (outflow, then big inflow, then outflow), the equation can have more than one valid rate.
-   - **Worked example (fictional):** `-Rs 1,00,000` on 1 Jan 2021, `+Rs 2,30,000` on 1 Jan 2022, and `-Rs 1,32,000` on 1 Jan 2023 (365 days apart). Writing `x = 1 + r`, the equation factors cleanly as `100,000(x - 1.1)(x - 1.2) = 0`. Both **10% and 20%** solve the equation with zero error! A spreadsheet returns whichever root its 10% starting guess hits first.
-3. **Missing or duplicated entries.** A single unrecorded dividend payout or duplicated SIP line in your Consolidated Account Statement (CAS) can swing XIRR by several percentage points. Reconcile units and rupee totals first.
+### Worked example: an irregular multi-date ledger
+
+**Author's calculation (fictional).** Outflows (investments) are negative; withdrawals and the final closing value are positive.
+
+| Elapsed day | Cash flow (Rs) | Meaning |
+| --- | --- | --- |
+| Day 0 | -1,00,000 | Initial investment |
+| Day 180 | -50,000 | Top-up |
+| Day 365 | +30,000 | Partial withdrawal |
+| Day 730 | -25,000 | Additional investment |
+| Day 1095 | +1,90,000 | Closing portfolio value |
+
+Total outflows are **Rs 1,75,000** and total inflows plus closing value are **Rs 2,20,000** (a **Rs 45,000** rupee gain). Testing the equation directly gives an NPV of +Rs 1,657 at 10% and -Rs 1,829 at 11%, so the exact root settles at **10.47% a year** on Actual/365 (or **10.48%** on a 365.25 day-count — a tiny units gap, not a performance difference).
+
+### How small ledger mistakes corrupt XIRR
+
+Running the exact same sheet with common spreadsheet errors shows why most XIRR disagreements come from the ledger, not the maths:
+
+| Ledger mistake | What XIRR becomes | Why |
+| --- | --- | --- |
+| Clean ledger (Actual/365) | **10.47%** | Baseline |
+| Closing value dated 30 days late (Day 1125) | **10.15%** | Extra month gets discounted away |
+| Rs 30,000 withdrawal omitted | **3.24%** | Missing inflow erases two-thirds of the gain |
+| Reinvested dividend also logged as cash inflow | Overstated | Same rupee counted twice (inflow + closing NAV) |
+| Dates stored as plain text or signs reversed | Error or nonsense | Solver cannot parse dates or zero same-signed flows |
+
+Four traps catch investors who trust a spreadsheet XIRR blindly:
+
+1. **Annualising short periods magnifies noise.** A +4% gain over 60 days annualises to **26.95%** XIRR, and +4% over 20 days annualises past +100%. Never compare a sub-year XIRR against a ten-year index return.
+2. **Multiple valid roots.** When cash flows change sign more than once (outflow, then big inflow, then outflow), the equation can have up to as many positive roots as sign changes.
+   - **Worked example (fictional):** `-Rs 1,00,000` on 1 Jan 2021, `+Rs 2,30,000` on 1 Jan 2022, and `-Rs 1,32,000` on 1 Jan 2023 (365 days apart). Writing `x = 1 + r`, the equation factors cleanly as `100,000(x - 1.1)(x - 1.2) = 0`. Both **10% and 20%** solve the equation with zero error. A spreadsheet returns whichever root its starting guess hits first — in multi-sign-change ledgers, compute **net present value (NPV) in rupees** at a stated discount rate instead, which is always single-valued.
+3. **Missing or duplicated entries.** A single unrecorded dividend payout, in-kind switch or duplicated SIP line in your Consolidated Account Statement (CAS) can swing XIRR by several percentage points. Reconcile units and rupee totals first.
+4. **Nominal and gross by default.** Spreadsheet XIRR ignores inflation and taxes unless you enter realised tax payments as dated outflows and deflate every flow to a common price level. It also says nothing about volatility or drawdown risk.
 
 <ToolLink app="documents" tool="pdf-text" />
 

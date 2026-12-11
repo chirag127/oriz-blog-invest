@@ -34,7 +34,24 @@ This post explains bond pricing maths, credit-risk checks and SEBI debt-fund dis
 - **Underwrite corporate bonds on cash flow, not just ratings:** check whether operating cash covers both interest and maturing principal, and keep any single issuer small.
 - **In debt funds, read SEBI's PRC matrix** (A-I through C-III) to see the maximum interest-rate and credit risk the fund can legally take.
 
-This post is the technical companion to [bonds and G-Secs through RBI Retail Direct](/blog/bonds-gsecs-rbi-retail-direct-india/).
+This post is the technical companion to [bonds and G-Secs through RBI Retail Direct](/blog/bonds-gsecs-rbi-retail-direct-india/) and pairs with [what an investment return actually is](/blog/what-investment-return-actually-means-india/).
+
+## Coupon, current yield and yield to maturity: three different questions
+
+Every bond screen prints three numbers that all get called "the yield", yet they answer three distinct questions:
+
+| Measure | Basis | What it answers | What it leaves out |
+| --- | --- | --- | --- |
+| **Coupon rate** | Contractual rate on face value | Cash interest promised each period | Purchase price and remaining life |
+| **Current yield** | Annual coupon divided by price paid | First-year cash income on your outlay | Pull-to-par capital gain or loss, and reinvestment |
+| **Yield to maturity (YTM)** | Single discount rate equating all future coupons and principal to today's price | Compound annual return *if* held to maturity with no default and every coupon reinvested at that exact YTM | Default, early exit, call options and lower future reinvestment rates |
+
+Price decides the ordering of the three numbers:
+
+- **Bought at a discount** (below face value): `YTM > current yield > coupon`, because pulling back up to face value at maturity adds a capital gain.
+- **Bought at a premium** (above face value): `coupon > current yield > YTM`, because pulling down to face value at maturity subtracts a capital loss.
+
+For example, the 3-year 8% Rs 1,00,000 bond below priced at a **6.0% yield** costs **Rs 1,05,346.02**. Its coupon is 8.00%, its current yield is **7.59%**, and its YTM is only **6.00%** — an investor anchoring on the 8% coupon overstates the bargain by two percentage points a year.
 
 ## Clean price, accrued interest and the settlement bill
 
@@ -62,6 +79,23 @@ Accrued interest is a settlement adjustment, not extra profit. Always verify the
 | 11.0% | Rs 92,668.86 | 8.63% | -2.48% |
 
 Notice why prices fall when yields rise: if new bonds offer 10%, an old 8% bond must sell below face value so its total return matches 10%. At a 10% yield, current yield (8.42%) understates the 10% YTM because it ignores the Rs 4,973.70 gain when the bond redeems at Rs 1,00,000.
+
+### The reinvestment assumption inside YTM
+
+A bond's coupon and principal repayment are contractual, but the rate at which you will reinvest future coupons is unknown. That single assumption moves **YTM out of the contractual lane and into the model-estimated lane**. Take the same bond bought at **Rs 95,026.30** (quoted YTM **10.00%**) and held all three years with zero default:
+
+| What happens to the Rs 8,000 coupons | Ending cash at Year 3 | Realised annualised return |
+| --- | --- | --- |
+| Reinvested at **6.0%** (rates fell) | Rs 1,25,469 | **9.71%** |
+| Reinvested at **10.0%** (equals quoted YTM) | Rs 1,26,480 | **10.00%** |
+| Reinvested at **14.0%** (rates rose) | Rs 1,27,517 | **10.30%** |
+| Spent rather than reinvested (0% reinvestment) | Rs 1,24,000 | **9.28%** |
+
+Longer-dated, higher-coupon bonds carry far wider reinvestment gaps. When comparing two Indian corporate bond quotes, always confirm **five qualifiers** beside the YTM: the compounding convention (annual vs semi-annual), clean vs dirty price basis, settlement date, issuer credit spread over a matching G-Sec, and post-tax treatment.
+
+### Yield to call and yield to worst on callable bonds
+
+If an issuer can redeem a bond early, quoting YTM overstates what you earn when rates fall. **Author's calculation (fictional):** a 5-year 9% bond (face value Rs 1,00,000) bought at **Rs 1,04,000** quotes **8.00% YTM** to year 5. If the issuer can call it at par (Rs 1,00,000) after year 2, the **yield to call is only 6.79%**. On callable or perpetual bonds, use **yield to worst** (the lowest yield across maturity and call dates) as your benchmark.
 
 ### Duration and convexity on the same bond (at 10% yield)
 
