@@ -3,6 +3,14 @@
 India-first investing and personal finance blog hub served under `oriz.in/blog/invest/`.
 Read `okf/index.md` first for content rules, frontmatter contract, migration status and site commands.
 
+## Where this repo lives
+
+- Repo `chirag127/oriz-blog-invest`, a Git submodule at `hubs/oriz-blog-invest/` in the blog umbrella
+  `chirag127/oriz-guides`. The umbrella is itself mounted at `guides/` in the top umbrella `chirag127/oriz`.
+- Shared blog work (the `/blog/` index, `/blog/rss.xml`, redirects, cross-hub checks, taxonomy and blog rules)
+  lives in `oriz-guides`, not here. Commit and push here first, then bump the pointer in `oriz-guides`.
+- The build is self-contained: no paths outside this folder. Kit packages come from `vendor/` tarballs.
+
 ## Stack
 
 - Next.js 16.5.1 App Router with `output: 'export'`, `basePath: '/blog/invest'`, `trailingSlash: true`.
