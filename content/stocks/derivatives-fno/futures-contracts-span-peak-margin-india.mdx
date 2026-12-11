@@ -110,6 +110,26 @@ Notice two brutal realities in this table:
 1. A **12.5% index drop** is an ordinary market correction—yet at 8x leverage it wipes out **100%** of the posted capital. See [drawdowns and recovery asymmetry](/blog/drawdowns-recovery-asymmetry-india/).
 2. In a gap-down opening (for instance after an overnight global shock), the broker may liquidate the position below 17,500, leaving a debit balance that remains legally recoverable from the client.
 
+## Daily mark-to-market: same endpoint, two paths
+
+Every trading day after market close, the exchange fixes a settlement price (by its published method, which can differ from the last tick) and revalues every open futures contract against the previous settlement price: `(today's settlement price - yesterday's settlement price) x lot size`. Gains are credited and losses are debited in cash on the next working day.
+
+Because the daily terms telescope, **their sum equals the final payoff**. Mark-to-market changes when money moves, not how much moves in total. That timing is what forces positions out: a trade must survive its worst day, not just its last day.
+
+**Author's calculation (fictional).** One lot of 75 bought at 24,000 (notional Rs 18 lakh), funded with Rs 2,70,000 (15%). Both paths end at 24,500 (+Rs 37,500 total):
+
+| Day | Path A price | Path A balance | Path B price | Path B balance |
+| --- | --- | --- | --- | --- |
+| 1 | 24,100 | Rs 2,77,500 (+7,500) | 23,000 | Rs 1,95,000 (-75,000) |
+| 2 | 23,850 | Rs 2,58,750 (-18,750) | 23,200 | Rs 2,10,000 (+15,000) |
+| 3 | 23,600 | Rs 2,40,000 (-18,750) | 23,800 | Rs 2,55,000 (+45,000) |
+| 4 | 24,400 | Rs 3,00,000 (+60,000) | 24,300 | Rs 2,92,500 (+37,500) |
+| 5, expiry | 24,500 | Rs 3,07,500 (+7,500) | 24,500 | Rs 3,07,500 (+15,000) |
+
+On day one of Path B, a 4.2% drop consumes **27.8%** of the deposit. If the margin requirement sits above Rs 1,95,000 and no top-up arrives, the broker squares off the position and locks in the Rs 75,000 loss before the recovery happens. Withdrawing daily credits on good days carries the same trap: an account kept near the minimum hits a shortfall sooner on the next adverse swing.
+
+Options are marked differently: the **option buyer** pays the full premium up front (SEBI requires exchanges to collect it in full) and faces no daily MTM calls on it, whereas the **option writer** posts margin and faces daily revaluation on the short position. See [options payoffs, moneyness and time value](/blog/options-payoffs-moneyness-time-value-india/).
+
 ## What SEBI's 2024–2026 derivative measures changed
 
 - **Minimum Rs 15 lakh index contract size** at introduction (effective 20 November 2024), reducing micro-sized retail speculation.

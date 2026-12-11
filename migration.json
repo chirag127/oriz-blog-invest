@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 160,
-    "migrated": 70,
+    "merged": 164,
+    "migrated": 71,
     "other": 0
   },
   "items": [
@@ -1845,6 +1845,46 @@
       "status": "migrated",
       "hub": "invest",
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new reits-and-invits post: roles, assets, SPV cash flow, 90% rule, concession-life IRR recomputed (9% payout on 15 years left = about 4.0% a year)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/mark-to-market-and-daily-settlement.mdx",
+      "old_url_guess": null,
+      "new_slug": "futures-contracts-span-peak-margin-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Merged into the existing futures margin post (another chunk had already migrated futures first principles there): daily MTM formula, telescoping sum, two-path worked example recomputed (lot 75, entry 24,000, Rs 2.7 lakh deposit, day-one loss 27.8%), option buyer vs writer treatment."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/options-calls-and-puts-payoffs.mdx",
+      "old_url_guess": null,
+      "new_slug": "options-payoffs-moneyness-time-value-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new derivatives-fno post with recomputed call and put payoff tables and break-evens; combined with the moneyness article."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/moneyness-intrinsic-and-time-value.mdx",
+      "old_url_guess": null,
+      "new_slug": "options-payoffs-moneyness-time-value-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Moneyness, intrinsic value, time value and theta folded into the options payoffs post (one topic, no duplicate)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/order-types-and-execution-on-indian-exchanges.mdx",
+      "old_url_guess": null,
+      "new_slug": "stock-market-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Order book, price-time priority, thin-book market order example (avg Rs 507.67) and stop-loss gap example added to the pillar's order types section, which already covered order types, price bands and circuit breakers."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/primary-market-ipo-process-and-asba.mdx",
+      "old_url_guess": null,
+      "new_slug": "stock-market-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Book building, ASBA blocking, Rs 5 lakh UPI limit, ICDR 35/15/50 category split, NII one-third/two-thirds split and retail lottery odds example added to the pillar's IPO section."
     }
   ]
 }

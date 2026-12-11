@@ -24,6 +24,9 @@ sources:
   - https://scores.sebi.gov.in/
   - https://smartodr.in/
   - https://www.sebi.gov.in/sebi_data/attachdocs/oct-2025/1759322811695.pdf
+  - https://www.sebi.gov.in/sebi_data/faqfiles/may-2025/1747290561386.pdf
+  - https://investor.sebi.gov.in/book_building.html
+  - https://www.nseindia.com/static/products-services/equity-market-pre-open
   - https://www.incometaxindia.gov.in/
   - https://www.sec.gov/
   - https://www.fca.org.uk/
@@ -118,6 +121,12 @@ When you sell, the depository blocks or debits the shares through an electronic 
 ### Order types, market hours and surveillance safeguards
 
 Indian equity cash markets run a pre-open session from 9:00 AM to 9:15 AM (to discover opening prices without wild gaps), continuous trading from 9:15 AM to 3:30 PM IST on weekdays except exchange holidays, and a short closing session.
+
+Orders wait in an **order book** and match by **price-time priority**: the best price first, and at the same price, the earliest order first. An order is an instruction with separate parts: a price condition (market, limit, stop-loss), a validity (day or immediate-or-cancel), an optional disclosed quantity, and a time it becomes active. Most surprises come from mixing these up.
+
+**Author's calculation (fictional): a market order in a thin book.** The last trade was Rs 500. Sellers are waiting with 100 shares at Rs 500, 200 at Rs 505 and 500 at Rs 512. A market order to buy 600 shares fills 100 at Rs 500, 200 at Rs 505 and 300 at Rs 512, an average of about **Rs 507.67**, 1.5% above the last price. A limit order at Rs 505 would have bought 300 shares and left the rest unfilled. Neither result is free: one costs price, the other costs the trade.
+
+A **stop-loss trigger is not a fill.** If a stock closes at Rs 500 with a stop-loss market order at Rs 480 and opens the next day at Rs 440, the order triggers and sells near Rs 440, not Rs 480.
 
 Knowing the basic order types prevents avoidable execution errors:
 
@@ -237,7 +246,19 @@ The details, including how to split cost basis after a demerger, are in [Corpora
 
 ## IPOs
 
-You apply for an IPO through **ASBA** (money stays blocked in your bank account until allotment) or a UPI mandate, through your broker or bank. Individual bids up to Rs 2 lakh go into the **retail individual investor (RII)** category, where allotment is by lottery when the issue is oversubscribed; bids above Rs 2 lakh go into the non-institutional (HNI) buckets.
+An IPO is the one trade where the seller is the company (a **fresh issue**) or its existing shareholders (an **offer for sale**), not another investor. Most Indian IPOs are **book built**: the issuer publishes a price band, investors bid within it, and the final price comes out of the bids.
+
+You apply through **ASBA** (Application Supported by Blocked Amount): the money is **blocked**, not paid, in your bank account, and only the amount for shares actually allotted is debited. Individuals can authorise the block with a UPI mandate up to **Rs 5 lakh** per application, or through net banking. Individual bids up to **Rs 2 lakh** go into the **retail individual investor (RII)** category.
+
+Under SEBI's ICDR Regulations, the net offer in a book-built issue that meets the profitability test is split as follows:
+
+| Category | Share of the net offer | How allotment works when oversubscribed |
+| --- | --- | --- |
+| Retail individual investors (bids up to Rs 2 lakh) | At least 35% | Draw of lots for one minimum lot each |
+| Non-institutional investors (above Rs 2 lakh) | At least 15% | One-third for bids of Rs 2 lakh to Rs 10 lakh, two-thirds for bids above Rs 10 lakh |
+| Qualified institutional buyers | Not more than 50% | Proportionate, with part reserved for mutual funds and anchors |
+
+**Author's calculation (fictional):** if 50 lakh valid retail applications chase 1 lakh retail lots, each application has about a 2% chance of an allotment. A retail IPO bid is a lottery ticket for one lot, not a purchase. Listing is not a profit event either: the listing price is set by the market and can be below the issue price.
 
 Before applying to any IPO, read four specific parts of the Red Herring Prospectus (RHP) rather than relying on grey-market chatter:
 

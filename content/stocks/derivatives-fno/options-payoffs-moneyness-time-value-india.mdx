@@ -1,0 +1,163 @@
+---
+title: "Options in India explained: calls, puts, payoffs, moneyness, intrinsic value and time value"
+description: "What a call and a put give the buyer and demand of the writer, how to read a payoff at expiry and find the break-even, what in-the-money and out-of-the-money mean, how a premium splits into intrinsic and time value, and why time decay and leverage make most bought options expire worthless. Mechanics only, no strategies."
+slug: options-payoffs-moneyness-time-value-india
+hub: invest
+category: stocks
+subcategory: derivatives-fno
+tags: [options, calls, puts, payoff, moneyness, time-value, theta, derivatives, fno]
+type: supporting
+tldr: "A call gives its buyer the right to buy at the strike price; a put gives the right to sell. The writer takes the matching obligation and receives the premium. At expiry an option is worth only its intrinsic value, the amount by which it is in the money. The buyer's break-even is the strike plus the premium for a call and the strike minus the premium for a put. In our fictional example a 24,200 call bought for 150 points costs Rs 11,250 a lot; it is lost in full if the index ends at or below 24,200 and breaks even only at 24,350. Everything in the premium above intrinsic value is time value, which falls to zero by expiry. Buyers can lose 100% of the premium; writers can lose many times what they receive."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: true
+sources:
+  - https://www.nseindia.com/
+  - https://www.nseindia.com/products-services/equity-derivatives-contract-information
+  - https://www.sebi.gov.in/
+  - https://www.sebi.gov.in/reports-and-statistics/research.html
+  - https://investor.sebi.gov.in/
+  - https://www.investor.gov/introduction-investing/investing-basics/investment-products/options
+---
+
+<Callout type="warning" title="High-risk product, education only">
+This post explains option contracts and their arithmetic. It contains no strategy and no buy or sell calls. SEBI's studies show that about 9 in 10 individual F&O traders lose money. All index levels, strikes, premiums and lot sizes are fictional. The author, Chirag Singhal, is not a SEBI-registered investment adviser or research analyst. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Call:** the buyer may buy at the strike. **Put:** the buyer may sell at the strike. The **writer** (seller) must honour the buyer's choice and is paid the premium for it.
+- **The buyer pays the premium in full up front.** The most a bought option can lose is that premium, and losing all of it is common.
+- **The writer receives the premium** but can lose many times more. A written call has no upper limit on its loss.
+- **At expiry** an option is worth only its intrinsic value. Before expiry the premium also contains time value.
+- **Break-even** for a call buyer is strike plus premium; for a put buyer, strike minus premium.
+
+Background: [F&O trading in India](/blog/fno-trading-sebi-loss-study-rules/) and [futures contracts and margin mechanics](/blog/futures-contracts-span-peak-margin-india/).
+
+## What each contract gives and demands
+
+| | Buyer (holder) | Writer (seller) |
+| --- | --- | --- |
+| Call | Right to buy at the strike | Obligation to sell at the strike if exercised |
+| Put | Right to sell at the strike | Obligation to buy at the strike if exercised |
+| Cash at the start | Pays the premium | Receives the premium, posts margin |
+| Best case | Large gain | Keeps the premium |
+| Worst case | Loses the whole premium | Very large loss |
+
+Indian index options are European style and cash settled: they can only be exercised at expiry, and the exchange settles the difference in cash.
+
+## Moneyness: where the strike sits
+
+| State | Call | Put |
+| --- | --- | --- |
+| In the money (ITM) | Underlying above strike | Underlying below strike |
+| At the money (ATM) | Underlying near strike | Underlying near strike |
+| Out of the money (OTM) | Underlying below strike | Underlying above strike |
+
+The labels flip between calls and puts. With the index at 24,000, a 24,200 call and a 23,800 put are both out of the money.
+
+## Intrinsic value and time value
+
+- **Intrinsic value of a call** = underlying minus strike, or zero if that is negative.
+- **Intrinsic value of a put** = strike minus underlying, or zero.
+- **Time value** = premium minus intrinsic value.
+
+**Author's calculation (fictional), index at 24,000:**
+
+| Option | Premium (points) | Intrinsic value | Time value |
+| --- | --- | --- | --- |
+| 23,800 call (ITM by 200) | 320 | 200 | 120 |
+| 24,000 call (ATM) | 210 | 0 | 210 |
+| 24,200 call (OTM) | 150 | 0 | 150 |
+| 23,800 put (OTM) | 140 | 0 | 140 |
+
+An out-of-the-money option has no intrinsic value but still has a price. That price is paid for a possibility, not for anything you hold today.
+
+### What sets the time value
+
+Time value is highest near the money and grows with:
+
+- **Time left to expiry.** More days mean more room for a favourable move.
+- **Volatility.** Bigger expected swings make the option more valuable to the buyer.
+- **Interest rates and dividends**, to a smaller extent.
+
+### Time decay (theta)
+
+Time value falls to zero at expiry, and for near-the-money options it falls faster in the last days. Theta measures that daily fall with everything else held still. In real markets a move in the index or in implied volatility can hide or swamp it. Theta is a property of the pricing model, not a forecast. Delta, similarly, measures how much the premium moves for a one-point move in the index; it is a sensitivity, not a probability of profit.
+
+## Payoffs at expiry: a call and a put
+
+**Author's calculation (fictional).** Lot size 75. Buy a 24,200 call for 150 points (Rs 11,250 a lot). Buy a 23,800 put for 140 points (Rs 10,500 a lot).
+
+| Index at expiry | Call buyer result | Put buyer result |
+| --- | --- | --- |
+| 23,200 | -Rs 11,250 | +Rs 34,500 |
+| 23,660 | -Rs 11,250 | Rs 0 (break-even) |
+| 23,800 | -Rs 11,250 | -Rs 10,500 |
+| 24,200 | -Rs 11,250 | -Rs 10,500 |
+| 24,350 | Rs 0 (break-even) | -Rs 10,500 |
+| 24,600 | +Rs 18,750 | -Rs 10,500 |
+| 25,400 | +Rs 78,750 | -Rs 10,500 |
+
+The writer's result in each row is the exact opposite, before costs. The writer of the call loses Rs 78,750 if the index ends at 25,400, seven times the premium received.
+
+<Chart
+  type="line"
+  title="Call buyer's result at expiry: 24,200 call bought for 150 points, lot of 75 (fictional, Rs)"
+  xKey="index"
+  xLabel="Index at expiry"
+  yLabel="Profit or loss (Rs)"
+  data={[
+    { index: "23,800", buyer: -11250, writer: 11250 },
+    { index: "24,200", buyer: -11250, writer: 11250 },
+    { index: "24,350", buyer: 0, writer: 0 },
+    { index: "24,600", buyer: 18750, writer: -18750 },
+    { index: "25,000", buyer: 48750, writer: -48750 },
+    { index: "25,400", buyer: 78750, writer: -78750 }
+  ]}
+  series={[
+    { key: "buyer", label: "Call buyer" },
+    { key: "writer", label: "Call writer" }
+  ]}
+  note="Author's calculation before brokerage, STT and other costs. Not a quotation of any listed contract."
+/>
+
+### How to read any payoff diagram
+
+1. The flat part is the premium lost (for a buyer) or kept (for a writer).
+2. The kink is at the strike.
+3. The line crosses zero at the break-even.
+4. The slope after the kink is one lot per point.
+
+## Why options lose more often than people expect
+
+- **The break-even is beyond the strike.** The index must move past the strike by the premium before a buyer makes anything.
+- **Time works against the buyer.** A correct direction that arrives late still loses.
+- **Cheap far out-of-the-money options** have a small premium because they rarely pay; buying them on expiry day is a common way small accounts lose money.
+- **Writers face margin calls.** A written position is marked to market every day and can be closed out before expiry.
+- **Costs are certain.** STT on options rose to 0.15% from 1 April 2026, plus brokerage, exchange charges and GST.
+
+## India and the world
+
+India became one of the largest equity options markets in the world by contracts traded, mostly in short-dated index options. SEBI's November 2024 measures (larger contract sizes, one weekly expiry per exchange, upfront premium collection) aimed to cut retail speculation. In the US, brokers must approve each customer for an options level, and the SEC's investor education site warns that options buyers can lose their whole investment quickly. The payoff arithmetic is the same everywhere.
+
+## Checklist
+
+1. Write down the strike, premium, lot size, break-even and maximum loss before any trade.
+2. Treat the premium as money that can be lost in full.
+3. Never write options without understanding that the loss can be many times the premium.
+4. Count every cost on a full-year basis.
+5. Read [SEBI's loss data](/blog/fno-trading-sebi-loss-study-rules/) first.
+
+## Sources
+
+- NSE equity derivatives contract information for option style, settlement and lot sizes.
+- SEBI circular of October 2024 on index derivatives measures and SEBI's F&O studies; SEBI investor education pages.
+- Budget 2026 STT rates on options, effective 1 April 2026.
+- US SEC investor.gov options pages for the comparison.
+- All strikes, premiums and results are the author's fictional calculations.
+
+Last checked on 11 December 2026.
