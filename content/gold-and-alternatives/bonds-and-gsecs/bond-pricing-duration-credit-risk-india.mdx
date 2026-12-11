@@ -1,6 +1,6 @@
 ---
 title: "Bond pricing, duration and credit risk in India: reading fixed income beyond the coupon"
-description: "Why a bond's coupon is not its yield: clean price vs dirty price and accrued interest, worked Macaulay and modified duration and convexity maths, corporate credit underwriting beyond interest coverage, expected loss vs promised yield, and SEBI's Potential Risk Class matrix for debt funds."
+description: "Why a bond's coupon is not its yield: present-value discounting and semi-annual conventions, pull-to-par, clean vs dirty price, worked duration and convexity maths, six bond risks beyond credit, corporate credit underwriting and SEBI's PRC matrix for debt funds."
 slug: bond-pricing-duration-credit-risk-india
 hub: invest
 category: gold-and-alternatives
@@ -69,6 +69,10 @@ Accrued interest is a settlement adjustment, not extra profit. Always verify the
 
 ## Worked example: price, yield, duration and convexity
 
+A bond price is simply the **present value of every promised cash flow** discounted at the yield `y` buyers require:
+
+> Price = sum of C_t / (1 + y)^t + Face Value / (1 + y)^n
+
 **Author's calculation (fictional).** Consider a plain, non-callable bond with Rs 1,00,000 face value, three annual coupons of Rs 8,000 (8% coupon), and Rs 1,00,000 repaid at the end of year 3. Settled right after a coupon date (zero accrued interest):
 
 | Required annual yield | Exact bond price | Current yield (Rs 8,000 / price) | Price change vs 10% yield |
@@ -79,6 +83,12 @@ Accrued interest is a settlement adjustment, not extra profit. Always verify the
 | 11.0% | Rs 92,668.86 | 8.63% | -2.48% |
 
 Notice why prices fall when yields rise: if new bonds offer 10%, an old 8% bond must sell below face value so its total return matches 10%. At a 10% yield, current yield (8.42%) understates the 10% YTM because it ignores the Rs 4,973.70 gain when the bond redeems at Rs 1,00,000.
+
+### Semi-annual conventions and pull to par
+
+Indian dated G-Secs pay **half-yearly coupons**, and discounting half-yearly changes the price even at the same headline coupon and nominal yield. Paying Rs 4,000 every six months for 6 half-years at 5% per half-year (10% nominal, effective annual rate 10.25%) prices the bond at **Rs 94,924.31** instead of **Rs 95,026.30** (author's calculation). Always check whether a quoted yield is annual or semi-annual before comparing two bonds.
+
+Even if market yields never move from 10%, a bond bought at a discount climbs steadily toward face value (**pull to par**): Rs 95,026.30 at purchase, Rs 96,528.93 with 2 years left, Rs 98,181.82 with 1 year left, and Rs 1,00,000 at maturity. Total return on any bond therefore has **three parts**: coupon income received, interest earned from reinvesting those coupons, and the price change (pull to par plus any market-yield move).
 
 ### The reinvestment assumption inside YTM
 
@@ -145,6 +155,21 @@ Duration assumes a neat parallel shift in the yield curve and fixed cash flows. 
 - **Callable bonds** cap your upside: if rates fall, the issuer can call the bond back early and refinance cheaper.
 - **Floating-rate bonds** still carry credit-spread risk, reset lags and liquidity risk even when duration looks close to zero.
 - **Credit spreads** on corporate bonds can widen sharply even when RBI policy rates stay flat.
+
+## Six bond risks beyond credit
+
+A high credit rating speaks only to default risk. Five other risks decide what a bond holding actually returns:
+
+| Risk | What drives it | How it affects you |
+| --- | --- | --- |
+| **Interest-rate (price) risk** | Market yields rise before you sell | Market price drops roughly by modified duration x yield rise |
+| **Reinvestment risk** | Market yields fall before coupons arrive | Future coupons and maturing principal earn lower rates |
+| **Liquidity risk** | Thin secondary-market depth | Wide bid-ask spreads or no buyer when you need early cash |
+| **Inflation risk** | Price level rises faster than net yield | Real purchasing power shrinks even with zero default |
+| **Tax risk** | Slab tax on nominal interest every year | A 7.5% coupon in the 30% slab nets 5.25%, just **+0.24%** real at 5% inflation |
+| **Credit / default risk** | Issuer downgrade or missed payment | Sudden price markdown or permanent principal loss |
+
+Notice that **price risk and reinvestment risk pull in opposite directions**. Rising yields hurt your bond's price today but let you reinvest future coupons at higher rates; falling yields lift the price today but reduce reinvestment income. When your holding horizon roughly matches the bond's **Macaulay duration**, the two effects partly offset each other. A short holding horizon on a long bond breaks that offset and leaves you exposed purely to price risk.
 
 ## Credit analysis: underwriting repayment, not the coupon
 

@@ -1,0 +1,139 @@
+---
+title: "Corporate bond funds in India: SEBI's 80% AA+ rule, where the yield comes from and what to check"
+description: "How SEBI defines Indian corporate bond funds (at least 80% in AA+ and above rated corporate debt), how they differ from credit risk funds, why two funds with the same label still carry different duration and credit exposure, worked rate-shock vs credit-event maths, and how to compare schemes using monthly disclosures."
+slug: corporate-bond-funds-credit-quality-tiers-india
+hub: invest
+category: mutual-funds
+subcategory: debt-and-liquid-funds
+tags: [corporate-bond-funds, debt-funds, credit-quality, prc-matrix, sebi, duration, credit-spread]
+type: supporting
+tldr: "Under SEBI's scheme categorisation, a Corporate Bond Fund must hold at least 80% of total assets in corporate bonds rated AA+ and above — a quality floor, unlike a Credit Risk Fund which must hold at least 65% in AA and below. Even inside that high-grade band, schemes differ sharply on AAA vs AA+ mix, issuer concentration, Macaulay duration and expense ratio. Extra yield over a government bond or liquid fund comes from three compensations: credit spread, term premium and liquidity premium — none of them free. Rate shocks and credit events hit NAV in opposite shapes: rate losses recover over the bond's life, while defaults can cause permanent write-downs."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1752835259617.pdf
+  - https://www.sebi.gov.in/sebi_data/attachdocs/dec-2017/1512388961648.pdf
+  - https://www.sebi.gov.in/sebi_data/attachdocs/jun-2021/1623068571719.pdf
+  - https://www.amfiindia.com/investor-corner
+  - https://www.incometaxindia.gov.in/
+  - https://www.investor.gov/introduction-investing/investing-basics/glossary/bond-funds
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how SEBI-categorised corporate bond funds work in India and how to read their disclosures. It does not name or recommend any fund or issuer. Debt mutual funds are not bank deposits; NAVs fluctuate and credit defaults can cause permanent loss. All numerical illustrations are the author's calculations. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **The SEBI mandate:** a **Corporate Bond Fund** must invest at least **80% of total assets** in corporate bonds rated **AA+ and above**.
+- **Contrast with Credit Risk Funds:** a **Credit Risk Fund** must hold at least **65%** in corporate bonds rated **AA and below** — the opposite side of the credit ladder.
+- **No fixed duration cap:** unlike [ultra-short and short-duration funds](/blog/ultra-short-and-short-duration-funds-india/), corporate bond funds are defined by credit floor, not by a narrow maturity band. Two corporate bond funds can carry very different interest-rate risk.
+- **Extra yield is payment for risk:** every basis point above a sovereign G-Sec pays for credit spread, term risk or illiquidity.
+- **Tax (summary):** debt mutual fund units bought on or after 1 April 2023 are taxed at your **slab rate** regardless of holding period.
+
+This post is part of the [mutual funds guide](/blog/mutual-funds-india-guide/) and pairs with [how Indian credit rating agencies arrive at a rating](/blog/credit-rating-agencies-india-how-ratings-work/).
+
+## The minimum-rated mandate
+
+SEBI's scheme categorisation turns the fund's category name into a legal boundary on what the manager may buy:
+
+| SEBI debt category | Core mandate | What it controls | What it leaves open |
+| --- | --- | --- | --- |
+| **Corporate Bond Fund** | Minimum **80%** in corporate bonds rated **AA+ and above** | Sets a high credit floor | Macaulay duration, AAA vs AA+ split, remaining 20% |
+| **Credit Risk Fund** | Minimum **65%** in corporate bonds rated **AA and below** | Explicitly takes lower-grade credit risk | Duration, issuer concentration, recovery quality |
+| **Short Duration Fund** | Macaulay duration **1 to 3 years** | Caps interest-rate sensitivity | Credit quality (check PRC cell) |
+| **Gilt Fund** | Minimum **80%** in government securities | Near-zero credit risk | High interest-rate sensitivity |
+
+Two details inside the corporate bond mandate matter in practice:
+
+1. **The remaining 20%** can sit in government securities, T-Bills, cash, or lower-rated paper within the fund's declared Potential Risk Class (PRC) cell.
+2. **AA+ is not sovereign.** Even AAA and AA+ corporate issuers have suffered sudden downgrades and defaults in India when refinancing froze or governance failed.
+
+## Why the high-grade band is not uniform
+
+Two schemes both labelled "Corporate Bond Fund" can behave quite differently because managers differentiate inside the permitted band:
+
+- **AAA vs AA+ share:** a fund holding 95% AAA and sovereign paper takes less spread risk than one holding 65% AAA and 30% AA+.
+- **Issuer and group concentration:** holding 40% of the portfolio in financial-sector NBFCs and HFCs concentrates the fund into one funding cycle, even if every bond is rated AAA or AA+.
+- **Macaulay duration:** one corporate bond fund may run a 2-year duration while another runs 4.5 years. A 1 percentage-point rise in yields hurts the second more than twice as much.
+- **Expense ratio:** when gross portfolio yield is 7.5%, paying 0.70% in a regular plan versus 0.30% in a direct plan eats a big share of the credit spread you took risk to earn.
+
+## Where the extra yield comes from
+
+```mermaid
+flowchart LR
+  S[Sovereign G-Sec yield] --> T[+ Term premium for longer maturity]
+  T --> C[+ Credit spread for default and downgrade risk]
+  C --> L[+ Liquidity premium for thinner trading]
+  L --> Y[Corporate bond fund gross YTM]
+  Y --> N[- Expense ratio and tax = what you keep]
+```
+
+None of the three additions is free:
+
+- **Term premium** exposes the NAV to interest-rate swings.
+- **Credit spread** pays for expected default loss plus the risk that spreads widen in a panic.
+- **Liquidity premium** bites when large redemptions force a fund to sell thinly traded bonds at a discount.
+
+## Four risks, separated
+
+| Risk | What triggers it | How it hits the NAV | Can it recover? |
+| --- | --- | --- | --- |
+| **Interest-rate risk** | RBI rate hikes or rising bond yields | Smooth drop roughly equal to modified duration x yield rise | Usually yes over the bonds' remaining life as coupons reinvest higher |
+| **Credit / default risk** | Issuer downgrade or missed payment | Sudden one-day markdown (or side-pocketing into a segregated portfolio) | Often permanent partial or total loss on that holding |
+| **Liquidity risk** | Heavy investor outflows in a stressed market | Wider bid-ask discounts when selling bonds to meet redemptions | Partial; remaining investors bear the friction |
+| **Concentration risk** | One issuer, promoter group or sector hits trouble | A single name dominates the drawdown | Depends on recovery |
+
+### Worked example: rate move vs credit event
+
+**Author's calculation (fictional).** Consider a corporate bond fund with **3-year modified duration** and a 7.8% gross YTM, holding 20 equal corporate issuers (5% each):
+
+- **Scenario A — yields jump +1.00% across the curve:** NAV drops roughly **-3.0%** immediately (`-3 x 1%`). If you stay invested for 3+ years and no issuer defaults, higher reinvestment yields and pull-to-par gradually offset the initial dip.
+- **Scenario B — one 5% issuer defaults with 50% recovery:** NAV takes an immediate **-2.5%** hit (`5% x 50%` loss). Under SEBI rules, the AMC may move that defaulted bond into a **segregated portfolio (side pocket)** so new investors cannot dilute recovery and existing investors can still redeem the healthy 95%. Even with a side pocket, the lost rupees return only if and when insolvency proceedings recover money.
+
+This asymmetry explains why chasing an extra 0.40% of portfolio YTM in a corporate bond fund rarely pays: one credit accident can erase five years of extra spread.
+
+## How to compare two corporate bond funds
+
+Open the latest **monthly factsheet and full portfolio disclosure** (published on every AMC site and aggregated on AMFI) and fill in six rows:
+
+| Check | What to read | Safer preference for a core debt sleeve |
+| --- | --- | --- |
+| **SEBI PRC cell** | 3 x 3 box (A/B/C for credit, I/II/III for max duration) | Class A (highest credit floor) with duration matching your horizon |
+| **Rating split** | % in Sovereign + AAA vs AA+ vs below AA+ | High sovereign + AAA share; no hidden low-grade tail |
+| **Sector and group exposure** | Top 10 issuers and NBFC/HFC weight | Diversified across PSUs, banks and non-financial corporates |
+| **Modified duration & YTM** | Match duration to your holding period | Holding period at least equal to modified duration |
+| **Direct-plan TER** | Total expense ratio | Low enough that fees do not consume the credit spread |
+| **Segregated portfolio history** | Past side pockets or sudden NAV drops | Clean record and transparent credit process |
+
+See [bond pricing, duration and credit risk](/blog/bond-pricing-duration-credit-risk-india/) for the full PRC matrix and credit underwriting maths.
+
+## India and the world
+
+In the US and Europe, investment-grade corporate bond ETFs and mutual funds typically hold bonds rated **BBB- / Baa3 and above** on the international scale, across hundreds of issuers in deep secondary markets. In India, SEBI's Corporate Bond Fund category restricts the core 80% to **AA+ and above** on the domestic scale, partly because India's corporate bond secondary market below AA is thin and institutional demand clusters near the top ratings.
+
+## Frequently asked questions
+
+**If corporate bond funds must hold AA+ and above debt, where does the extra yield come from?**
+From three sources: a credit spread over government securities of the same maturity, a liquidity premium because corporate bonds trade less frequently than G-Secs, and any extra duration the fund takes compared with a liquid or ultra-short fund.
+
+**Are corporate bond funds safer than short-duration funds?**
+Not automatically. A corporate bond fund enforces a credit floor (80% AA+ and above) but has no tight duration cap, so it can carry more interest-rate risk than a short-duration fund (1 to 3 years Macaulay duration). Always check both the PRC cell and the current modified duration.
+
+**How are corporate bond funds taxed in India?**
+Under current rules (tax year 2026-27), debt mutual fund units acquired on or after 1 April 2023 are taxed at your income-tax slab rate when redeemed, regardless of how long you hold them. Unlike bank FDs or direct bonds, tax is deferred until you sell. See the Tax hub for details.
+
+## Sources
+
+- SEBI Circular on Categorization and Rationalization of Mutual Fund Schemes (October 2017 and Master Circular updates through July 2025).
+- SEBI Circular of 7 June 2021 on the Potential Risk Class (PRC) Matrix for debt schemes.
+- SEBI rules on segregated portfolios (side-pocketing) in mutual funds.
+- AMFI investor corner (amfiindia.com) and Income Tax Department (incometaxindia.gov.in).
+- US SEC Investor.gov bond funds primer for global context.
+- Worked rate-shock and credit-event numbers are the author's calculations.
+
+Last checked on 11 December 2026.

@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 199,
-    "migrated": 80,
+    "merged": 203,
+    "migrated": 82,
     "other": 0
   },
   "items": [
@@ -2095,46 +2095,6 @@
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Nominal-costs-tax-inflation sequence and a 20-year 7% FD example recomputed (real -0.18% a year; Rs 1 lakh to Rs 2.56 lakh nominal, Rs 96,600 real) added to the post's nominal vs real section."
     },
     {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nps-allocation-and-auto-choice.mdx",
-      "old_url_guess": null,
-      "new_slug": "nps-asset-classes-active-vs-auto-choice-india",
-      "status": "migrated",
-      "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new NPS post: active choice caps (75% to 50, tapering to 50% at 60+), LC25/LC50/LC75/BLC glide paths, October 2025 MSF up to 100% equity, four allocation switches and one manager switch a year; combined with the asset-classes article."
-    },
-    {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nps-asset-classes-e-c-g-a.mdx",
-      "old_url_guess": null,
-      "new_slug": "nps-asset-classes-active-vs-auto-choice-india",
-      "status": "merged",
-      "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Four NPS mandates (E, C, G, A up to 5%) and blended-return example (9.40% / 10.20% / 8.55%) folded into the new NPS asset-classes and allocation post."
-    },
-    {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nps-tier-one-architecture.mdx",
-      "old_url_guess": null,
-      "new_slug": "nps-tier-1-tier-2-exit-rules",
-      "status": "merged",
-      "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). PRAN portability across sectors and full entity chain (PoP, CRA, Trustee Bank, Pension Funds, Custodian, NPS Trust) added to the existing NPS Tier 1 vs Tier 2 post."
-    },
-    {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/pfrda-and-pension-regulation.mdx",
-      "old_url_guess": null,
-      "new_slug": "nps-tier-1-tier-2-exit-rules",
-      "status": "merged",
-      "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). PFRDA structural oversight (mandates, caps, charges, exits) and regulator perimeter (EPFO, Finance Ministry small savings, IRDAI annuities) added to the existing NPS post."
-    },
-    {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/ppf-as-a-retirement-vehicle.mdx",
-      "old_url_guess": null,
-      "new_slug": "ppf-rules-extension-vs-elss",
-      "status": "merged",
-      "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Retirement-stack framing (needs a separate income-conversion plan) and 5th-of-month/5-April deposit-timing worked example recomputed (Rs 40.68 lakh vs Rs 37.99 lakh at 7.1% over 15 years) added to the existing PPF post."
-    },
-    {
       "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/emergency-fund-sizing.mdx",
       "old_url_guess": null,
       "new_slug": "emergency-fund-india",
@@ -2237,6 +2197,94 @@
       "status": "merged",
       "hub": "invest",
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the bond pricing post: duration below maturity, coupon table at 10% yield (5.00 to 3.95 years), effective duration for callable bonds. The section text landed in commit dcf8841 together with another chunk's edits."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nps-allocation-and-auto-choice.mdx",
+      "old_url_guess": null,
+      "new_slug": "nps-asset-classes-active-vs-auto-choice-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new NPS post: active choice caps (75% to 50, tapering to 50% at 60+), LC25/LC50/LC75/BLC glide paths, October 2025 MSF up to 100% equity, four allocation switches and one manager switch a year; combined with the asset-classes article."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nps-asset-classes-e-c-g-a.mdx",
+      "old_url_guess": null,
+      "new_slug": "nps-asset-classes-active-vs-auto-choice-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Four NPS mandates (E, C, G, A up to 5%) and blended-return example (9.40% / 10.20% / 8.55%) folded into the new NPS asset-classes and allocation post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nps-tier-one-architecture.mdx",
+      "old_url_guess": null,
+      "new_slug": "nps-tier-1-tier-2-exit-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). PRAN portability across sectors and full entity chain (PoP, CRA, Trustee Bank, Pension Funds, Custodian, NPS Trust) added to the existing NPS Tier 1 vs Tier 2 post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/pfrda-and-pension-regulation.mdx",
+      "old_url_guess": null,
+      "new_slug": "nps-tier-1-tier-2-exit-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). PFRDA structural oversight (mandates, caps, charges, exits) and regulator perimeter (EPFO, Finance Ministry small savings, IRDAI annuities) added to the existing NPS post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/ppf-as-a-retirement-vehicle.mdx",
+      "old_url_guess": null,
+      "new_slug": "ppf-rules-extension-vs-elss",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Retirement-stack framing (needs a separate income-conversion plan) and 5th-of-month/5-April deposit-timing worked example recomputed (Rs 40.68 lakh vs Rs 37.99 lakh at 7.1% over 15 years) added to the existing PPF post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/corporate-bond-funds-credit-quality-tiers.mdx",
+      "old_url_guess": null,
+      "new_slug": "corporate-bond-funds-credit-quality-tiers-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded, same reason as other arthanomy rows). Rewritten as a new debt-and-liquid-funds post: SEBI 80% AA+ and above mandate vs credit risk fund 65% AA and below (verified against SEBI categorisation circulars), yield decomposition, four risks, recomputed rate-shock (-3.0%) vs credit-event (-2.5%) example, side-pocketing, comparison table."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/credit-rating-agencies-in-india.mdx",
+      "old_url_guess": null,
+      "new_slug": "credit-rating-agencies-india-how-ratings-work",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Rewritten as a new bonds-and-gsecs post: what a rating certifies, business/financial risk and notching, SEBI standard AAA to D scale with ISSUER NOT COOPERATING, published default and transition tables (SEBI CRA master circular), expected-loss table recomputed, failure modes."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/bond-market-risks-beyond-credit.mdx",
+      "old_url_guess": null,
+      "new_slug": "bond-pricing-duration-credit-risk-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into the bond pricing post as 'Six bond risks beyond credit': risk table, price vs reinvestment offset, tax-and-inflation example recomputed (7.5% coupon, 30% slab, 5% inflation = +0.24% real)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/bond-pricing-from-cash-flows-to-present-value.mdx",
+      "old_url_guess": null,
+      "new_slug": "bond-pricing-duration-credit-risk-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Present-value pricing formula and semi-annual convention example (Rs 94,924.31 vs Rs 95,026.30 annual, recomputed) folded into the bond pricing post; clean/dirty price was already covered."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/dated-gsecs-and-the-coupon-myth.mdx",
+      "old_url_guess": null,
+      "new_slug": "bond-pricing-duration-credit-risk-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Coupon vs YTM was already covered; added pull-to-par path (Rs 95,026 to 96,529 to 98,182 to 1,00,000, recomputed) and the three-part total return."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/building-a-starter-bond-portfolio.mdx",
+      "old_url_guess": null,
+      "new_slug": "bonds-gsecs-rbi-retail-direct-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Folded into the RBI Retail Direct post as a four-layer starter bond portfolio (same-day, DICGC-insured core, sovereign ladder, sized high-grade credit) with an illustrative Rs 10 lakh split."
     }
   ]
 }

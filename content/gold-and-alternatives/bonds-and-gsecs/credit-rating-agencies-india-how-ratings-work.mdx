@@ -1,0 +1,149 @@
+---
+title: "How Indian credit rating agencies work: what AAA to D tells you and where ratings stop"
+description: "What a SEBI-regulated credit rating certifies in India, how agencies weigh business risk, financial risk and parent or government support, what Issuer Not Cooperating means, how to read CRA default and transition tables, and the risks a rating never covers."
+slug: credit-rating-agencies-india-how-ratings-work
+hub: invest
+category: gold-and-alternatives
+subcategory: bonds-and-gsecs
+tags: [credit-ratings, cra, sebi, corporate-bonds, default-risk, fixed-income, debt-funds]
+type: supporting
+tldr: "A credit rating in India is a SEBI-regulated opinion on the likelihood of timely payment on one specific debt instrument — not a certificate that a company is safe or that its bond is fairly priced. Agencies score business risk, financial risk and parent or sovereign support, then assign a standardised symbol from AAA to D (with 'ISSUER NOT COOPERATING' if data stops flowing). Symbols are ordinal rankings, not fixed default probabilities, and surveillance lags fast-moving liquidity crises. Ratings speak only to credit risk: interest-rate, liquidity, reinvestment and inflation risks sit outside the symbol. Check CRA cumulative default-rate tables on agency websites and underwrite cash flow yourself."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/sebi_data/faqfiles/mar-2026/1772445490055.pdf
+  - https://www.sebi.gov.in/sebi_data/attachdocs/jul-2025/1752231798161.pdf
+  - https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=711
+  - https://investor.sebi.gov.in/
+  - https://www.sec.gov/about/divisions-offices/office-credit-ratings
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how credit rating agencies operate under SEBI rules and how retail investors should read rating symbols. It does not name, rank or recommend any rating agency, issuer or bond. Even top-rated instruments can be downgraded or default. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- A **credit rating** is an opinion on **one specific debt obligation's** chance of timely interest and principal payment — not an overall verdict on the company or its stock.
+- SEBI standardises long-term domestic rating symbols from **AAA** (highest safety) down to **D** (in default or expected to default soon), plus an **ISSUER NOT COOPERATING** tag when the borrower stops providing information.
+- Two bonds from the **same company** can carry different ratings because of collateral, seniority or parent guarantees (**notching**).
+- Ratings are **lagging** surveillance opinions and cover **only credit risk** — never interest-rate, liquidity, reinvestment or inflation risk.
+- Under SEBI's Master Circular, every registered CRA must publish **cumulative default rates (CDRs)** and **rating transition matrices** on its website. Read those before treating a letter grade as safety.
+
+This post pairs with [bond pricing, duration and credit risk](/blog/bond-pricing-duration-credit-risk-india/) and [reading a bond information memorandum](/blog/reading-bond-im-secured-unsecured-debentures-india/).
+
+## What the symbol certifies — and what it does not
+
+| A rating speaks to | A rating does NOT speak to |
+| --- | --- |
+| Relative likelihood of timely interest and principal payment on that instrument | Whether the bond's yield compensates you for the risk |
+| Seniority, security and explicit guarantees attached to that issue | Interest-rate risk (price falls if yields rise) |
+| Historical default experience of similar grades (via published CDR tables) | Secondary-market liquidity (whether anyone will buy it early) |
+| | Inflation or post-tax real return |
+| | Whether equity shares of the same company are a good buy |
+
+## From mandate to symbol: how a rating is built
+
+```mermaid
+flowchart LR
+  M[Issuer mandate & fee] --> D[Data: filings, debt schedule, management meeting]
+  D --> B[Business risk: industry, moat, customer concentration]
+  D --> F[Financial risk: cash flow vs interest and maturing debt]
+  B --> S[Standalone credit profile]
+  F --> S
+  S --> G[Support & notching: parent, government, collateral, seniority]
+  G --> C[Rating committee votes symbol + outlook]
+  C --> V[Ongoing surveillance & rating actions]
+```
+
+Notice the first box: in the **issuer-pays model** used in India and globally, the borrower pays the agency for the rating. SEBI enforces firewalls — analysts cannot negotiate fees, a separate rating committee votes on the symbol, and disclosures must follow standard formats — yet the structural incentive still means you should treat a rating as one input, never as an independent audit.
+
+### Three pillars inside the analysis
+
+1. **Business risk:** stability of revenue, pricing power, cyclicality, customer and supplier concentration, and regulatory risk. A steady utility with regulated tariffs can carry more debt safely than a cyclical commodity firm.
+2. **Financial risk:** cash flow from operations compared against **both interest and principal maturing** over the next 12 to 36 months, liquidity buffers (unrestricted cash and committed bank lines), and refinancing dependence.
+3. **Support and notching:** an explicit parent guarantee, strong group backing, or government ownership can lift a subsidiary's rating above its standalone strength. Conversely, **subordinated or perpetual bonds** (such as bank AT1 bonds) are notched *below* the same issuer's senior bonds because they absorb losses first.
+
+## Reading SEBI's standardised scale
+
+SEBI requires all registered CRAs to use a uniform domestic long-term scale (with `+` and `-` modifiers from AA to C to show relative standing inside a category):
+
+| Symbol | Standard meaning (summary) | Practical note for retail investors |
+| --- | --- | --- |
+| **AAA** | Highest degree of safety for timely servicing; lowest credit risk | Still not sovereign; watch sector concentration and leverage |
+| **AA (+ / -)** | High degree of safety; very low credit risk | Core band alongside AAA for high-grade debt funds |
+| **A (+ / -)** | Adequate degree of safety; low credit risk | Spreads widen sharply in credit crunches; thin resale market |
+| **BBB (+ / -)** | Moderate degree of safety; moderate credit risk | Lowest investment-grade tier; one downgrade triggers institutional selling |
+| **BB to C** | Moderate to very high risk of default (sub-investment grade) | High headline coupons; treat like equity-like loss risk |
+| **D** | In default or expected to be in default soon | Principal recovery depends on collateral and insolvency timelines |
+
+### Outlooks, watches and "Issuer Not Cooperating"
+
+- **Outlook (Positive / Stable / Negative):** indicates the likely direction of the rating over the medium term (typically 1 to 2 years).
+- **Rating Watch (Developing / Negative / Positive):** signals an immediate event — such as a merger, regulatory order or liquidity squeeze — that could move the rating quickly.
+- **ISSUER NOT COOPERATING (INC):** mandatory suffix when an issuer stops sharing data or paying surveillance fees, so the CRA is forced to rate on limited public information. Treat an **INC** tag as a major red flag for retail buyers.
+- **CE (Credit Enhancement):** indicates the rating relies on an external guarantee, letter of comfort or structured cash reserve — check who stands behind the enhancement.
+
+## Ordinal, not cardinal: the expected-loss check
+
+A rating symbol is **ordinal** (AAA is safer than AA, which is safer than A), not a fixed mathematical guarantee. To judge whether a corporate bond's extra yield over a matching G-Sec is fair, translate rough default odds into **expected credit loss**:
+
+> Expected annual credit loss = Default probability x Loss given default
+
+**Author's calculation (fictional).** Assume 40% recovery in default (60% loss given default):
+
+| Illustrative annual default odds | Expected annual credit loss (at 60% LGD) | Minimum extra spread needed just to break even on expected loss |
+| --- | --- | --- |
+| 0.10% | 0.06% (6 bps) | At least 0.06%, plus illiquidity and downgrade buffer |
+| 1.00% | 0.60% (60 bps) | At least 0.60%, plus buffer |
+| 5.00% | 3.00% (300 bps) | At least 3.00%, plus buffer |
+
+If a weakly rated bond pays only 1.50% more than a government bond while carrying multi-percent default odds, the extra coupon does not even cover expected loss — before accounting for taxes and the pain of a concentrated hit.
+
+## Where ratings fail in practice
+
+Indian fixed-income history (including major NBFC and infrastructure defaults in 2018–2020) showed four recurring failure modes:
+
+1. **Cliff downgrades:** an issuer heavily reliant on short-term commercial paper can appear healthy until lenders stop rolling over debt, causing a jump from AAA or AA straight to D in weeks.
+2. **Assumed support that fails:** "group support" without a legally binding guarantee is a judgement call, not a contract.
+3. **Rating shopping:** before SEBI tightened disclosure rules, issuers could drop a tougher agency and publish a softer one. Always check whether multiple agencies rate the issuer and whether any agency put it on Negative Outlook or INC.
+4. **Confusing domestic AAA with global AAA:** an Indian domestic AAA measures relative safety *within India in rupees*, not against global sovereign benchmarks.
+
+## India and the world
+
+SEBI regulates Indian CRAs under the SEBI (Credit Rating Agencies) Regulations, 1999 and its Master Circular, mandating public **cumulative default rates**, **rating transition matrices** (how often AA bonds stayed AA vs fell to A or D over 1, 2 and 3 years) and explicit liquidity sections in every rating rationale. Globally, the US SEC oversees Nationally Recognized Statistical Rating Organizations (NRSROs) and ESMA supervises EU agencies under similar post-2008 transparency rules.
+
+## Checklist before relying on a bond's rating
+
+1. Read the full **rating rationale PDF** on the agency's website — not just the three-letter badge on a bond app.
+2. Check whether the rating depends on **group support or credit enhancement (CE)**, and what the standalone rating is.
+3. Look for **Negative Outlook**, **Rating Watch**, **INC** tags, or split ratings across agencies.
+4. Check the CRA's published **cumulative default rate and transition table** for that rating band.
+5. Verify the bond's seniority, security cover and maturity profile yourself, and cap any single issuer small.
+
+Related: [Bond pricing, duration and credit risk](/blog/bond-pricing-duration-credit-risk-india/), [Corporate bond funds and credit-quality tiers](/blog/corporate-bond-funds-credit-quality-tiers-india/) and [Bonds and G-Secs through RBI Retail Direct](/blog/bonds-gsecs-rbi-retail-direct-india/).
+
+## Frequently asked questions
+
+**Does an AAA rating mean a bond cannot default?**
+No. AAA means the agency assesses the lowest relative credit risk on the domestic scale at the time of the review. Liquidity freezes, fraud or rapid business deterioration have caused high-rated Indian issuers to suffer sharp downgrades and defaults.
+
+**What does "ISSUER NOT COOPERATING" mean next to a credit rating?**
+It means the borrower failed to provide the financial and operational information required for ongoing surveillance. The agency is maintaining a rating using only limited public data, which makes the symbol far less reliable.
+
+**Why do two bonds from the same company have different credit ratings?**
+Because ratings apply to a specific instrument, not the whole company. A senior secured debenture backed by ring-fenced cash flows can be rated higher than an unsecured subordinated or perpetual bond from the same issuer.
+
+## Sources
+
+- SEBI Frequently Asked Questions on Credit Rating Agencies (March 2026, sebi.gov.in).
+- SEBI Master Circular for Credit Rating Agencies (July 2025, sebi.gov.in) on standardised symbols, INC suffix, cumulative default rates and transition matrices.
+- Reserve Bank of India (RBI), *Government Securities Market — A Primer*.
+- US SEC Office of Credit Ratings (sec.gov) for international regulatory context.
+- Expected-loss examples are the author's calculations on stated assumptions.
+
+Last checked on 11 December 2026.
