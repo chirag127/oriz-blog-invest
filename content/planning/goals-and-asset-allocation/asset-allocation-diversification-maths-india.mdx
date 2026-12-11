@@ -1,0 +1,143 @@
+---
+title: "Asset allocation in India: risk capacity, diversification maths and stress tests that matter"
+description: "How to set an equity-debt mix from dated goals rather than a questionnaire score: risk capacity vs willingness vs need, the two-asset volatility formula, why capital weights are not risk weights, what a required return really tells you, and why the order of returns matters once you withdraw money."
+slug: asset-allocation-diversification-maths-india
+hub: invest
+category: planning
+subcategory: goals-and-asset-allocation
+tags: [asset-allocation, diversification, risk-capacity, volatility, correlation, rebalancing, sequence-risk]
+type: supporting
+tldr: "Allocate to liabilities first: money needed on a known date should not depend on a good market. Then size equity by risk capacity (can you absorb a loss without missing bills?), not just willingness. In our 60/40 example, volatility is about 12.5% with low correlation and 14.4% if everything moves together, and a 35% equity crash cuts the portfolio by about 20%. In a second example, 60% of capital in equity carries about 86% of the risk. A goal that needs 8.4% a year is a funding constraint, not a reason to add risk; saving more or waiting longer is often the better lever. Once withdrawals start, the order of returns matters: the same two returns can leave Rs 7.4 lakh or Rs 7.8 lakh."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://investor.sebi.gov.in/
+  - https://www.amfiindia.com/investor-corner
+  - https://www.rbi.org.in/
+  - https://www.mospi.gov.in/
+  - https://www.cvxgrp.org/cvx_short_course/docs/applications/notebooks/portfolio_optimization.html
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains allocation methods with fictional households and hypothetical return and volatility numbers. None of them is a forecast or a recommended portfolio, and no fund or product is recommended. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Liabilities first.** Fund dated, near-term payments with safe assets before choosing any risky mix.
+- **Three different things:** risk capacity (financial ability to absorb a loss), willingness (emotional comfort) and need (the return your goal requires). A high need does not create capacity.
+- **Diversification depends on correlation,** and correlations rise in a crisis.
+- **Capital weights are not risk weights.** Equity usually carries most of a balanced portfolio's risk.
+- **Sequence matters when cash moves.** Early losses hurt more once you are adding or withdrawing money.
+
+This post goes deeper into the asset allocation section of the [financial planning guide](/blog/financial-planning-india-guide/).
+
+## Start with the payments, not the weights
+
+Write every goal as a dated rupee amount. Then separate three decisions:
+
+1. **Which assets must meet each dated payment without a forced sale?** Next year's school fees belong in deposits, a liquid fund or a short ladder, whatever equity does.
+2. **How should the remaining long-term money be split** across genuinely different exposures?
+3. **What triggers a review?** A changed fee date is a liability change. A changed market price is just a market observation. They need not lead to the same action.
+
+Count the whole household balance sheet. A salaried employee in IT who holds IT stocks and employer RSUs has one exposure, not three. The [concentrated employer stock post](/blog/concentrated-employer-stock-rsu-risk-india/) covers that case.
+
+## The volatility formula for two assets
+
+For weights w1 and w2, volatilities s1 and s2 and correlation r:
+
+> Portfolio variance = w1² s1² + w2² s2² + 2 w1 w2 s1 s2 r
+
+**Author's calculation (fictional).** A household holds Rs 20 lakh after funding its emergency reserve separately: 60% equity (Rs 12 lakh) and 40% high-quality debt (Rs 8 lakh). Assume equity volatility of 20% and debt volatility of 6%.
+
+| Correlation assumption | Portfolio volatility |
+| --- | --- |
+| -1 (perfect offset; a boundary, not realistic) | 9.6% |
+| 0.10 (base case) | about 12.5% |
+| 1 (everything moves together) | 14.4% |
+
+Volatility is a one-period spread, not a maximum loss. So run a plain stress test too.
+
+### A crash stress test
+
+Equity falls 35% while debt gains 2%:
+
+- Equity: Rs 12 lakh becomes Rs 7.8 lakh. Debt: Rs 8 lakh becomes Rs 8.16 lakh.
+- Total: Rs 15.96 lakh, a fall of Rs 4.04 lakh, or **20.2%**.
+- Equity is now about 49% of the portfolio. Restoring 60% means buying about Rs 1.78 lakh of equity, before tax and costs.
+
+If debt also falls 10% in the same crisis (for example, credit-risk debt), the portfolio ends at Rs 15 lakh, a 25% loss. Debt that is meant to be the safe side should be high-quality and short to medium duration; see [bond pricing and credit risk](/blog/bond-pricing-duration-credit-risk-india/).
+
+<ToolLink app="markets" tool="rebalance" />
+
+## Capital weights are not risk weights
+
+**Author's calculation (fictional).** A Rs 10 lakh portfolio holds 60% in asset A and 40% in asset B. Assume expected returns of 10% and 6%, volatilities of 20% and 10%, and correlation 0.2.
+
+| Measure | Result |
+| --- | --- |
+| Expected return | 8.4% (about Rs 84,000 a year) |
+| Portfolio volatility | about 13.4% (about Rs 1.34 lakh of one-year spread) |
+| Share of total risk from A (60% of capital) | about 86% |
+| Share of total risk from B (40% of capital) | about 14% |
+| Lowest-volatility mix with no constraints | about 14% in A |
+
+The 60/40 label sounds balanced, but almost all of the swings come from A. And if you need at least 8% expected return with no borrowing, you must hold at least 50% in A; any target above 10% is impossible without leverage.
+
+Optimisers turn small errors in these inputs into large swings in weights. Simple, written allocation bands are easier to live with than a precise-looking optimum.
+
+## A required return is a constraint, not a plan
+
+**Author's calculation (fictional).** A household needs Rs 15 lakh in five years and has Rs 10 lakh today, with no more contributions. The required return is (15 / 10)^(1/5) minus 1, about **8.4% a year** before tax and costs.
+
+That number does not mean any portfolio will earn it. If you plan with a cautious 5% a year, you need about Rs 11.75 lakh today. The Rs 1.75 lakh gap can be closed by saving more, a smaller goal or more time. Raising equity only widens the range of outcomes, and for a five-year goal it raises the chance of falling short in a bad market.
+
+## When money moves, the order of returns matters
+
+**Author's calculation (fictional).** Rs 10 lakh, a Rs 1 lakh withdrawal at the end of each of two years, and yearly returns of either -20% or +20%:
+
+| First year | Second year | Left after two withdrawals |
+| --- | --- | --- |
+| -20% | -20% | Rs 4.6 lakh |
+| -20% | +20% | Rs 7.4 lakh |
+| +20% | -20% | Rs 7.8 lakh |
+| +20% | +20% | Rs 12.2 lakh |
+
+The two middle paths have the same two returns, but early losses leave less money invested before the next withdrawal. If the household wanted at least Rs 7.5 lakh left, two of the four equally likely paths fail, even though every withdrawal was paid.
+
+A simulation of thousands of paths only spreads your assumptions across more scenarios; it does not make them true. Record the inputs, and test simple cases you can check by hand. For retirement withdrawals, see the [25x and 30x corpus rule](/blog/retirement-corpus-25x-30x-india/) and [annuities vs SWP](/blog/annuities-vs-swp-retirement-income-india/).
+
+## A practical allocation policy
+
+| Policy element | Example |
+| --- | --- |
+| Reserve outside the portfolio | 6 to 12 months of essential spending |
+| Goal buckets | Under 3 years: safe debt; 3 to 7 years: mostly debt with some equity; over 7 years: mostly equity |
+| Long-term target | For example 60% equity, 35% debt, 5% gold, set by capacity first |
+| Rebalancing band | Act when any asset drifts 5 percentage points; use new money first |
+| Review triggers | Job change, child, home purchase, inheritance, move abroad |
+
+The [XIRR and rebalancing post](/blog/xirr-twr-portfolio-return-rebalancing-india/) shows contribution-first rebalancing with numbers, and [gold investment options](/blog/gold-investment-options-india/) covers the gold sleeve.
+
+## Checklist
+
+1. List dated goals in rupees and fund near-term ones with safe assets first.
+2. Write down capacity separately from willingness; let the lower one set equity.
+3. Run the volatility formula at a high correlation, then a plain crash test.
+4. Check what share of risk, not capital, each asset carries.
+5. Treat a high required return as a reason to save more or wait, not to add risk.
+6. Before withdrawals begin, test an early-loss sequence.
+7. Write bands and triggers; review once a year.
+
+## Sources
+
+- SEBI investor education and AMFI investor corner for asset classes and diversification.
+- RBI and MoSPI for inflation and interest-rate context.
+- CVX portfolio optimisation tutorial for the mean-variance formulas; the two-asset results are derived directly.
+- All household figures, volatilities, stress tests and path tables are the author's calculations on fictional inputs.
+
+Last checked on 11 December 2026.

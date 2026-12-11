@@ -3,9 +3,9 @@
   "generated": "2026-12-11",
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
-    "pending": 0,
-    "merged": 82,
-    "migrated": 51,
+    "pending": 5,
+    "merged": 146,
+    "migrated": 54,
     "other": 0
   },
   "items": [
@@ -1029,6 +1029,582 @@
       "status": "merged",
       "hub": "invest",
       "note": "Book chapter \"Probability, statistics, and inference\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch001.md",
+      "old_url_guess": null,
+      "new_slug": "inflation-and-real-returns-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Money, prices, and purchasing power\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch004.md",
+      "old_url_guess": null,
+      "new_slug": "net-worth-tracking-excel-vs-apps",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Household balance sheets and cash flows\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch005.md",
+      "old_url_guess": null,
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Goals, budgets, and financial policy\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch006.md",
+      "old_url_guess": null,
+      "new_slug": "emergency-fund-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Emergency resilience and financial triage\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch007.md",
+      "old_url_guess": null,
+      "new_slug": "salary-negotiation-india",
+      "status": "merged",
+      "hub": "careers",
+      "note": "Book chapter \"Human capital, careers, and negotiation\" (draft, release blocked; never published, so no old URL). Belongs to the careers hub; its existing post covers the topic. No edit made from this repo; the careers hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch008.md",
+      "old_url_guess": null,
+      "new_slug": "rsu-esop-espp-tax-india",
+      "status": "merged",
+      "hub": "careers",
+      "note": "Book chapter \"Compensation, benefits, and employee equity\" (draft, release blocked; never published, so no old URL). Belongs to the careers hub; its existing post covers the topic. No edit made from this repo; the careers hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch009.md",
+      "old_url_guess": null,
+      "new_slug": "side-income-investing-plan-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Freelance and business-owner household finance\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch010.md",
+      "old_url_guess": null,
+      "new_slug": "failed-transactions-refunds-rbi-ombudsman-india",
+      "status": "merged",
+      "hub": "banking",
+      "note": "Book chapter \"Accounts, payments, and banking operations\" (draft, release blocked; never published, so no old URL). Belongs to the banking hub; its existing post covers the topic. No edit made from this repo; the banking hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch011.md",
+      "old_url_guess": null,
+      "new_slug": "bank-accounts-fixed-deposits-dicgc-india",
+      "status": "merged",
+      "hub": "banking",
+      "note": "Book chapter \"Deposits, liquidity ladders, and depositor protection\" (draft, release blocked; never published, so no old URL). Belongs to the banking hub; its existing post covers the topic. No edit made from this repo; the banking hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch012.md",
+      "old_url_guess": null,
+      "new_slug": "small-savings-schemes-india-compared",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Small savings and goal-linked saving\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch013.md",
+      "old_url_guess": null,
+      "new_slug": "credit-scores-reports-india",
+      "status": "merged",
+      "hub": "banking",
+      "note": "Book chapter \"Borrowing economics and credit records\" (draft, release blocked; never published, so no old URL). Belongs to the banking hub; its existing post covers the topic. No edit made from this repo; the banking hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch014.md",
+      "old_url_guess": null,
+      "new_slug": "loans-india-complete-guide",
+      "status": "merged",
+      "hub": "banking",
+      "note": "Book chapter \"Consumer, education, and vehicle debt\" (draft, release blocked; never published, so no old URL). Belongs to the banking hub; its existing post covers the topic. No edit made from this repo; the banking hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch015.md",
+      "old_url_guess": null,
+      "new_slug": "home-loan-emi-prepayment-india",
+      "status": "merged",
+      "hub": "banking",
+      "note": "Book chapter \"Mortgages and secured borrowing\" (draft, release blocked; never published, so no old URL). Belongs to the banking hub; its existing post covers the topic. No edit made from this repo; the banking hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch016.md",
+      "old_url_guess": null,
+      "new_slug": "loan-settlement-vs-closure-credit-report-india",
+      "status": "merged",
+      "hub": "banking",
+      "note": "Book chapter \"Debt distress and recovery plans\" (draft, release blocked; never published, so no old URL). Belongs to the banking hub; its existing post covers the topic. No edit made from this repo; the banking hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch017.md",
+      "old_url_guess": null,
+      "new_slug": "asset-allocation-diversification-maths-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Return, risk, and investable asset classes\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch018.md",
+      "old_url_guess": null,
+      "new_slug": "stock-market-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Markets, intermediaries, and execution\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch019.md",
+      "old_url_guess": null,
+      "new_slug": "asset-allocation-diversification-maths-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Book chapter \"Diversification and asset allocation\" (draft, release blocked; never published, so no old URL). Rewritten as its own post with independently recomputed numbers and dated primary sources."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch021.md",
+      "old_url_guess": null,
+      "new_slug": "reading-annual-report-red-flags",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Financial statements and accounting quality\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch022.md",
+      "old_url_guess": null,
+      "new_slug": "value-traps-stock-screening-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Business quality and industry economics\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch023.md",
+      "old_url_guess": null,
+      "new_slug": "dcf-and-valuation-multiples-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Book chapter \"Discounted cash flow and intrinsic value\" (draft, release blocked; never published, so no old URL). Rewritten as its own post with independently recomputed numbers and dated primary sources."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch024.md",
+      "old_url_guess": null,
+      "new_slug": "dcf-and-valuation-multiples-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Relative valuation and special valuation problems\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch025.md",
+      "old_url_guess": null,
+      "new_slug": "corporate-actions-bonus-split-demerger-buyback",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Equity portfolios, governance, and corporate actions\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch027.md",
+      "old_url_guess": null,
+      "new_slug": "bonds-gsecs-rbi-retail-direct-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Government securities and cash management\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch029.md",
+      "old_url_guess": null,
+      "new_slug": "mutual-funds-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Mutual fund structures, NAV, and costs\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch032.md",
+      "old_url_guess": null,
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Goals-based and tax-aware portfolio oversight\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch033.md",
+      "old_url_guess": null,
+      "new_slug": "fno-trading-sebi-loss-study-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Futures, forwards, leverage, and margin\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch034.md",
+      "old_url_guess": null,
+      "new_slug": "fno-trading-sebi-loss-study-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Options, payoffs, and nonlinear risk\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch035.md",
+      "old_url_guess": null,
+      "new_slug": "alternative-investments-high-return-claims-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Factors, alternatives, and complex products\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch036.md",
+      "old_url_guess": null,
+      "new_slug": "lrs-us-stocks-investing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Global investing and currency exposure\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch037.md",
+      "old_url_guess": null,
+      "new_slug": "buying-a-home-in-india-guide",
+      "status": "merged",
+      "hub": "home",
+      "note": "Book chapter \"Buying versus renting and housing affordability\" (draft, release blocked; never published, so no old URL). Belongs to the home hub; its existing post covers the topic. No edit made from this repo; the home hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch038.md",
+      "old_url_guess": null,
+      "new_slug": "rental-yield-india-reality-check",
+      "status": "merged",
+      "hub": "home",
+      "note": "Book chapter \"Property due diligence, transactions, and rental economics\" (draft, release blocked; never published, so no old URL). Belongs to the home hub; its existing post covers the topic. No edit made from this repo; the home hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch039.md",
+      "old_url_guess": null,
+      "new_slug": "reits-invits-sm-reits-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"REITs, infrastructure trusts, gold, and physical assets\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch040.md",
+      "old_url_guess": null,
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "hub": "tax",
+      "note": "Book chapter \"Indian tax architecture and effective-date discipline\" (draft, release blocked; never published, so no old URL). Belongs to the tax hub; its existing post covers the topic. No edit made from this repo; the tax hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch041.md",
+      "old_url_guess": null,
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "hub": "tax",
+      "note": "Book chapter \"Employment income, regimes, deductions, and benefits\" (draft, release blocked; never published, so no old URL). Belongs to the tax hub; its existing post covers the topic. No edit made from this repo; the tax hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch042.md",
+      "old_url_guess": null,
+      "new_slug": "freelancer-tax-presumptive-section-58",
+      "status": "merged",
+      "hub": "tax",
+      "note": "Book chapter \"Business, professional income, and indirect-tax interfaces\" (draft, release blocked; never published, so no old URL). Belongs to the tax hub; its existing post covers the topic. No edit made from this repo; the tax hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch043.md",
+      "old_url_guess": null,
+      "new_slug": "capital-gains-tax-india-2026-27",
+      "status": "merged",
+      "hub": "tax",
+      "note": "Book chapter \"Investment income and capital gains\" (draft, release blocked; never published, so no old URL). Belongs to the tax hub; its existing post covers the topic. No edit made from this repo; the tax hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch044.md",
+      "old_url_guess": null,
+      "new_slug": "itr-filing-india-tax-year-2026-27-guide",
+      "status": "merged",
+      "hub": "tax",
+      "note": "Book chapter \"Filing, records, notices, and dispute handling\" (draft, release blocked; never published, so no old URL). Belongs to the tax hub; its existing post covers the topic. No edit made from this repo; the tax hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch045.md",
+      "old_url_guess": null,
+      "new_slug": "income-tax-india-2026-27-guide",
+      "status": "merged",
+      "hub": "tax",
+      "note": "Book chapter \"Household tax planning, property, gifts, and succession\" (draft, release blocked; never published, so no old URL). Belongs to the tax hub; its existing post covers the topic. No edit made from this repo; the tax hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch046.md",
+      "old_url_guess": null,
+      "new_slug": "income-tax-india-vs-us-uk-uae-australia",
+      "status": "merged",
+      "hub": "tax",
+      "note": "Book chapter \"Cross-border taxation and international comparisons\" (draft, release blocked; never published, so no old URL). Belongs to the tax hub; its existing post covers the topic. No edit made from this repo; the tax hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch047.md",
+      "old_url_guess": null,
+      "new_slug": "term-insurance-cover-sizing-india",
+      "status": "merged",
+      "hub": "banking",
+      "note": "Book chapter \"Risk transfer and life insurance needs\" (draft, release blocked; never published, so no old URL). Belongs to the banking hub; its existing post covers the topic. No edit made from this repo; the banking hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch048.md",
+      "old_url_guess": null,
+      "new_slug": "health-insurance-policy-fine-print-india",
+      "status": "merged",
+      "hub": "banking",
+      "note": "Book chapter \"Health, disability, and long-term care risks\" (draft, release blocked; never published, so no old URL). Belongs to the banking hub; its existing post covers the topic. No edit made from this repo; the banking hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch049.md",
+      "old_url_guess": null,
+      "new_slug": "general-insurance-india-complete-guide",
+      "status": "merged",
+      "hub": "banking",
+      "note": "Book chapter \"Property, liability, claims, and policy review\" (draft, release blocked; never published, so no old URL). Belongs to the banking hub; its existing post covers the topic. No edit made from this repo; the banking hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch050.md",
+      "old_url_guess": null,
+      "new_slug": "retirement-corpus-25x-30x-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Retirement goals, longevity, and FIRE tradeoffs\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch051.md",
+      "old_url_guess": null,
+      "new_slug": "retirement-and-small-savings-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"EPF, PPF, NPS, and Indian retirement vehicles\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch052.md",
+      "old_url_guess": null,
+      "new_slug": "annuities-vs-swp-retirement-income-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Withdrawal risk and retirement income design\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch053.md",
+      "old_url_guess": null,
+      "new_slug": "retirement-payout-vrs-gratuity-investing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Transition, pensions, and later-life resilience\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch055.md",
+      "old_url_guess": null,
+      "new_slug": "concentrated-employer-stock-rsu-risk-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Book chapter \"Concentrated wealth and business succession\" (draft, release blocked; never published, so no old URL). Rewritten as its own post with independently recomputed numbers and dated primary sources."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch056.md",
+      "old_url_guess": null,
+      "new_slug": "nomination-transmission-investments-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Wills, nominations, trusts, and estate administration\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch057.md",
+      "old_url_guess": null,
+      "new_slug": "account-security-india-guide",
+      "status": "merged",
+      "hub": "tech",
+      "note": "Book chapter \"Digital hygiene, identity, and account security\" (draft, release blocked; never published, so no old URL). Belongs to the tech hub; its existing post covers the topic. No edit made from this repo; the tech hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch058.md",
+      "old_url_guess": null,
+      "new_slug": "investment-scams-red-flags-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Scams, mis-selling, and manipulation\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch059.md",
+      "old_url_guess": null,
+      "new_slug": "rbi-insurance-sebi-ombudsman-complaints-guide-india",
+      "status": "merged",
+      "hub": "gov",
+      "note": "Book chapter \"Incident response and financial grievances\" (draft, release blocked; never published, so no old URL). Belongs to the gov hub; its existing post covers the topic. No edit made from this repo; the gov hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch060.md",
+      "old_url_guess": null,
+      "new_slug": "first-salary-investing-order-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Students, first jobs, and financial independence\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch061.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "family",
+      "note": "Book chapter \"Partnership, marriage, parenting, and shared money\" (draft, release blocked; never published, so no old URL). No fitting post: shared money and joint finances for couples and parents. Candidate new post for the Family hub (family-money-and-paperwork) or invest planning/household-money-system."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch062.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "Book chapter \"Low and moderate incomes and financial inclusion\" (draft, release blocked; never published, so no old URL). No fitting post: low and irregular incomes, timing reserves and benefit access. Candidate new invest planning post, linking the Gov hub schemes guide."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch063.md",
+      "old_url_guess": null,
+      "new_slug": "caring-for-ageing-parents-guide-india",
+      "status": "merged",
+      "hub": "family",
+      "note": "Book chapter \"Disability, caregiving, and elder financial protection\" (draft, release blocked; never published, so no old URL). Belongs to the family hub; its existing post covers the topic. No edit made from this repo; the family hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch064.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "careers",
+      "note": "Book chapter \"Job loss, divorce, bereavement, and recovery\" (draft, release blocked; never published, so no old URL). No fitting post: money triage after job loss, divorce or bereavement. Candidate new post; Careers covers layoffs and Family covers divorce, but neither covers the cash triage."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch065.md",
+      "old_url_guess": null,
+      "new_slug": "returning-nri-checklist-rnor-bank-accounts-baggage-rules-india",
+      "status": "merged",
+      "hub": "gov",
+      "note": "Book chapter \"Migration, NRIs, and returning residents\" (draft, release blocked; never published, so no old URL). Belongs to the gov hub; its existing post covers the topic. No edit made from this repo; the gov hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch066.md",
+      "old_url_guess": null,
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Numeracy, units, and financial modeling conventions\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch067.md",
+      "old_url_guess": null,
+      "new_slug": "inflation-and-real-returns-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Inflation, real values, and index arithmetic\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch068.md",
+      "old_url_guess": null,
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Time value, annuities, and discounted cash flows\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch071.md",
+      "old_url_guess": null,
+      "new_slug": "asset-allocation-diversification-maths-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Portfolio mathematics and optimization limits\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch072.md",
+      "old_url_guess": null,
+      "new_slug": "asset-allocation-diversification-maths-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Simulation, scenario analysis, and model validation\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch073.md",
+      "old_url_guess": null,
+      "new_slug": "first-salary-investing-order-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Student and first-salary households\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch074.md",
+      "old_url_guess": null,
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Moderate-income and high-income households\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch075.md",
+      "old_url_guess": null,
+      "new_slug": "side-income-investing-plan-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Freelancer and business-owner households\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch076.md",
+      "old_url_guess": null,
+      "new_slug": "loan-settlement-vs-closure-credit-report-india",
+      "status": "merged",
+      "hub": "banking",
+      "note": "Book chapter \"Debt-stressed households and households with dependents\" (draft, release blocked; never published, so no old URL). Belongs to the banking hub; its existing post covers the topic. No edit made from this repo; the banking hub owns any further rewrite."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch077.md",
+      "old_url_guess": null,
+      "new_slug": "retirement-corpus-25x-30x-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Early retirement and nearing retirement\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch078.md",
+      "old_url_guess": null,
+      "new_slug": "concentrated-employer-stock-rsu-risk-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Concentrated wealth and integrated succession\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch079.md",
+      "old_url_guess": null,
+      "new_slug": "net-worth-tracking-excel-vs-apps",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Household worksheets and calculation tools\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch080.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "Book chapter \"Glossary and frequently asked questions\" (draft, release blocked; never published, so no old URL). Reference chapter (glossary and FAQ), not a post. Terms belong in the site glossary (lib/glossary.ts), which the site owner maintains."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch081.md",
+      "old_url_guess": null,
+      "new_slug": null,
+      "status": "pending",
+      "hub": "invest",
+      "note": "Book chapter \"Bibliography, evidence register, and research methods\" (draft, release blocked; never published, so no old URL). Reference chapter (bibliography and evidence register), not a post. Each post carries its own sources section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/book/chapters/ch082.md",
+      "old_url_guess": null,
+      "new_slug": "financial-planning-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Book chapter \"Index, reading pathways, and maintenance guide\" (draft, release blocked; never published, so no old URL). Topic folded into this post; worked numbers recomputed where used."
     }
   ]
 }

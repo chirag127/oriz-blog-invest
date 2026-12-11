@@ -1,0 +1,161 @@
+---
+title: "Valuing a company in India: discounted cash flow, multiples and the traps in both"
+description: "An education-only walk through intrinsic value: free cash flow to the firm, matching discount rates, terminal value and its share of the answer, the enterprise-to-equity bridge, and why EV/EBITDA, P/E and P/B can mislead for cyclicals, banks, conglomerates and loss-making startups."
+slug: dcf-and-valuation-multiples-india
+hub: invest
+category: stocks
+subcategory: reading-companies
+tags: [valuation, dcf, free-cash-flow, ev-ebitda, price-to-book, terminal-value, stock-analysis]
+type: supporting
+tldr: "A valuation is a set of assumptions turned into one number, so test the assumptions, not the arithmetic. In a discounted cash flow model, discount free cash flow to the firm at a matching cost of capital, check that the discount rate stays above long-run growth, and watch the terminal value: in our worked example it is about 71% of the whole value, and moving the discount rate from 12% to 14% cuts the per-share value from about Rs 106 to about Rs 81. Multiples compress the same assumptions. Normalise cyclical earnings, check capital intensity behind EV/EBITDA, use a return-on-equity view for banks, and never value a loss-making startup on a sales multiple without a route to margins and the cash needed to get there."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://investor.sebi.gov.in/
+  - https://www.sebi.gov.in/
+  - https://www.bseindia.com/
+  - https://www.nseindia.com/
+  - https://pages.stern.nyu.edu/~adamodar/
+---
+
+<Callout type="warning" title="Not investment advice">
+This post teaches valuation methods using fictional companies and numbers. It does not value, name or recommend any listed company, and no output here is a price target. A correct calculation cannot fix wrong inputs. The author, Chirag Singhal, is not a SEBI-registered investment adviser or research analyst. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- **Value cash, not profit.** Free cash flow to the firm (FCFF) is after-tax operating profit minus net capital spending minus the increase in working capital.
+- **Match the claim and the rate.** Firm cash flow goes with the weighted cost of capital; equity cash flow goes with the cost of equity. Nominal rupees go with nominal rates.
+- **The terminal value usually dominates.** Always show what share of the answer it supplies, and test it.
+- **Multiples hide assumptions.** A low P/E can mean cheap, or it can mean low growth, poor cash conversion or a peak-cycle denominator.
+- **Give a range, not a point.** Then compare it with the price only after allowing for model error and costs.
+
+This post builds on [reading an annual report for red flags](/blog/reading-annual-report-red-flags/) and [value traps and stock screening](/blog/value-traps-stock-screening-india/). It is part of the [stock market guide](/blog/stock-market-india-guide/).
+
+## Discounted cash flow, step by step
+
+### 1. Forecast free cash flow
+
+FCFF is the cash a business generates before paying lenders or shareholders. It is not EBITDA and it is not net profit. Growth needs reinvestment: a forecast that grows cash flow 10% a year while capital spending stays flat is quietly assuming a miracle.
+
+### 2. Discount at a matching rate
+
+| Cash flow | Discount at | Then |
+| --- | --- | --- |
+| FCFF (before debt flows) | Weighted average cost of capital | Subtract debt, add excess cash to reach equity |
+| Free cash flow to equity (after debt flows) | Cost of equity | Gives equity value directly |
+
+Mixing an equity rate with firm cash flow, or nominal cash flows with a real rate, misprices the claim. An assumed cost of capital is a modelling input, not a promised return.
+
+### 3. Add a terminal value
+
+After the explicit forecast years, a constant-growth continuation is:
+
+> Terminal value at year n = FCFF in year n+1 / (discount rate minus growth)
+
+The formula only works when the discount rate is above the growth rate, and when the business reinvests enough to support that growth. Discount the terminal value back n years, not n+1.
+
+### 4. Bridge from enterprise value to equity
+
+Subtract debt and other prior claims (leases, minority interests, preference shares); add excess cash and non-operating assets; divide by diluted shares, including options and convertibles.
+
+## Worked example: a fictional manufacturer
+
+**Author's calculation.** All amounts are in Rs crore. FCFF is 80, 88, 96.8, 106.48 and 117.128 in years 1 to 5 (10% growth). The discount rate is 12%, perpetual growth after year 5 is 4%, and the needed reinvestment is already inside the FCFF numbers.
+
+| Step | Result |
+| --- | --- |
+| Year-6 FCFF (117.128 x 1.04) | 121.81 |
+| Terminal value at year 5 (121.81 / 0.08) | 1,522.66 |
+| Enterprise value (all flows discounted at 12%) | 1,208.61 |
+| Plus excess cash, minus debt (+50, -200) | 1,058.61 equity value |
+| Per share (10 crore diluted shares) | about Rs 105.86 |
+| Share of enterprise value from the terminal value | about 71.5% |
+
+Nearly three-quarters of the answer comes from years beyond the forecast. That is a warning about sensitivity, not proof that the model is right.
+
+### How much the assumptions move the answer
+
+| Discount rate | Terminal growth | Value per share |
+| --- | --- | --- |
+| 12% | 4% (base) | about Rs 105.9 |
+| 14% | 4% | about Rs 81.0 |
+| 12% | 2% | about Rs 87.3 |
+| 12% | 6% | about Rs 136.9 |
+
+<Chart
+  type="bar"
+  title="Value per share under four assumption sets (fictional company, Rs)"
+  xKey="case"
+  xLabel="Discount rate / terminal growth"
+  yLabel="Rs per share"
+  data={[
+    { case: "14% / 4%", value: 81.0 },
+    { case: "12% / 2%", value: 87.3 },
+    { case: "12% / 4%", value: 105.9 },
+    { case: "12% / 6%", value: 136.9 }
+  ]}
+  series={[{ key: "value", label: "Value per share" }]}
+  note="Author's calculation on the fictional cash flows above. A range of outcomes, not a price target."
+/>
+
+Two percentage points on either input move the answer by 20% to 30%. A single-point DCF printed to the paisa is false precision. Also check consistency: 4% perpetual growth funded at a 12% return on new capital needs about one-third of operating profit reinvested every year, forever.
+
+## Multiples: the same assumptions, compressed
+
+Multiples compare a price with a flow or a stock that belongs to the same claim. Enterprise value goes with pre-financing measures such as EBITDA or operating profit. Equity value (market capitalisation) goes with net profit or book value.
+
+### Normalise cyclical earnings
+
+**Author's calculation (fictional).** Equity value Rs 900 crore, debt Rs 200 crore and excess cash Rs 100 crore give an enterprise value of Rs 1,000 crore. On peak EBITDA of Rs 100 crore, EV/EBITDA is 10x. If sustainable mid-cycle EBITDA is Rs 70 crore, the same price is about 14.3x. Commodity, cement, metals and auto-component businesses often look cheapest at the top of their cycle.
+
+### EBITDA ignores capital intensity
+
+Two fictional companies each have EBITDA of Rs 100 crore and enterprise value of Rs 1,000 crore, so both trade at 10x. Company A needs Rs 20 crore a year of maintenance spending; B needs Rs 50 crore. After maintenance and an assumed 25% tax on operating profit (an illustration, not a statutory rate), A produces Rs 60 crore of cash and B Rs 37.5 crore. Their cash yields are 6% and 3.75%: same multiple, very different economics.
+
+### Banks: price to book needs return on equity
+
+For a bank, debt is raw material, so an industrial enterprise-value bridge misleads. A simple steady-state model gives:
+
+> P/B = (ROE minus growth) / (cost of equity minus growth)
+
+With ROE 15%, growth 5% and cost of equity 12%, modelled P/B is about 1.43x. If ROE equals the cost of equity, P/B is 1. A bank earning below its cost of equity deserves less than book value; a low P/B there is not automatically a bargain. Credit losses that are not yet recognised make reported book value itself unreliable, so read asset-quality disclosures first.
+
+### Conglomerates: sum of the parts
+
+**Author's calculation (fictional).** Segment values of Rs 600 crore and Rs 400 crore, plus Rs 50 crore excess cash, minus Rs 200 crore parent debt, minus Rs 30 crore present value of head-office costs, give Rs 820 crore of equity. Do not subtract head-office costs twice if segment values already include them, and adjust for partly owned subsidiaries.
+
+### Loss-making startups: work backwards
+
+At a fictional Rs 500 crore enterprise value and Rs 100 crore of sales, a 5x sales multiple becomes 25x operating profit only if a 20% margin is reached with no change in sales or price. At a 5% margin it becomes 100x. The multiple says nothing about the cash burned on the way, or the dilution from future funding rounds. For unlisted and pre-IPO shares, see [startup ESOPs and unlisted shares](/blog/startup-esop-unlisted-shares-india/).
+
+## What a valuation can and cannot do
+
+- It **can** show which assumptions the current price implies, and which ones you would have to believe to call it cheap.
+- It **cannot** validate its own inputs, see fraud or governance failures, or tell you when the market will agree.
+- A careful process (screen, red-flag checks, value range, position size, written kill conditions) is covered in [value traps and stock screening](/blog/value-traps-stock-screening-india/).
+
+For most investors, a low-cost broad index fund holds the whole market and avoids this work entirely; see the [mutual funds guide](/blog/mutual-funds-india-guide/).
+
+## Checklist
+
+1. Reconcile forecast cash flow with the reinvestment needed to produce that growth.
+2. Match cash flow type, discount rate and currency; keep the discount rate above long-run growth.
+3. Report the terminal value's share of enterprise value.
+4. Build the full bridge from enterprise value to equity, including dilution.
+5. Test at least two discount rates and two growth rates; present a range.
+6. For multiples, normalise the denominator, check capital intensity, and use ROE-based checks for banks.
+7. Compare the range with the price only after allowing for model error, costs and tax.
+
+## Sources
+
+- SEBI investor education pages on equity investing and research analysts.
+- BSE and NSE corporate filing portals for annual reports and financial results.
+- Aswath Damodaran's public valuation materials (NYU Stern) for the cash-flow consistency framework; this is an academic framework, not Indian law.
+- All company figures, valuations and sensitivity tables are the author's calculations on fictional inputs.
+
+Last checked on 11 December 2026.
