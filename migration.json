@@ -3,8 +3,8 @@
   "generated": "2026-12-11",
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
-    "pending": 5,
-    "merged": 253,
+    "pending": 3,
+    "merged": 264,
     "migrated": 95,
     "other": 0
   },
@@ -1585,18 +1585,18 @@
     {
       "old_path": "personal-finance-encyclopedia/book/chapters/ch080.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "what-investment-return-actually-means-india",
+      "status": "merged",
       "hub": "invest",
-      "note": "Book chapter \"Glossary and frequently asked questions\" (draft, release blocked; never published, so no old URL). Reference chapter (glossary and FAQ), not a post. Terms belong in the site glossary (lib/glossary.ts), which the site owner maintains."
+      "note": "Book chapter \"Glossary and frequently asked questions\" (draft, release blocked; never published, so no old URL). Unit and denominator pitfalls (percentage point vs percent, exact real return, balance change vs gain, coupon vs yield) merged into the return post as \"Units that get confused\". FAQ answers already covered by existing posts. Missing glossary terms (basis point, duration, yield to maturity, sequence risk and others) are for lib/glossary.ts, which the site owner maintains; not edited from the content lane."
     },
     {
       "old_path": "personal-finance-encyclopedia/book/chapters/ch081.md",
       "old_url_guess": null,
-      "new_slug": null,
-      "status": "pending",
+      "new_slug": "long-run-indian-asset-class-returns-evidence",
+      "status": "merged",
       "hub": "invest",
-      "note": "Book chapter \"Bibliography, evidence register, and research methods\" (draft, release blocked; never published, so no old URL). Reference chapter (bibliography and evidence register), not a post. Each post carries its own sources section."
+      "note": "Book chapter \"Bibliography, evidence register, and research methods\" (draft, release blocked; never published, so no old URL). The reader-facing evidence method (primary source first, separate publication, enactment and effective dates, proposal vs rule, later amendments, foreign rules stay foreign, arithmetic separate from law) merged as \"Checking a rule before you rely on it\". The bibliography itself is not a post; each post carries its own sources list."
     },
     {
       "old_path": "personal-finance-encyclopedia/book/chapters/ch082.md",
@@ -2789,6 +2789,78 @@
       "status": "merged",
       "hub": "invest",
       "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Added section \"Buying into a foreign company, not a fund: the ODI route\": ODI vs OPI definitions, resident individual operating-entity and control conditions, 400% entity limit, reporting, from the RBI OI Rules 2022 and Master Direction."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/derivatives/derivatives-fno-retail-realities.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/derivatives-fno-retail-realities/",
+      "new_slug": "fno-trading-sebi-loss-study-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). SEBI loss data, costs and tax already in the F&O post; added section \"Hedging is the one use that can make sense, and it has a price\" with a recomputed Rs 10 lakh protective-put example and the Rs 15 lakh contract-size limit."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/equities/equity-fundamental-valuation.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/equity-fundamental-valuation/",
+      "new_slug": "dcf-and-valuation-multiples-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). DCF, multiples, governance red flags and corporate actions already covered across dcf, reading-annual-report and corporate-actions posts; added \"The return-on-capital test\" (ROCE vs cost of capital, recomputed example) to the DCF post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/financial-foundations/foundations-compounding-returns.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/foundations-compounding-returns/",
+      "new_slug": "what-investment-return-actually-means-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Draft article (status drafted). CAGR, XIRR, TWR, real returns and fee drag already covered by the return and XIRR posts; added a \"Units that get confused\" table (percentage points, exact real return, balance vs gain, coupon vs yield)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/financial-foundations/foundations-risk-allocation-behavior.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/foundations-risk-allocation-behavior/",
+      "new_slug": "asset-allocation-diversification-maths-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Draft article (status drafted). Risk capacity and allocation already covered; added \"Core and satellite, and the behaviour that breaks a plan\" with six India-specific behavioural traps and counter-rules."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/mutual-funds/mf-choosing-comparing-funds.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/mf-choosing-comparing-funds/",
+      "new_slug": "index-funds-tracking-error-active-selection-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Selection checklist, base rates, risk metrics and sell rules already covered by the fund selection post and the mutual funds guide factsheet section. No edit needed."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/mutual-funds/mf-index-etf-direct-regular.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/mf-index-etf-direct-regular/",
+      "new_slug": "direct-vs-regular-mutual-fund-plans",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Direct vs regular cost maths covered here; tracking error, ETF vs index fund and iNAV covered by index-funds-tracking-error-active-selection-india. No edit needed."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/mutual-funds/mf-sip-swp-stp-goals.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/mf-sip-swp-stp-goals/",
+      "new_slug": "sip-timing-myth-and-math",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Added \"The SIP future value formula\" with the monthly-rate conversion and a recomputed Rs 10,000 x 15 years example. STP and SWP already covered by the mutual funds guide, xirr post and annuities-vs-swp post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/p2p-lending/p2p-lending-complete.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/p2p-lending-complete/",
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). RBI framework, caps, expected loss, recovery, tax and sizing already covered by the P2P rules post and p2p-platform-checks-before-lending-india. No edit needed."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/portfolio-construction/portfolio-construction-rebalancing.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/portfolio-construction-rebalancing/",
+      "new_slug": "asset-allocation-diversification-maths-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Draft article (status drafted). Bands, risk budgeting and drawdowns covered by the allocation, xirr-rebalancing and drawdowns posts; core-satellite added in this batch."
     }
   ]
 }
