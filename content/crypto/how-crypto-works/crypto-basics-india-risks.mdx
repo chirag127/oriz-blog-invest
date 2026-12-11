@@ -1,6 +1,6 @@
 ---
 title: "Crypto in India explained: how it works, the legal position, the risks and the tax in one place"
-description: "An education-only guide to crypto for Indian readers: blockchains, coins, tokens and stablecoins, the legal status in India, FIU registration of exchanges, the 30% VDA tax and 1% TDS in brief, custody and security, common scams, and how other countries regulate it."
+description: "An education-only guide to crypto for Indian readers: blockchains, consensus and what finality really means, coins, tokens and stablecoins, why equity valuation does not transfer, the legal status in India, FIU registration of exchanges, the 30% VDA tax and 1% TDS in brief, custody and security, common scams, and how other countries regulate it."
 slug: crypto-basics-india-risks
 hub: invest
 category: crypto
@@ -51,6 +51,22 @@ flowchart LR
 - **Wallet:** software or hardware that stores keys. A wallet does not "hold coins"; the coins live on the ledger.
 - **Consensus:** the method the network uses to agree on the ledger, such as proof of work (mining) or proof of stake (staking).
 
+### What "final" means on a blockchain
+
+Consensus makes rewriting history **expensive, not impossible**. To reverse confirmed transactions, an attacker must control enough mining power or staked tokens. The protection is only as strong as the cost of that attack compared with what could be stolen. Small networks with little mining power or stake have been attacked this way.
+
+**Finality** is a technical property of one network's rules. Some networks treat a transaction as final after a number of further blocks; others after validators vote. It is **not legal finality**. If you send tokens to the wrong address or to a scammer, there is no bank, ombudsman or chargeback to reverse it.
+
+### What the technology does and does not solve
+
+| A blockchain can | A blockchain cannot |
+| --- | --- |
+| Keep one shared record without a central administrator | Check anything outside its own ledger, such as whether a token's "reserves" or "backing" exist |
+| Let two parties swap tokens on the same network in one step, so neither side delivers first | Make a token valuable or scarce in a useful sense; that is a claim made by people |
+| Make tampering visible | Protect you if an exchange or custodian loses or misuses your tokens |
+
+When a project says something is "secured by the blockchain", ask which part. The ledger may be secure while the company, the bridge between networks, or the app you use is not.
+
 ## The main kinds of tokens
 
 | Type | What it is | Main risk |
@@ -79,7 +95,9 @@ flowchart LR
 | Gifts of VDAs | Can be taxable in the receiver's hands |
 | Reporting | Schedule VDA in the return |
 
-Because losses are not set off, a trader who gains Rs 1 lakh on one token and loses Rs 1 lakh on another still pays tax on Rs 1 lakh. The Tax hub has the computation and section numbers.
+Because losses are not set off, a trader who gains Rs 1 lakh on one token and loses Rs 1 lakh on another still pays tax on Rs 1 lakh. The Tax hub has the computation and section numbers. The [crypto tax and reporting summary](/blog/crypto-tax-reporting-summary-india/) shows what these rules do to a real return.
+
+**No product-level protection.** A bank deposit has DICGC cover up to Rs 5 lakh. A mutual fund has a SEBI-regulated trustee and custodian. A listed share sits in your name at a depository, with exchange investor protection funds behind broker defaults. A crypto holding has none of these. FIU-IND registration is an anti-money-laundering rule; it does not check an exchange's solvency or reserves.
 
 ## Custody: who holds the keys
 
@@ -110,7 +128,7 @@ A stablecoin can hold its value for years and then break within days if people d
 
 ## Why prices swing so much
 
-Most tokens produce no cash flow, so their price depends on demand, liquidity and sentiment. Large holders can move thin markets. Leverage on offshore exchanges amplifies falls. Large tokens have fallen more than 70% from peak several times in the past decade, and most small tokens launched in a boom lose most of their value.
+Equity valuation starts from the cash a company will pay its owners, and a share is a legal claim on what is left after creditors are paid. Most tokens have neither: no earnings, no dividends and no residual claim on any assets. So methods such as discounted cash flow or price-to-earnings ratios do not transfer to them. Without cash flows to anchor a value, the price depends on demand, liquidity and sentiment. Large holders can move thin markets. Leverage on offshore exchanges amplifies falls. Large tokens have fallen more than 70% from peak several times in the past decade, and most small tokens launched in a boom lose most of their value.
 
 ## Common crypto scams in India
 

@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 164,
-    "migrated": 71,
+    "merged": 173,
+    "migrated": 78,
     "other": 0
   },
   "items": [
@@ -1775,6 +1775,46 @@
       "note": "Handbook draft chapter (never published, so no old URL). Emergency fund and sinking fund topics already covered by emergency-fund-india and sinking-funds-irregular-expenses. Added the RBI NSFI 2025-30 two-month liquid savings anchor (verified) and the separate-pots rule with a link to the sinking funds post."
     },
     {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/mark-to-market-and-daily-settlement.mdx",
+      "old_url_guess": null,
+      "new_slug": "futures-contracts-span-peak-margin-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Merged into the existing futures margin post (another chunk had already migrated futures first principles there): daily MTM formula, telescoping sum, two-path worked example recomputed (lot 75, entry 24,000, Rs 2.7 lakh deposit, day-one loss 27.8%), option buyer vs writer treatment."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/options-calls-and-puts-payoffs.mdx",
+      "old_url_guess": null,
+      "new_slug": "options-payoffs-moneyness-time-value-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new derivatives-fno post with recomputed call and put payoff tables and break-evens; combined with the moneyness article."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/moneyness-intrinsic-and-time-value.mdx",
+      "old_url_guess": null,
+      "new_slug": "options-payoffs-moneyness-time-value-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Moneyness, intrinsic value, time value and theta folded into the options payoffs post (one topic, no duplicate)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/order-types-and-execution-on-indian-exchanges.mdx",
+      "old_url_guess": null,
+      "new_slug": "stock-market-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Order book, price-time priority, thin-book market order example (avg Rs 507.67) and stop-loss gap example added to the pillar's order types section, which already covered order types, price bands and circuit breakers."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/primary-market-ipo-process-and-asba.mdx",
+      "old_url_guess": null,
+      "new_slug": "stock-market-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Book building, ASBA blocking, Rs 5 lakh UPI limit, ICDR 35/15/50 category split, NII one-third/two-thirds split and retail lottery odds example added to the pillar's IPO section."
+    },
+    {
       "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/hallmarking-and-purity-assurance.mdx",
       "old_url_guess": null,
       "new_slug": "gold-jewellery-hallmarking-making-charges-resale-india",
@@ -1847,44 +1887,132 @@
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new reits-and-invits post: roles, assets, SPV cash flow, 90% rule, concession-life IRR recomputed (9% payout on 15 years left = about 4.0% a year)."
     },
     {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/mark-to-market-and-daily-settlement.mdx",
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/aif-categories-explained.mdx",
       "old_url_guess": null,
-      "new_slug": "futures-contracts-span-peak-margin-india",
-      "status": "merged",
-      "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Merged into the existing futures margin post (another chunk had already migrated futures first principles there): daily MTM formula, telescoping sum, two-path worked example recomputed (lot 75, entry 24,000, Rs 2.7 lakh deposit, day-one loss 27.8%), option buyer vs writer treatment."
-    },
-    {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/options-calls-and-puts-payoffs.mdx",
-      "old_url_guess": null,
-      "new_slug": "options-payoffs-moneyness-time-value-india",
+      "new_slug": "aif-categories-i-ii-iii-india",
       "status": "migrated",
       "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new derivatives-fno post with recomputed call and put payoff tables and break-evens; combined with the moneyness article."
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new sif-pms-aif post: three categories, leverage (operational 10% for 30 days, Cat III 2x NAV), Rs 1 crore ticket, Rs 20 crore corpus, 1,000-investor cap (verified against SEBI regulations and master circular), J-curve illustration, PPM fee checks. Links to pms-aif-sif-india-compared, which keeps the product comparison."
     },
     {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/moneyness-intrinsic-and-time-value.mdx",
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/annual-portfolio-review-checklist.mdx",
       "old_url_guess": null,
-      "new_slug": "options-payoffs-moneyness-time-value-india",
-      "status": "merged",
+      "new_slug": "annual-portfolio-review-checklist-india",
+      "status": "migrated",
       "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Moneyness, intrinsic value, time value and theta folded into the options payoffs post (one topic, no duplicate)."
+      "note": "Arthanomy article (no old URL recorded, same reason as other arthanomy rows). Rewritten as a new sip-and-portfolio-review post: document list, fixed six-step order, recomputed drift table on Rs 40 lakh, cost and tax-date checks, paperwork decay and decision log."
     },
     {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/order-types-and-execution-on-indian-exchanges.mdx",
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/atal-pension-yojana.mdx",
       "old_url_guess": null,
-      "new_slug": "stock-market-india-guide",
-      "status": "merged",
+      "new_slug": "atal-pension-yojana-india",
+      "status": "migrated",
       "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Order book, price-time priority, thin-book market order example (avg Rs 507.67) and stop-loss gap example added to the pillar's order types section, which already covered order types, price bands and circuit breakers."
+      "note": "Arthanomy article (no old URL recorded). Rewritten as a new ups-and-government-pensions post with the figures the old article left out: age 18 to 40, income-tax payers excluded from 1 Oct 2022, contribution chart (PFRDA/PIB), nominee corpus Rs 1.7 to 8.5 lakh, late charges, co-contribution history and an inflation table (author's calculation)."
     },
     {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/primary-market-ipo-process-and-asba.mdx",
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/blockchain-basics-for-investors.mdx",
       "old_url_guess": null,
-      "new_slug": "stock-market-india-guide",
+      "new_slug": "crypto-basics-india-risks",
       "status": "merged",
       "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Book building, ASBA blocking, Rs 5 lakh UPI limit, ICDR 35/15/50 category split, NII one-third/two-thirds split and retail lottery odds example added to the pillar's IPO section."
+      "note": "Arthanomy article (no old URL recorded). Folded into the crypto basics post (education only, sensitive): consensus makes rewriting expensive not impossible, technical vs legal finality, what a ledger can and cannot verify."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/crypto-assets-in-india-an-orientation.mdx",
+      "old_url_guess": null,
+      "new_slug": "crypto-basics-india-risks",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (no old URL recorded). Topic already covered by crypto-basics-india-risks; added the no-product-level-protection comparison and why equity valuation frameworks do not transfer. VDA tax stays a summary with links (Tax hub boundary)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/treasury-bills-as-the-risk-free-anchor.mdx",
+      "old_url_guess": null,
+      "new_slug": "treasury-bills-sdl-retail-direct-auction-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new bonds-and-gsecs post: three T-bill yield conventions recomputed (5.54%, 5.70%, 5.82% on Rs 98.60), auction reading order, FD comparison on effective yield."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/rbi-retail-direct-bidding-walkthrough.mdx",
+      "old_url_guess": null,
+      "new_slug": "treasury-bills-sdl-retail-direct-auction-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the T-bill and SDL post: non-competitive bidding at weighted average, Rs 10,000 minimum, 5% segment cap and Rs 2 crore per-bid limit (RBI notification), clean plus accrued interest debit example."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/state-development-loans-yield-question.mdx",
+      "old_url_guess": null,
+      "new_slug": "treasury-bills-sdl-retail-direct-auction-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the T-bill and SDL post: SDL spread drivers, 10-year price example recomputed with half-yearly coupons (Rs 982.43 at 7.25%)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/ultra-short-duration-funds.mdx",
+      "old_url_guess": null,
+      "new_slug": "ultra-short-and-short-duration-funds-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new debt-and-liquid-funds post: SEBI Macaulay duration bands (unchanged in the 26 Feb 2026 circular), four risks, rate and credit scenarios, maturity ladder, slab-rate tax."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/short-duration-funds-sweet-spot.mdx",
+      "old_url_guess": null,
+      "new_slug": "ultra-short-and-short-duration-funds-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the ultra-short and short-duration post: 1 to 3 year band, duration sensitivity and the yield-as-compensation argument."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/reading-a-bond-information-memorandum.mdx",
+      "old_url_guess": null,
+      "new_slug": "reading-bond-im-secured-unsecured-debentures-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new bonds-and-gsecs post: reading order, buried items, covenants, use of proceeds, security cover recovery example recomputed (1.20x cover gives 66.5% recovery)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/secured-versus-unsecured-debentures.mdx",
+      "old_url_guess": null,
+      "new_slug": "reading-bond-im-secured-unsecured-debentures-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the bond IM post: fixed vs floating and pari passu charges, MCA charge registration, IBC section 53 waterfall."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/risk-and-return-definitions.mdx",
+      "old_url_guess": null,
+      "new_slug": "risk-volatility-sharpe-ratio-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new goals-and-asset-allocation post: four meanings of risk, risk-free anchor, Sharpe ratio caveats."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/risk-as-the-price-of-return.mdx",
+      "old_url_guess": null,
+      "new_slug": "risk-volatility-sharpe-ratio-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the risk and Sharpe post: risk premia, unpaid risks, risk vs uncertainty, why safe high returns are a red flag."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/standard-deviation-as-volatility.mdx",
+      "old_url_guess": null,
+      "new_slug": "risk-volatility-sharpe-ratio-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the risk and Sharpe post: 12-month example recomputed (2.94% monthly, about 10.20% annualised), square-root-of-time caveat."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/sharpe-ratio-and-reward-per-risk.mdx",
+      "old_url_guess": null,
+      "new_slug": "risk-volatility-sharpe-ratio-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the risk and Sharpe post: 5-year two-fund example recomputed (Sharpe 0.34 vs 1.65 at 6.5% risk-free), traps table."
     }
   ]
 }
