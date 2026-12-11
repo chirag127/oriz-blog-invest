@@ -120,6 +120,23 @@ If an issuer can redeem a bond early, quoting YTM overstates what you earn when 
   note="Author's calculation for a non-callable bond paying Rs 8,000 annually for 3 years plus Rs 1,00,000 at maturity."
 />
 
+### How far the duration estimate can be trusted
+
+Modified duration is the first term of a series. It assumes a parallel shift in yields and fixed cash flows. Because the price-yield curve bends (convexity), the duration-only estimate always sits **below** the true price: it overstates losses when yields rise and understates gains when they fall. **Author's calculation** on the same 3-year 8% bond, starting at Rs 95,026.30 (10% yield):
+
+| Yield move | Exact price | Duration-only estimate | Error | Duration plus convexity |
+| --- | --- | --- | --- | --- |
+| +1 point (to 11%) | Rs 92,668.86 | Rs 92,626.98 | -Rs 42 | Rs 92,669.45 |
+| +3 points (to 13%) | Rs 88,194.24 | Rs 87,828.34 | -Rs 366 | Rs 88,210.63 |
+| -3 points (to 7%) | Rs 1,02,624.32 | Rs 1,02,224.25 | -Rs 400 | Rs 1,02,606.54 |
+
+For a 1-point move on a short bond the error is tiny. For moves of several points, or for long bonds, add the convexity term or simply reprice the bond.
+
+Two further limits:
+
+- **Bonds with options** (callable, puttable, step-up) change their cash flows when rates move. Use **effective duration**, worked out from prices under shocked yields; for some callable structures it shrinks sharply as rates fall.
+- **Spread risk is separate.** Duration measures sensitivity to the bond's whole yield. A corporate bond can fall because its credit spread widened while government yields did not move at all.
+
 ### Where simple duration breaks down
 
 Duration assumes a neat parallel shift in the yield curve and fixed cash flows. In real markets:
@@ -169,6 +186,21 @@ If you use Indian debt mutual funds instead of single bonds, SEBI requires every
 | **Class III:** Any MD (above 3 years) | **A-III** (high rate risk, high credit quality; e.g. gilt funds) | **B-III** | **C-III** (highest max risk) |
 
 Match the cell to your goal: emergency reserves and under-3-year money belong in high-credit, short-duration cells (such as A-I or B-I), not C-III. For debt fund taxation (slab rate for funds acquired on or after 1 April 2023), see the [mutual funds guide](/blog/mutual-funds-india-guide/) and the Tax hub's [capital gains guide](/blog/tax/capital-gains-tax-india-2026-27/).
+
+## Why duration sits below maturity, and how the coupon moves it
+
+Macaulay duration is a present-value-weighted average of the times at which cash arrives. The weights are each cash flow's share of the price, and they add up to one. A zero-coupon bond pays everything at maturity, so its duration equals its maturity. Any coupon pulls the average earlier.
+
+**Author's calculation.** Five-year bonds with annual coupons, all priced at a 10% yield:
+
+| Coupon | Price per Rs 100 | Macaulay duration |
+| --- | --- | --- |
+| 0% | Rs 62.09 | 5.00 years |
+| 5% | Rs 81.05 | 4.49 years |
+| 10% | Rs 100.00 | 4.17 years |
+| 15% | Rs 118.95 | 3.95 years |
+
+A smaller coupon or a longer maturity lengthens duration, but not in proportion: doubling a bond's life does not double its interest-rate sensitivity. Duration is a first-order measure for a small parallel shift in yields with fixed cash flows. For callable or prepayable bonds the cash flows change with rates, so Macaulay duration loses its meaning and **effective duration**, computed from prices after shocking yields up and down, should be used instead.
 
 ## Checklist before buying a bond or debt fund
 

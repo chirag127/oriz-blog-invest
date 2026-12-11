@@ -4,7 +4,7 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 177,
+    "merged": 182,
     "migrated": 79,
     "other": 0
   },
@@ -2053,6 +2053,46 @@
       "status": "migrated",
       "hub": "invest",
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new market-scams post: PFUTP framing, three phases, fictional price/volume/shareholding table recomputed (Rs 40 to 95 to 45), ASM/GSM, SEBI Telegram scalping orders, checklist."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/modified-duration-as-price-sensitivity.mdx",
+      "old_url_guess": null,
+      "new_slug": "bond-pricing-duration-credit-risk-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Duration-only vs exact vs convexity-corrected error table recomputed on the post's 3-year 8% bond (+1, +3, -3 points), effective duration for option bonds and spread risk added to the duration section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/money-market-funds-and-maturity-caps.mdx",
+      "old_url_guess": null,
+      "new_slug": "ultra-short-and-short-duration-funds-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Money market fund one-year per-instrument ceiling vs ultra-short average band, policy-rate pass-through and a fictional 3% CP write-down (about 5.1 months of accrual) added to the duration bands section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/money-market-versus-capital-market-instruments.mdx",
+      "old_url_guess": null,
+      "new_slug": "treasury-bills-sdl-retail-direct-auction-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). One-year money market vs capital market boundary, RBI CP/CD 7-day to 1-year tenors, cash-management vs investment framing and quote-convention warning added as a new section in the T-bill post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/ncd-coupon-mechanics-and-tds.mdx",
+      "old_url_guess": null,
+      "new_slug": "reading-bond-im-secured-unsecured-debentures-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Coupon on face value, record date and accrued interest (Rs 73.97 example), periodic vs cumulative, TDS 10% above Rs 10,000 on listed debentures and post-tax yield table (6.19% / 7.13%) added to the debenture post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nominal-returns-and-the-inflation-toll.mdx",
+      "old_url_guess": null,
+      "new_slug": "inflation-and-real-returns-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Nominal-costs-tax-inflation sequence and a 20-year 7% FD example recomputed (real -0.18% a year; Rs 1 lakh to Rs 2.56 lakh nominal, Rs 96,600 real) added to the post's nominal vs real section."
     }
   ]
 }
