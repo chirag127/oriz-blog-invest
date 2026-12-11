@@ -24,4 +24,5 @@ generated:
 - CI (`.github/workflows/ci.yml`) runs install, typecheck, lint, test, build and budget on push and PR.
 - Deploy (`.github/workflows/deploy.yml`) runs on push to `main` and needs repo secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
 - On workers.dev the site lives at `/blog/tax/` because of `assets.base_path`; the bare root returns 404.
+- `.gitattributes` forces LF. Without it, a fresh clone on Windows with `core.autocrlf=true` checks out CRLF and `pnpm lint` (Biome format) fails on every file.
 - A raw `<` followed by `=` or a digit in MDX prose or tables breaks the MDX compiler. Write `≤` or `&lt;=`. Inside code blocks and mermaid it is fine.
