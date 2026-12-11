@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 238,
-    "migrated": 89,
+    "merged": 247,
+    "migrated": 92,
     "other": 0
   },
   "items": [
@@ -2621,6 +2621,102 @@
       "status": "merged",
       "hub": "invest",
       "note": "Arthanomy article (no old URL recorded). Two-asset formula was already covered; added an N-asset volatility table recomputed at 20% volatility and 0.3 correlation (floor about 11%) and the point that diversification lowers risk, not expected return."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/alternatives/alternatives-aif-category-selection-guide.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/alternatives-aif-category-selection-guide/",
+      "new_slug": "aif-categories-i-ii-iii-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Category-by-category mandate, leverage, tenure and tax already covered by the AIF categories post; fee-stack arithmetic moved to aif-fees-hurdle-carry-waterfall-india. No edit to the categories post (another agent owns it)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/alternatives/alternatives-aif-waterfall-economics.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/alternatives-aif-waterfall-economics/",
+      "new_slug": "aif-fees-hurdle-carry-waterfall-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Rewritten as its own post: fee base, 8% hurdle, catch-up, 80/20, clawback and escrow, with a recomputed Rs 1 crore 2.5x/7-year waterfall (100% vs no catch-up) and a below-hurdle case."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/alternatives/alternatives-hnw-pms-aif-sif-selection.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/alternatives-hnw-pms-aif-sif-selection/",
+      "new_slug": "investing-10-lakh-to-1-crore-capital-ladder-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Rung selection and fee-decay test folded into the capital ladder post (when each rung is worth considering, the test a higher rung must pass)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/alternatives/alternatives-pms-aif-private.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/alternatives-pms-aif-private/",
+      "new_slug": "pms-aif-sif-india-compared",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Overview already covered; added a structured products and market-linked debenture callout (credit risk, slab-rate tax from April 2023)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/alternatives/alternatives-pms-sif-aif-after-tax-wedge.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/alternatives-pms-sif-aif-after-tax-wedge/",
+      "new_slug": "pms-aif-sif-india-compared",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Added section \"The after-tax wedge\": Rs 1 crore at 14% gross for 10 years, index vs SIF vs PMS vs PMS with trade tax, recomputed."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/alternatives/alternatives-pre-ipo-unlisted-equity-hni.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/alternatives-pre-ipo-unlisted-equity-hni/",
+      "new_slug": "alternative-investments-high-return-claims-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Added ICDR Regulation 17 six-month lock-in, 12.5% LTCG after 24 months, and a fictional lock-in loss example to the unlisted and pre-IPO section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/alternatives/alternatives-sif-specialized-funds.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/alternatives-sif-specialized-funds/",
+      "new_slug": "sif-specialized-investment-funds-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Rewritten as its own post from SEBI primary sources: Rs 10 lakh per PAN, accredited investor exemption, active breach (freeze, 30 days, auto-redeem) and passive breach rules, seven strategy categories, 25% unhedged short limit, tax summary. Old tax claim (equity LTCG above Rs 1 lakh, STCG at slab) corrected to tax year 2026-27 rules."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/alternatives/alternatives-sif-strategy-families-deep-dive.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/alternatives-sif-strategy-families-deep-dive/",
+      "new_slug": "sif-specialized-investment-funds-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Seven strategy families (now the SEBI-listed category names), ISID reading points, long-short payoff table (recomputed for 100% long plus 25% short) and sleeve-sizing test folded into the SIF post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/personal-finance/pf-capital-ladder-10l-to-1cr.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/pf-capital-ladder-10l-to-1cr/",
+      "new_slug": "investing-10-lakh-to-1-crore-capital-ladder-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Rewritten as its own post: SEBI thresholds, time-to-threshold table recomputed (Rs 10 lakh plus Rs 50,000 SIP at 10% and 12%, and with 10% step-up), surcharge note linking the Tax hub."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/personal-finance/pf-capital-inflow-migration.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/pf-capital-inflow-migration/",
+      "new_slug": "investing-10-lakh-to-1-crore-capital-ladder-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Lump-sum routing rules and the fictional bonus plus ESOP inflow plan folded into \"Routing new money: a migration plan\"."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/personal-finance/pf-corpus-allocation-blender.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/pf-corpus-allocation-blender/",
+      "new_slug": "investing-10-lakh-to-1-crore-capital-ladder-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Risk-grade sleeve mix and which avenues are open at each corpus folded into the risk-grade and rung tables."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/personal-finance/pf-wealth-plan-10-lakh.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/pf-wealth-plan-10-lakh/",
+      "new_slug": "investing-10-lakh-to-1-crore-capital-ladder-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Draft article (status drafted in its registry). Three risk grades for Rs 10 lakh, crash test recomputed, SIP scaling and growth path folded into the capital ladder post."
     }
   ]
 }

@@ -1,0 +1,121 @@
+---
+title: "AIF fees in India: management fee, hurdle, catch-up and carried interest, worked through a distribution waterfall"
+description: "How the money from a closed-ended Category I or II AIF is split between investors and the manager: the management fee base, the 8% hurdle, the GP catch-up, the 80/20 carry split and clawback, with a worked Rs 1 crore example and the terms worth reading in the PPM."
+slug: aif-fees-hurdle-carry-waterfall-india
+hub: invest
+category: mutual-funds
+subcategory: sif-pms-aif
+tags: [aif, carried-interest, hurdle-rate, fees, private-equity, waterfall, sebi]
+type: supporting
+tldr: "A closed-ended AIF usually charges a yearly management fee and takes a share of profits, called carried interest, only after investors get their capital back plus a preferred return (the hurdle). A common pattern is a 2% fee, an 8% compounded hurdle, a catch-up to the manager and then an 80/20 split. In our fictional Rs 1 crore example that returns 2.5 times in 7 years, a 100% catch-up leaves the investor Rs 2.20 crore (about 11.9% a year) against 14.0% gross; without a catch-up the investor keeps Rs 2.34 crore (about 12.9%). If the fund misses the hurdle, the manager earns no carry. Read the fee base, hurdle, catch-up, clawback and escrow terms before you commit."
+author: Chirag Singhal
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+ymyl: true
+sensitive: false
+sources:
+  - https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792668513871.pdf
+  - https://www.sebi.gov.in/sebi_data/attachdocs/1471519155273.pdf
+  - https://www.incometaxindia.gov.in/
+  - https://www.sec.gov/
+---
+
+<Callout type="warning" title="Not investment advice">
+This post explains how AIF fee terms work, with a fictional fund. It does not name or recommend any AIF or manager. Real terms differ from fund to fund and are set in each fund's private placement memorandum (PPM) and contribution agreement. The author, Chirag Singhal, is not a SEBI-registered investment adviser. Last checked on 11 December 2026.
+</Callout>
+
+## In short
+
+- An AIF manager (the GP) is paid in two ways: a **management fee** every year and **carried interest** (a share of profits) at the end.
+- Carry is paid only after investors (LPs) get back their **capital** and a **preferred return**, often 8% a year compounded.
+- The **catch-up** decides how fast the manager reaches its full profit share after the hurdle. A 100% catch-up favours the manager.
+- A **clawback** and an **escrow** protect you if the manager was paid carry early and the fund later falls short.
+- The gross multiple in a pitch is not your return. Ask for net IRR to investors after all fees.
+
+The categories themselves are explained in [AIF categories I, II and III](/blog/aif-categories-i-ii-iii-india/). This post is about how the money is split.
+
+## The four steps in the order money flows
+
+```mermaid
+flowchart TD
+  A[Fund sells investments and has cash to distribute] --> B[Step 1: return LPs' contributed capital]
+  B --> C[Step 2: pay LPs the preferred return, for example 8% a year]
+  C --> D[Step 3: catch-up to the GP until it has its share of profits]
+  D --> E[Step 4: split the rest, for example 80% LP and 20% GP]
+```
+
+| Term | What it means | Where it varies |
+| --- | --- | --- |
+| Management fee | A yearly charge, often around 2%, plus GST | Charged on committed capital, on invested capital, or on NAV |
+| Hurdle (preferred return) | Minimum return to LPs before any carry | Often 8%; some funds have none |
+| Catch-up | Share of profits the GP takes right after the hurdle | 100%, 50% or none |
+| Carried interest | GP's share of profits after the hurdle and catch-up | Often 20% |
+| Clawback | GP returns excess carry if the fund ends below the hurdle | Strong or weak drafting; may be backed by escrow |
+
+The **fee base** matters a lot early in a fund's life. A fee on committed capital charges you on money not yet drawn.
+
+## Worked example: Rs 1 crore, 2.5 times in 7 years
+
+Fictional assumptions: you commit and contribute Rs 1 crore at the start. After management fees and expenses, the fund returns **Rs 2.5 crore** to the waterfall in year 7. Hurdle 8% compounded, carry 20%.
+
+| Step | 100% catch-up | No catch-up |
+| --- | --- | --- |
+| 1. Capital back to you | Rs 1.00 crore | Rs 1.00 crore |
+| 2. Preferred return (Rs 1 crore x (1.08^7 - 1)) | Rs 71.4 lakh | Rs 71.4 lakh |
+| 3. Catch-up to the GP | Rs 17.8 lakh | None |
+| 4. Remaining profit | Rs 60.8 lakh | Rs 78.6 lakh |
+| Your 80% of step 4 | Rs 48.6 lakh | Rs 62.9 lakh |
+| GP's 20% of step 4 | Rs 12.2 lakh | Rs 15.7 lakh |
+| **You receive** | **Rs 2.20 crore** | **Rs 2.34 crore** |
+| GP carry in total | Rs 30.0 lakh | Rs 15.7 lakh |
+| Your yearly return | about 11.9% | about 12.9% |
+| Gross yearly return to the waterfall | about 14.0% | about 14.0% |
+
+Author's calculation. With a 100% catch-up, the GP ends up with exactly 20% of the total Rs 1.5 crore profit. Without one, the GP gets 20% only of the profit above the hurdle.
+
+Now change one input: the fund returns **1.6 times** instead. Because 1.08^7 is about 1.71, the fund has not cleared the hurdle. You get the full Rs 1.6 crore (about 6.9% a year) and the GP earns **no carry**, only the fees already paid. That is the alignment carry is meant to create.
+
+## Why the gross multiple misleads
+
+A pitch may say "2.5x gross". Three things sit between that and your bank account:
+
+1. **Fees already taken** before the waterfall: management fees, GST and fund expenses over 7 years.
+2. **Carry**, which in the example cut your yearly return by about 2 points.
+3. **Timing**: money drawn in instalments and returned in pieces has an IRR different from a simple multiple. Ask for net IRR to LPs and the net multiple (sometimes called TVPI or DPI) on paid-in capital.
+
+## Clawback and escrow
+
+If a fund pays carry on early exits and later investments do badly, the GP may have been overpaid. A **clawback** requires it to give that back. Ask:
+
+- Is the clawback calculated at the end of the fund, on the whole portfolio?
+- Is part of each carry payment held in **escrow** until the fund winds up?
+- Is the clawback net of tax the GP already paid? That can shrink what you recover.
+
+## Tax in one line
+
+Category I and II AIFs are pass-through for most income, so you are taxed on your share of the fund's gains and income as if you earned them; the fund deducts TDS on income it credits to you. Category III is generally taxed at the fund level. The Tax hub's [capital gains guide](/blog/tax/capital-gains-tax-india-2026-27/) covers rates.
+
+## India and the world
+
+The same "2 and 20" pattern, with an 8% preferred return and a GP catch-up, is standard in US and European private equity. US investors face the same questions about fee base, catch-up and clawback, and US regulators have repeatedly found fee and expense disclosure problems at private fund advisers. Long-run studies of private equity show wide dispersion between managers, so the manager matters more than the category.
+
+## Checklist before you sign
+
+1. What is the fee base in the investment period and after it?
+2. What are the hurdle, catch-up and carry, and is carry calculated on the whole fund or deal by deal?
+3. Is there a clawback, and how much carry sits in escrow?
+4. What net IRR and net multiple did the manager's earlier funds deliver to investors?
+5. How much does the GP commit from its own money?
+6. What expenses are charged to the fund on top of the fee?
+
+Related: [PMS, AIF and SIF compared](/blog/pms-aif-sif-india-compared/), [AIF categories I, II and III](/blog/aif-categories-i-ii-iii-india/) and [what an investment return actually means](/blog/what-investment-return-actually-means-india/).
+
+## Sources
+
+- SEBI (Alternative Investment Funds) Regulations, 2012, as amended (October 2026 consolidated text), and SEBI's AIF FAQs.
+- Income Tax Department for pass-through taxation of Category I and II AIFs.
+- SEC for US private fund adviser practice.
+- The waterfall example is the author's calculation on stated assumptions.
+
+Last checked on 11 December 2026.
