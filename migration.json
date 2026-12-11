@@ -3,10 +3,10 @@
   "generated": "2026-12-11",
   "scope": "Every old item that belongs to the tax hub, from oriz-site src/content/library, oriz-site content/blog and personal-finance-encyclopedia legacy. Old repos were read only; nothing was deleted.",
   "counts": {
-    "merged": 39,
+    "merged": 41,
     "pending": 0,
-    "migrated": 22,
-    "total": 61
+    "migrated": 26,
+    "total": 67
   },
   "items": [
     {
@@ -496,6 +496,54 @@
       "new_slug": "gift-city-ifsc-funds-tax",
       "status": "migrated",
       "note": "Rewritten: fund-level vs investor-level tax, TCS, Schedule FA, section 76 comparison; live scheme list dropped as it changes."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-surcharge-cess-high-income.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-surcharge-cess-high-income/",
+      "new_slug": "surcharge-cess-high-income-tax-india",
+      "status": "migrated",
+      "note": "Rewritten: surcharge bands both regimes, 15% cap on gains and dividends, marginal relief worked at 51 lakh, effective rates recomputed."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-loss-harvesting.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-loss-harvesting/",
+      "new_slug": "capital-loss-set-off-carry-forward-harvesting",
+      "status": "migrated",
+      "note": "Rewritten: set-off table, 8-year rule with on-time return, intraday and F&O, rebate trap, harvesting routine."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-huf-wealth-structure.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-huf-wealth-structure/",
+      "new_slug": "huf-tax-india-gifts-clubbing",
+      "status": "migrated",
+      "note": "Rewritten: HUF slabs, no rebate, what income may sit in it, clubbing, Vineeta Sharma, partition, filing."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-huf-second-slab-gifting-high-income.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-huf-second-slab-gifting-high-income/",
+      "new_slug": "huf-tax-india-gifts-clubbing",
+      "status": "merged",
+      "note": "Second-slab value, gifting rules and HUF advance tax merged as sections."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-esop-stock-grants.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-esop-stock-grants/",
+      "new_slug": "esop-tax-india-listed-unlisted-startup",
+      "status": "migrated",
+      "note": "Rewritten for Indian-company ESOPs; foreign RSU parts already in foreign-shares-rsu-espp-tax-india."
+    },
+    {
+      "old_repo": "personal-finance-encyclopedia",
+      "old_path": "dhanpedia/src/content/taxation/tax-esop-vesting-tax-walkthrough.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/tax-esop-vesting-tax-walkthrough/",
+      "new_slug": "esop-tax-india-listed-unlisted-startup",
+      "status": "merged",
+      "note": "FMV rules, startup deferral (48 months per department schedule; old 60-month claim dropped) and worked examples merged; numbers recomputed."
     }
   ]
 }
