@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 247,
-    "migrated": 92,
+    "merged": 253,
+    "migrated": 95,
     "other": 0
   },
   "items": [
@@ -2717,6 +2717,78 @@
       "status": "merged",
       "hub": "invest",
       "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Draft article (status drafted in its registry). Three risk grades for Rs 10 lakh, crash test recomputed, SIP scaling and growth path folded into the capital ladder post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/fixed-income/fixed-income-nbfc-debentures.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/fixed-income-nbfc-debentures/",
+      "new_slug": "ncd-non-convertible-debentures-nbfc-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Rewritten as its own post: coupon as G-Sec yield plus spread, YTM at premium and discount recomputed, seven-point NBFC issuer checklist, expected-loss example, listed vs unlisted debenture tax (section 50AA), TDS from April 2023, Rs 10,000 face value and OBPPs. No platform named."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/fixed-income/fixed-income-bonds-credit.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/fixed-income-bonds-credit/",
+      "new_slug": "bond-pricing-duration-credit-risk-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Price-yield, YTM, duration, convexity, credit spreads and PRC matrix already covered in the bond pricing post (with recomputed numbers); G-Sec and SDL access routes covered by bonds-gsecs-rbi-retail-direct-india. No edit needed."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/gold-commodities/gold-silver-commodities.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/gold-silver-commodities/",
+      "new_slug": "silver-etf-silver-investing-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Silver half rewritten as its own post (SEBI 2021 silver ETF norms, FoF, physical silver, industrial demand, rupee effect recomputed, post-July-2024 tax). Gold routes already in gold-investment-options-india, which now links the silver post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/government-schemes/govt-small-savings-schemes.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/govt-small-savings-schemes/",
+      "new_slug": "small-savings-schemes-india-compared",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Added APY, PMSBY and PMJJBY section with late-2026 eligibility and premiums (PIB). PPF, SCSS, SSY, NSC, KVP rates already current (Oct-Dec 2026); EPF and NPS covered by the retirement guide. Old KVP expansion error not carried over."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/government-schemes/govt-sovereign-gold-bonds.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/govt-sovereign-gold-bonds/",
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). SGB mechanics, discontinuation, secondary-market route and the 1 April 2026 original-subscriber exemption rule already covered in the gold post. No edit needed."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/international/international-fof-gift-city-lrs.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/international-fof-gift-city-lrs/",
+      "new_slug": "gift-city-ifsc-funds-global-investing-route-india",
+      "status": "migrated",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Rewritten as its own post: SEBI overseas caps (USD 7 billion industry, USD 1 billion per fund, ETF USD 1 billion and USD 300 million), IFSCA resident LRS eligibility, TCS, recomputed three-route cost comparison. No scheme or AMC named."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/international/international-gift-city-live-scheme-comparison.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/international-gift-city-live-scheme-comparison/",
+      "new_slug": "gift-city-ifsc-funds-global-investing-route-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Named-scheme table dropped (YMYL no-naming rule); the tax-treatment conflict between fund-level and investor-level structures kept as a \"settle this first\" section; route decision merged."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/international/international-investing-lrs.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/international-investing-lrs/",
+      "new_slug": "lrs-us-stocks-investing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). LRS limits, routes, FX risk and reporting already covered by the LRS post, which now links the GIFT City post."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/dhanpedia/src/content/international/international-odi-route-eligibility.mdx",
+      "old_url_guess": "https://chirag127.github.io/dhanpedia/articles/international-odi-route-eligibility/",
+      "new_slug": "lrs-us-stocks-investing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "DhanPedia article (GitHub Pages project site under /dhanpedia, route articles/[id]; URL responded 301 to the trailing-slash form on 2026-12-11; indexing not checked). Added section \"Buying into a foreign company, not a fund: the ODI route\": ODI vs OPI definitions, resident individual operating-entity and control conditions, 400% entity limit, reporting, from the RBI OI Rules 2022 and Master Direction."
     }
   ]
 }
