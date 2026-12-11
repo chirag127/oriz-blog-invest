@@ -4,7 +4,7 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 221,
+    "merged": 232,
     "migrated": 89,
     "other": 0
   },
@@ -2485,6 +2485,94 @@
       "status": "merged",
       "hub": "invest",
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Hallmarking scope for coins and bars (BIS-approved refinery 999/995), premium over spot with the 15% customs duty from May 2026, and a flat-price five-year round trip recomputed (loss 12.6%, break-even +14.4%, ETF about -3%) added to the jewellery, coins and bars section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/rbi-p2p-licensing-framework.mdx",
+      "old_url_guess": null,
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the P2P rules post as a new section: what the NBFC-P2P licence does and does not mean, FD vs P2P table, Rs 5 lakh example recomputed (10.0% before tax, 6.1% after 30% tax, about 1.0% real)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/reading-an-annual-report-for-investors.mdx",
+      "old_url_guess": null,
+      "new_slug": "reading-annual-report-red-flags",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the annual report post: profit-to-operating-cash rebuild (Rs 100 crore profit to Rs 50 crore cash), segment disclosures, five cross-checks."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/real-versus-nominal-returns.mdx",
+      "old_url_guess": null,
+      "new_slug": "inflation-and-real-returns-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the inflation post: exact vs subtracted real return over 20 years recomputed (1.93 vs 1.99; exact real rate 3.35%), order of deductions."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/rebalancing-arithmetic-and-drift.mdx",
+      "old_url_guess": null,
+      "new_slug": "xirr-twr-portfolio-return-rebalancing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the XIRR and rebalancing post: drift and trade formulas, two-year 60/40 band breach example recomputed (68.4%, Rs 1,15,416 to move)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/reit-structure-explained.mdx",
+      "old_url_guess": null,
+      "new_slug": "reits-invits-sm-reits-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the REIT post: sponsor, manager, trustee and unitholder roles, manager fee basis."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/reit-unit-economics-and-distributions.mdx",
+      "old_url_guess": null,
+      "new_slug": "reits-invits-sm-reits-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the REIT post: rent to NDCF table (Rs 70 crore, 90% minimum, DPU Rs 1.00), reading DPU and return of capital."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/sebi-registration-checks-before-investing.mdx",
+      "old_url_guess": null,
+      "new_slug": "investment-scams-red-flags-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the scams post: INA, INH, INZ and INP prefixes, ten-minute register check, three forms of borrowed registration."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/sizing-a-gold-allocation.mdx",
+      "old_url_guess": null,
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the gold options post: sizing and rebalancing a gold sleeve, 90/10 rebalancing example recomputed (16.7% drift, Rs 60,000 to move), vehicle friction."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/sovereign-gold-bonds-in-detail.mdx",
+      "old_url_guess": null,
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the gold options post SGB section: SGB vs physical bar table (2.5% interest, Rs 14,000 over 8 years), redemption price link, thin exchange trading. No new issues since Feb 2024 already covered."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/t-plus-one-settlement-and-what-changed.mdx",
+      "old_url_guess": null,
+      "new_slug": "trade-settlement-demat-clearing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the settlement post: T+1 completed 27 Jan 2023, optional T+0 beta from 28 Mar 2024, business-day table, what changed and what did not."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/tracking-a-company-through-corporate-actions.mdx",
+      "old_url_guess": null,
+      "new_slug": "corporate-actions-bonus-split-demerger-buyback",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the corporate actions post: three records that must agree, ISIN-first ledger example, reconciliation routine."
     }
   ]
 }
