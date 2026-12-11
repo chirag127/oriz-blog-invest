@@ -4,8 +4,8 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 186,
-    "migrated": 80,
+    "merged": 195,
+    "migrated": 79,
     "other": 0
   },
   "items": [
@@ -2095,44 +2095,108 @@
       "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Nominal-costs-tax-inflation sequence and a 20-year 7% FD example recomputed (real -0.18% a year; Rs 1 lakh to Rs 2.56 lakh nominal, Rs 96,600 real) added to the post's nominal vs real section."
     },
     {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nps-allocation-and-auto-choice.mdx",
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/emergency-fund-sizing.mdx",
       "old_url_guess": null,
-      "new_slug": "nps-asset-classes-active-vs-auto-choice-india",
-      "status": "migrated",
-      "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Rewritten as a new NPS post: active choice caps (75% to 50, tapering to 50% at 60+), LC25/LC50/LC75/BLC glide paths, October 2025 MSF up to 100% equity, four allocation switches and one manager switch a year; combined with the asset-classes article."
-    },
-    {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nps-asset-classes-e-c-g-a.mdx",
-      "old_url_guess": null,
-      "new_slug": "nps-asset-classes-active-vs-auto-choice-india",
+      "new_slug": "emergency-fund-india",
       "status": "merged",
       "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Four NPS mandates (E, C, G, A up to 5%) and blended-return example (9.40% / 10.20% / 8.55%) folded into the new NPS asset-classes and allocation post."
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the emergency fund post: why a credit line cannot be the reserve, the reserve's opportunity cost priced (about Rs 20,900 a year on Rs 4.64 lakh), links to liquid funds and drawdowns. The rupee-realism version of this topic was already mapped here."
     },
     {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/nps-tier-one-architecture.mdx",
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/epf-contributions-and-withdrawals.mdx",
       "old_url_guess": null,
-      "new_slug": "nps-tier-1-tier-2-exit-rules",
+      "new_slug": "epf-vpf-withdrawal-rules-india",
       "status": "merged",
       "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). PRAN portability across sectors and full entity chain (PoP, CRA, Trustee Bank, Pension Funds, Custodian, NPS Trust) added to the existing NPS Tier 1 vs Tier 2 post."
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the EPF post: UAN belongs to the member, transfer vs withdraw on job change, Rs 3 lakh left 30 years at 8.25% = about Rs 32.4 lakh."
     },
     {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/pfrda-and-pension-regulation.mdx",
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/exchanges-kyc-and-custody-basics.mdx",
       "old_url_guess": null,
-      "new_slug": "nps-tier-1-tier-2-exit-rules",
+      "new_slug": "crypto-wallet-custody-self-vs-custodial-india",
       "status": "merged",
       "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). PFRDA structural oversight (mandates, caps, charges, exits) and regulator perimeter (EPFO, Finance Ministry small savings, IRDAI annuities) added to the existing NPS post."
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the crypto custody post: FIU-IND registration of onshore and offshore VDA SPs (54 registered as of 9 March 2026), rupee leg vs token leg table. The shortfall arithmetic was already covered there."
     },
     {
-      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/ppf-as-a-retirement-vehicle.mdx",
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/fee-drag-compounded.mdx",
       "old_url_guess": null,
-      "new_slug": "ppf-rules-extension-vs-elss",
+      "new_slug": "direct-vs-regular-mutual-fund-plans",
       "status": "merged",
       "hub": "invest",
-      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Retirement-stack framing (needs a separate income-conversion plan) and 5th-of-month/5-April deposit-timing worked example recomputed (Rs 40.68 lakh vs Rs 37.99 lakh at 7.1% over 15 years) added to the existing PPF post."
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the direct vs regular post: Rs 10 lakh for 40 years at 10% with a 1.5% fee recomputed (Rs 4.53 crore vs Rs 2.47 crore, Rs 46.9 lakh paid, Rs 2.05 crore forgone), other costs."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/gold-as-a-portfolio-asset.mdx",
+      "old_url_guess": null,
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the gold options post: no cash flow so return is price change only, correlation case stated without promise; macro drivers link to what-drives-gold-prices-india."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/gold-etfs-mechanics.mdx",
+      "old_url_guess": null,
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the gold options post: custodian vaults, NAV tracks domestic price incl. duty, tracking difference example (10.0% vs 9.4%), trading near NAV."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/how-sebi-categorises-mutual-funds.mdx",
+      "old_url_guess": null,
+      "new_slug": "mutual-funds-india-guide",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the mutual funds guide: five groups, one scheme per category, debt duration-band table, what the label does not say, four-step self-check."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/immediate-annuities-and-payout-options.mdx",
+      "old_url_guess": null,
+      "new_slug": "annuities-vs-swp-retirement-income-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the annuities vs SWP post: IRR by years of survival on Rs 20 lakh at 7% recomputed (-27.2% at 5 years to 5.7% at 30), compare quotes on identical terms."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/index-funds-tracking-broad-indices.mdx",
+      "old_url_guess": null,
+      "new_slug": "index-funds-tracking-error-active-selection-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the index funds post: index as rulebook, free-float weighting, why same-index funds diverge, rolling windows."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/interest-rate-arithmetic-on-p2p-loans.mdx",
+      "old_url_guess": null,
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the P2P rules post: flat vs reducing balance on Rs 1 lakh at 18% recomputed (EMI Rs 9,168 vs Rs 9,833; 19.6% vs 31.7%), 1% fee cuts lender return to about 17.3%."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/large-cap-funds-role-and-benchmark.mdx",
+      "old_url_guess": null,
+      "new_slug": "index-funds-tracking-error-active-selection-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the index funds post: large-cap category fixes a segment (80% top 100), fair expectation, return decomposition example vs TRI."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/lrs-basics-and-annual-limits.mdx",
+      "old_url_guess": null,
+      "new_slug": "lrs-us-stocks-investing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the LRS post: limit is per person per April-March year across banks, two-bank example over the limit by USD 20,000, bank as gatekeeper."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/macaulay-duration-and-the-timing-of-cash-flows.mdx",
+      "old_url_guess": null,
+      "new_slug": "bond-pricing-duration-credit-risk-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Folded into the bond pricing post: duration below maturity, coupon table at 10% yield (5.00 to 3.95 years), effective duration for callable bonds. The section text landed in commit dcf8841 together with another chunk's edits."
     }
   ]
 }
