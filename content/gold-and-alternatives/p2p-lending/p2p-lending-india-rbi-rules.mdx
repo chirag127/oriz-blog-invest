@@ -102,6 +102,30 @@ Three things make the real picture worse than the table:
 - **Recovery is slow and uncertain.** Collection on small unsecured loans is costly. Legal recovery often costs more than the loan.
 - **Your money is locked.** With liquidity options banned, there is no exit until borrowers repay.
 
+### Four return lanes: keep them apart
+
+A P2P pitch often blends four different numbers into one "return":
+
+| Lane | What it is | Whose number |
+| --- | --- | --- |
+| Contractual | The rate written in the borrower's loan agreement | The borrower's cost, not your return |
+| Realised | Your money-weighted return (XIRR) from your own dated cash flows | Yours, known only afterwards |
+| Model-estimated | A projection after assumed defaults, fees and tax | An estimate; check every assumption |
+| Speculative | A yield quoted with no stated assumptions | Not a return figure at all |
+
+A headline rate is a calculation run with defaults set to zero, recoveries arriving at once and tax ignored. Each of those settings can only move the real number down.
+
+**Author's calculation (fictional): what a recovery delay does.** You lend Rs 100 for a year at 12% with a 1% fee. Borrowers holding Rs 5 of it default; the rest repay in full (Rs 105.40 back after fees). Of the defaulted Rs 5, 40% (Rs 2) is recovered.
+
+| Case | Annual return |
+| --- | --- |
+| Headline rate | 12.00% |
+| Recovery of Rs 2 at year-end, before tax | 7.40% |
+| Same Rs 2 recovered two years later, before tax | 7.14% |
+| Delayed recovery, after tax at 31.2% on interest | 3.70% |
+
+A recovered rupee is not a preserved rupee: money that comes back years late lowers the money-weighted return. Write down your expectation for each lane before lending, then measure it against your actual cash-flow record, not the platform's marketing.
+
 ## Reading a platform's numbers
 
 Platforms must publish portfolio performance. When you read it:
@@ -143,6 +167,32 @@ The rate on a P2P loan is the **borrower's** contractual rate, not a promised re
 Under reducing balance, interest is charged only on what is still outstanding, so the interest share of each instalment falls over time. A flat rate charges interest on the full original amount for the whole term, which is why the same headline means a much higher real cost.
 
 Fees then cut the lender's return. If the platform keeps 1% of every instalment, the lender's effective annual return on the reducing-balance loan falls from about 19.6% to about **17.3%**, before any default. Realised returns must come from the platform's own cohort data, net of defaults and fees.
+
+## What the NBFC-P2P licence does and does not mean
+
+The RBI licence regulates the **platform's conduct**: registration, escrow, caps, disclosure and the ban on guarantees. It does not make the platform your borrower. Your contract is with each individual borrower, so recovery after a default follows the loan agreement and collections, not a platform promise.
+
+| Question | Bank fixed deposit | P2P loan through an NBFC-P2P |
+| --- | --- | --- |
+| Who owes you the money | The bank | The individual borrower |
+| What the regulator supervises | The bank's capital, solvency and conduct | The platform's conduct and marketplace |
+| Who bears credit risk | The bank | You |
+| Deposit insurance | DICGC cover up to Rs 5 lakh per depositor per bank | None; a P2P loan is not a deposit |
+| If the counterparty fails | Insured up to the limit | You recover only what collections bring in |
+
+**Author's calculation (fictional).** A lender spreads Rs 5,00,000 across 100 loans of Rs 5,000 at a 14% borrower rate.
+
+| Line | Amount |
+| --- | --- |
+| Gross interest (14%) | Rs 70,000 |
+| Platform fees (1%) | -Rs 5,000 |
+| Defaults: 4% of principal (Rs 20,000), 25% recovered | -Rs 15,000 |
+| **Net before tax** | **Rs 50,000 (10.0%)** |
+| Tax at 30% on interest after fees (Rs 65,000 x 30%) | -Rs 19,500 |
+| **Net after tax** | **Rs 30,500 (6.1%)** |
+| Real return after tax at 5% inflation, (1.061 / 1.05) - 1 | **about 1.0%** |
+
+A platform that advertises "assured" or "protected" returns is claiming something the RBI rules forbid. Treat that as a reason to walk away.
 
 ## India and the world
 

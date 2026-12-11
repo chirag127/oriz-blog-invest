@@ -4,7 +4,7 @@
   "note": "old_url_guess for library items follows oriz-site src/pages/[domain]/[category]/[slug].astro; blog URLs follow content/blog ids. Indexing not checked.",
   "counts": {
     "pending": 5,
-    "merged": 216,
+    "merged": 221,
     "migrated": 89,
     "other": 0
   },
@@ -2445,6 +2445,46 @@
       "status": "merged",
       "hub": "invest",
       "note": "Arthanomy article (no old URL recorded). Folded into the settlement post: two depositories reached through DPs, record hygiene, and the exchange Investor Protection Fund as a capped backstop (NSE Rs 35 lakh per investor per defaulting member after 13 Aug 2024, verified on NSE)."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/p2p-mis-selling-and-realistic-expectations.mdx",
+      "old_url_guess": null,
+      "new_slug": "p2p-lending-india-rbi-rules",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Four return lanes (contractual, realised, model-estimated, speculative) and a recovery-delay example recomputed (12% headline; 7.40% / 7.14% pre-tax; 3.70% after tax) added to the real-return section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/platform-as-intermediary-not-lender.mdx",
+      "old_url_guess": null,
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Three parties and three promises (borrower, platform as intermediary, escrow trustee), default and platform-failure paths, and exposure caps as proof the lender carries risk added to the 'who holds your money' step."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/no-guarantee-rule-and-credit-enhancement-ban.mdx",
+      "old_url_guess": null,
+      "new_slug": "p2p-platform-checks-before-lending-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). RBI no-guarantee, no-credit-enhancement, no-liquidity rule as an audit test for assured-return offers, workaround wording and the first-missed-payment question added to the red flags section."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/opening-an-overseas-investment-route.mdx",
+      "old_url_guess": null,
+      "new_slug": "lrs-us-stocks-investing-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Route-by-route paperwork table (KYC, Form A2, TCS, Schedule FA, Form 67, estate), authorised dealer bank role and the behavioural cost of direct accounts added after the three-routes table."
+    },
+    {
+      "old_path": "personal-finance-encyclopedia/sources/arthanomy/src/content/articles/physical-bars-and-coins-economics.mdx",
+      "old_url_guess": null,
+      "new_slug": "gold-investment-options-india",
+      "status": "merged",
+      "hub": "invest",
+      "note": "Arthanomy article (old Astro site at chirag127.github.io/arthanomy, archived repo; the article route was not moved with the content, so no old URL is recorded). Hallmarking scope for coins and bars (BIS-approved refinery 999/995), premium over spot with the 15% customs duty from May 2026, and a flat-price five-year round trip recomputed (loss 12.6%, break-even +14.4%, ETF about -3%) added to the jewellery, coins and bars section."
     }
   ]
 }
