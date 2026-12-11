@@ -15,6 +15,8 @@ lastChecked: 2026-12-11
 ymyl: true
 sensitive: false
 sources:
+  - https://www.sebi.gov.in/sebi_data/attachdocs/mar-2024/1711019839112.pdf
+  - https://nsearchives.nseindia.com/web/sites/default/files/2023-01/PR_cc_27012023_0.pdf
   - https://www.sebi.gov.in/legal/circulars.html
   - https://nsdl.co.in/
   - https://www.cdslindia.com/
@@ -105,6 +107,24 @@ The broker's net obligation at the clearing corporation is **300 shares to recei
 India has two depositories, NSDL and CDSL. You never deal with them directly: you reach them through a **depository participant (DP)**, usually your broker or bank. The practical difference for most investors is the DP's service, not which depository sits behind it. The depository's record is the legal proof of ownership, so keeping your KYC, mobile number, bank details and nominees current on the demat account is your job.
 
 The link that breaks most often is the intermediary, not the depository. If a broker defaults, claims go through the exchange's **Investor Protection Fund**. NSE's limit is **Rs 35 lakh per investor per defaulting member** for members declared defaulter after 13 August 2024; other exchanges set their own limits. These funds are a capped, last-resort backstop for genuine claims, not insurance on market losses.
+
+## Business days, holidays and what T+1 changed
+
+India completed its move to **T+1** for equities on **27 January 2023**, after a phased rollout. SEBI added an **optional T+0** cycle in beta from **28 March 2024** for a limited set of stocks; T+1 remains the standard.
+
+T+1 counts **business days**, not calendar days.
+
+| Trade day | Settles on | Calendar gap |
+| --- | --- | --- |
+| Thursday | Friday | 1 day |
+| Friday | Monday | 3 days |
+| Friday, with Monday and Tuesday as market holidays | Wednesday | 5 days |
+
+**What changed:** brokers hold client money and shares for less time, sale proceeds arrive sooner, and purchases must be funded sooner. Corporate-action cut-offs moved closer to the record date; see [corporate actions](/blog/corporate-actions-bonus-split-demerger-buyback/).
+
+**What did not change:** a trade is still a binding contract the moment it is matched, liquidity and free float are the same, and the price risk is the same.
+
+**Author's calculation (fictional).** One extra day of idle money on Rs 1,00,000 at 6% a year is about Rs 16 (1,00,000 x 6% / 365). Small for one trade, but it is the float that brokers used to hold.
 
 ## When settlement fails
 

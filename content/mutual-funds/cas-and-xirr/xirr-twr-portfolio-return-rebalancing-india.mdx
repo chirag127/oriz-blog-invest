@@ -135,6 +135,28 @@ When equity sales are unavoidable, check whether gains fit inside the yearly **R
 
 <ToolLink app="markets" tool="rebalance" />
 
+### Drift arithmetic and when a band is breached
+
+Without rebalancing, each weight moves by the gap between its own return and the portfolio return:
+
+> New weight = Old weight x (1 + asset return) / (1 + portfolio return)
+
+> Trade to restore = Target weight x Total value - Current value
+
+The trades across all holdings add up to zero.
+
+**Author's calculation (fictional).** Rs 10 lakh at 60% equity and 40% debt, with a 5-point band (act at 65% or 55%). Equity returns 25% a year and debt 4% for two years.
+
+| Stage | Equity | Debt | Total | Equity weight | Band |
+| --- | --- | --- | --- | --- | --- |
+| Start | Rs 6,00,000 | Rs 4,00,000 | Rs 10,00,000 | 60.0% | Inside |
+| After year 1 | Rs 7,50,000 | Rs 4,16,000 | Rs 11,66,000 | 64.3% | Inside |
+| After year 2 | Rs 9,37,500 | Rs 4,32,640 | Rs 13,70,140 | 68.4% | **Breached** |
+
+Restoring 60% means equity of Rs 8,22,084, so about **Rs 1,15,416** moves from equity to debt, or the same amount of new money goes to debt. With a band rule, how often you trade is an output of the rule, not a choice made in advance.
+
+In a market that swings up and down, rebalancing sells high and buys low. In a long trend it keeps trimming the winner, and that cost is the price of keeping the risk you chose.
+
 ## Bonus check: reconciling a loan schedule and upfront fees
 
 The same cash-flow identity checks whether a loan quote matches its real cost. For a fixed-rate loan of principal `P`, periodic rate `i` and `n` end-of-period payments:
