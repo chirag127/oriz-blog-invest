@@ -1,3 +1,4 @@
+import { Card, CardContent } from '@chirag127/oriz-shell';
 import { useEffect, useId, useRef, useState } from 'react';
 
 interface MermaidProps {
@@ -64,15 +65,19 @@ export default function MermaidView({ chart }: MermaidProps) {
   }, [visible, theme, chart, rawId]);
 
   return (
-    <figure ref={ref} className="mermaid-figure not-prose my-6 overflow-x-auto rounded-lg border bg-card p-4">
-      {svg && !failed ? (
-        // biome-ignore lint/security/noDangerouslySetInnerHtml: SVG from mermaid with securityLevel strict, source is our own MDX
-        <div role="img" aria-label="Diagram" dangerouslySetInnerHTML={{ __html: svg }} />
-      ) : (
-        <pre className="m-0 overflow-x-auto text-xs leading-relaxed text-muted-foreground">
-          <code>{chart}</code>
-        </pre>
-      )}
+    <figure ref={ref} className="mermaid-figure not-prose my-6 overflow-x-auto">
+      <Card size="sm">
+        <CardContent>
+          {svg && !failed ? (
+            // biome-ignore lint/security/noDangerouslySetInnerHtml: SVG from mermaid with securityLevel strict, source is our own MDX
+            <div role="img" aria-label="Diagram" dangerouslySetInnerHTML={{ __html: svg }} />
+          ) : (
+            <pre className="m-0 overflow-x-auto text-xs leading-relaxed text-muted-foreground">
+              <code>{chart}</code>
+            </pre>
+          )}
+        </CardContent>
+      </Card>
     </figure>
   );
 }

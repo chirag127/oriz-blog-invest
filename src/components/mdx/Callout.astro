@@ -1,4 +1,5 @@
 ---
+import { Alert, AlertDescription, AlertTitle } from '@chirag127/oriz-shell';
 import { Info, Lightbulb, TriangleAlert } from 'lucide-react';
 
 interface Props {
@@ -14,10 +15,10 @@ const styles = {
 const style = styles[(type in styles ? type : 'info') as keyof typeof styles];
 const Icon = style.Icon;
 ---
-<aside class={`not-prose my-6 flex gap-3 rounded-lg border p-4 leading-relaxed text-foreground ${style.box}`} aria-label={title ?? style.label}>
-  <span class="mt-0.5 shrink-0"><Icon className={`size-5 ${style.tone}`} aria-hidden="true" /></span>
+<Alert role="note" aria-label={title ?? style.label} className={`not-prose my-6 grid-cols-[auto_1fr] leading-relaxed text-foreground ${style.box}`}>
+  <Icon className={`size-5 ${style.tone}`} aria-hidden="true" />
   <div class="min-w-0 space-y-2 [&_a]:underline [&_p]:m-0">
-    {title && <p class="font-semibold">{title}</p>}
-    <div class="space-y-2"><slot /></div>
+    {title && <AlertTitle className="font-semibold">{title}</AlertTitle>}
+    <AlertDescription className="space-y-2 text-foreground"><slot /></AlertDescription>
   </div>
-</aside>
+</Alert>

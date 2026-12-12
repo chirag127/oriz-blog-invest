@@ -1,4 +1,5 @@
 ---
+import { Badge, badgeVariants, Card, CardContent, cn } from '@chirag127/oriz-shell';
 import Breadcrumbs from '@chirag127/oriz-shell/Breadcrumbs.astro';
 import PostCard from '~/components/PostCard.astro';
 import { MDX_COMPONENTS } from '~/components/mdx/components';
@@ -39,8 +40,8 @@ const toc = post.headings.filter((h) => h.depth === 2).map((h) => ({ id: h.id, l
     <Breadcrumbs items={crumbs} />
     <header class="space-y-3">
       <div class="flex flex-wrap items-center gap-2 text-sm">
-        {post.type === 'pillar' && <span class="rounded-md bg-primary px-2 py-0.5 font-medium text-primary-foreground">Pillar guide</span>}
-        {category && <a href={withBase(categoryHref(category.slug))} class="rounded-md bg-secondary px-2 py-0.5 font-medium text-secondary-foreground hover:underline">{category.shortTitle}</a>}
+        {post.type === 'pillar' && <Badge>Pillar guide</Badge>}
+        {category && <a href={withBase(categoryHref(category.slug))} class={cn(badgeVariants({ variant: 'secondary' }), 'hover:underline')}>{category.shortTitle}</a>}
         {category && sub && <a href={withBase(subcategoryHref(category.slug, sub.slug))} class="text-muted-foreground hover:underline">{sub.title}</a>}
       </div>
       <h1 class="text-3xl font-bold leading-tight tracking-tight sm:text-4xl" data-pagefind-meta="title">{post.title}</h1>
@@ -73,9 +74,13 @@ const toc = post.headings.filter((h) => h.depth === 2).map((h) => ({ id: h.id, l
       </section>
     )}
     {post.ymyl && (
-      <aside data-pagefind-ignore="all" class="mt-10 rounded-lg border bg-card p-4">
-        <p class="font-semibold">About the author and this guide</p>
-        <p class="mt-1 text-muted-foreground">Written by {post.author}. He is not a SEBI-registered investment adviser and this is not investment advice. Facts were checked against the official sources listed above on {post.lastChecked}. Rules change, so check those sources before you act.</p>
+      <aside data-pagefind-ignore="all" class="mt-10">
+        <Card size="sm">
+          <CardContent>
+            <p class="font-semibold">About the author and this guide</p>
+            <p class="text-muted-foreground">Written by {post.author}. He is not a SEBI-registered investment adviser and this is not investment advice. Facts were checked against the official sources listed above on {post.lastChecked}. Rules change, so check those sources before you act.</p>
+          </CardContent>
+        </Card>
       </aside>
     )}
     {related.length > 0 && (

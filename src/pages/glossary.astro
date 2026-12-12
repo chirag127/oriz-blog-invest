@@ -1,4 +1,5 @@
 ---
+import { Badge } from '@chirag127/oriz-shell';
 import Breadcrumbs from '@chirag127/oriz-shell/Breadcrumbs.astro';
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import { GLOSSARY } from '~/lib/glossary';
@@ -15,7 +16,7 @@ const entries = [...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term, 'en', 
     {entries.map((e) => (
       <div id={e.id} class="scroll-mt-4 p-4">
         <dt class="font-semibold">{e.term}{e.aliases && e.aliases.length > 0 && <span class="ml-2 text-sm font-normal text-muted-foreground">({e.aliases.join(', ')})</span>}</dt>
-        <dd class="mt-1 text-muted-foreground"><span class="mr-2 rounded bg-secondary px-1.5 py-0.5 text-sm text-secondary-foreground">{e.category}</span>{e.short}</dd>
+        <dd class="mt-1 text-muted-foreground"><Badge variant="secondary" className="mr-2">{e.category}</Badge>{e.short}</dd>
       </div>
     ))}
   </dl>

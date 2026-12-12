@@ -1,4 +1,5 @@
 ---
+import { buttonVariants, cn } from '@chirag127/oriz-shell';
 import { listingPageHref, withBase } from '~/lib/routes';
 
 interface Props {
@@ -8,16 +9,18 @@ interface Props {
 }
 const { basePath, currentPage, totalPages } = Astro.props;
 const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
-const btn = 'inline-flex h-9 items-center rounded-md border bg-background px-3 text-sm font-medium hover:bg-muted';
+const nav = cn(buttonVariants({ variant: 'outline' }), 'px-3');
+const disabled = cn(nav, 'pointer-events-none opacity-50');
+const num = (p: number) => cn(buttonVariants({ variant: p === currentPage ? 'default' : 'outline', size: 'icon' }));
 ---
 {totalPages > 1 && (
   <nav aria-label="Pagination" class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t pt-6">
-    {currentPage > 1 ? <a class={btn} href={withBase(listingPageHref(basePath, currentPage - 1))}>Previous</a> : <span class={`${btn} opacity-50`}>Previous</span>}
+    {currentPage > 1 ? <a class={nav} href={withBase(listingPageHref(basePath, currentPage - 1))}>Previous</a> : <span class={disabled} aria-disabled="true">Previous</span>}
     <ol class="flex flex-wrap items-center gap-1">
       {pages.map((p) => (
-        <li><a href={withBase(listingPageHref(basePath, p))} aria-current={p === currentPage ? 'page' : undefined} class:list={['inline-flex size-9 items-center justify-center rounded-md border text-sm font-medium hover:bg-muted', p === currentPage && 'bg-primary text-primary-foreground hover:bg-primary']}>{p}</a></li>
+        <li><a href={withBase(listingPageHref(basePath, p))} aria-current={p === currentPage ? 'page' : undefined} class={num(p)}>{p}</a></li>
       ))}
     </ol>
-    {currentPage < totalPages ? <a class={btn} href={withBase(listingPageHref(basePath, currentPage + 1))}>Next</a> : <span class={`${btn} opacity-50`}>Next</span>}
+    {currentPage < totalPages ? <a class={nav} href={withBase(listingPageHref(basePath, currentPage + 1))}>Next</a> : <span class={disabled} aria-disabled="true">Next</span>}
   </nav>
 )}

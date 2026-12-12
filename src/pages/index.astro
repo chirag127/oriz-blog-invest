@@ -1,4 +1,5 @@
 ---
+import { Card, CardContent } from '@chirag127/oriz-shell';
 import PostCard from '~/components/PostCard.astro';
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import { getAllPosts, getCategoryCounts } from '~/lib/content';
@@ -36,10 +37,14 @@ const grid = 'grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,
     <ul class:list={['mt-3', grid]}>
       {CATEGORIES.map((c) => (
         <li>
-          <a href={withBase(categoryHref(c.slug))} class="block h-full rounded-lg border bg-card p-4 hover:bg-muted">
-            <p class="text-sm text-muted-foreground">{counts.get(c.slug) ?? 0} posts · {c.subcategories.length} topics</p>
-            <h3 class="mt-1 text-lg font-semibold">{c.shortTitle}</h3>
-            <p class="mt-1 text-sm text-muted-foreground">{c.description}</p>
+          <a href={withBase(categoryHref(c.slug))} class="block h-full">
+            <Card size="sm" className="h-full transition-colors hover:bg-muted">
+              <CardContent>
+                <p class="text-sm text-muted-foreground">{counts.get(c.slug) ?? 0} posts · {c.subcategories.length} topics</p>
+                <h3 class="text-lg font-semibold">{c.shortTitle}</h3>
+                <p class="text-sm text-muted-foreground">{c.description}</p>
+              </CardContent>
+            </Card>
           </a>
         </li>
       ))}

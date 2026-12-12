@@ -1,5 +1,6 @@
 ---
 import { ArrowUpRight, Calculator } from 'lucide-react';
+import { Badge, Card, CardContent } from '@chirag127/oriz-shell';
 import { resolveToolMeta } from '~/lib/tools';
 
 interface Props {
@@ -9,11 +10,15 @@ interface Props {
 const { app = '', tool = '' } = Astro.props;
 const meta = resolveToolMeta(app, tool);
 ---
-<a href={meta.href} class="not-prose group my-6 flex items-start gap-3 rounded-lg border bg-card p-4 text-card-foreground no-underline transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-  <span class="grid size-9 shrink-0 place-items-center rounded-md bg-primary text-primary-foreground"><Calculator className="size-4" aria-hidden="true" /></span>
-  <span class="min-w-0 flex-1">
-    <span class="block text-sm font-medium uppercase tracking-wide text-muted-foreground">Free tool · {meta.appLabel}</span>
-    <span class="mt-0.5 flex items-center gap-1 font-semibold">{meta.title}<ArrowUpRight className="size-4" aria-hidden="true" /></span>
-    <span class="mt-1 block text-sm text-muted-foreground">{meta.description}</span>
-  </span>
+<a href={meta.href} class="not-prose group my-6 block no-underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+  <Card size="sm" className="transition-colors hover:bg-muted">
+    <CardContent className="flex-row items-start gap-3">
+      <Badge className="size-9 shrink-0 rounded-md p-0"><Calculator className="size-4" aria-hidden="true" /></Badge>
+      <span class="min-w-0 flex-1">
+        <span class="block text-sm font-medium uppercase tracking-wide text-muted-foreground">Free tool · {meta.appLabel}</span>
+        <span class="mt-0.5 flex items-center gap-1 font-semibold">{meta.title}<ArrowUpRight className="size-4" aria-hidden="true" /></span>
+        <span class="mt-1 block text-sm text-muted-foreground">{meta.description}</span>
+      </span>
+    </CardContent>
+  </Card>
 </a>
