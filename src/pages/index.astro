@@ -1,4 +1,5 @@
 ---
+import { Card, CardDescription, CardHeader, CardTitle } from '@chirag127/oriz-shell/ui/card'
 import PostList from '@/components/PostList.astro'
 import TopicSidebar from '@/components/TopicSidebar.astro'
 import BaseLayout from '@/layouts/BaseLayout.astro'
@@ -39,10 +40,14 @@ const toc = [
             const count = all.filter((p) => p.category === c.slug).length
             return (
               <li>
-                <a href={withBase(categoryHref(c.slug))} class="block h-full rounded-lg border bg-card p-4 hover:bg-muted">
-                  <p class="text-sm text-muted-foreground">{count} {count === 1 ? 'guide' : 'guides'}</p>
-                  <h3 class="mt-1 text-lg font-semibold">{c.title}</h3>
-                  <p class="mt-1 text-sm text-muted-foreground">{c.description}</p>
+                <a href={withBase(categoryHref(c.slug))} class="block h-full no-underline">
+                  <Card size="sm" className="h-full transition-colors hover:bg-muted">
+                    <CardHeader>
+                      <p class="text-sm text-muted-foreground">{count} {count === 1 ? 'guide' : 'guides'}</p>
+                      <CardTitle className="text-lg font-semibold"><h3>{c.title}</h3></CardTitle>
+                      <CardDescription>{c.description}</CardDescription>
+                    </CardHeader>
+                  </Card>
                 </a>
               </li>
             )

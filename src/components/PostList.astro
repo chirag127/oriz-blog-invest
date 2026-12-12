@@ -1,4 +1,6 @@
 ---
+import { Badge } from '@chirag127/oriz-shell/ui/badge'
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@chirag127/oriz-shell/ui/card'
 import { formatIsoDate } from '@/lib/format'
 import type { PostMeta } from '@/lib/related'
 import { postHref } from '@/lib/routes'
@@ -19,16 +21,22 @@ const { posts, empty = 'No posts here yet. New guides are added every week.' } =
       const sub = getSubcategory(post.category, post.subcategory)
       return (
         <li>
-          <a href={withBase(postHref(post.slug))} class="block h-full rounded-lg border bg-card p-4 hover:bg-muted">
-            <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
-              {post.type === 'pillar' && <span class="rounded-full border px-2 py-0.5 text-xs font-medium text-foreground">Complete guide</span>}
-              <span>{getCategory(post.category)?.short}</span>
-              {sub && <span aria-hidden="true">/</span>}
-              {sub && <span>{sub.title}</span>}
-            </p>
-            <h3 class="mt-1 text-lg font-semibold leading-snug">{post.title}</h3>
-            <p class="mt-1 text-sm text-muted-foreground">{post.description}</p>
-            <p class="mt-2 text-xs text-muted-foreground">Updated {formatIsoDate(post.updated)}</p>
+          <a href={withBase(postHref(post.slug))} class="block h-full no-underline">
+            <Card size="sm" className="h-full transition-colors hover:bg-muted">
+              <CardHeader>
+                <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
+                  {post.type === 'pillar' && <Badge variant="outline">Complete guide</Badge>}
+                  <span>{getCategory(post.category)?.short}</span>
+                  {sub && <span aria-hidden="true">/</span>}
+                  {sub && <span>{sub.title}</span>}
+                </p>
+                <CardTitle className="text-lg font-semibold leading-snug"><h3>{post.title}</h3></CardTitle>
+                <CardDescription>{post.description}</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <p class="text-xs text-muted-foreground">Updated {formatIsoDate(post.updated)}</p>
+              </CardContent>
+            </Card>
           </a>
         </li>
       )

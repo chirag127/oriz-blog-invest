@@ -1,4 +1,5 @@
 ---
+import { Card, CardDescription, CardHeader, CardTitle } from '@chirag127/oriz-shell/ui/card'
 import TopicSidebar from '@/components/TopicSidebar.astro'
 import BaseLayout from '@/layouts/BaseLayout.astro'
 import { GLOSSARY } from '@/lib/glossary'
@@ -16,9 +17,13 @@ const sorted = [...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term))
       <p class="mt-2 text-lg text-muted-foreground">Terms used across the guides. In a post, tap a dotted term to see its definition.</p>
       <dl class="mt-8 grid gap-6 [grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))]">
         {sorted.map((t) => (
-          <div id={t.id} class="scroll-mt-4 rounded-lg border bg-card p-4">
-            <dt class="text-lg font-semibold">{t.term}</dt>
-            <dd class="mt-1 text-sm text-muted-foreground">{t.definition}</dd>
+          <div id={t.id} class="scroll-mt-4">
+            <Card size="sm" className="h-full">
+              <CardHeader>
+                <CardTitle className="text-lg font-semibold"><dt>{t.term}</dt></CardTitle>
+                <CardDescription><dd>{t.definition}</dd></CardDescription>
+              </CardHeader>
+            </Card>
           </div>
         ))}
       </dl>

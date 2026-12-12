@@ -1,5 +1,7 @@
 ---
 import { render } from 'astro:content'
+import { badgeVariants } from '@chirag127/oriz-shell/ui/badge'
+import { Card, CardContent, CardTitle, CardHeader } from '@chirag127/oriz-shell/ui/card'
 import Callout from '@/components/Callout.astro'
 import Chart from '@/components/Chart.astro'
 import Mermaid from '@/components/Mermaid.astro'
@@ -149,9 +151,11 @@ const components = { Callout, Chart, Mermaid, NotAdvice, Term, ToolLink }
             </p>
           </header>
 
-          <section aria-label="In short" class="my-6 rounded-lg border bg-muted/50 p-4">
-            <h2 class="text-base font-semibold">In short</h2>
-            <p class="mt-1 leading-relaxed">{data.tldr}</p>
+          <section aria-label="In short" class="my-6">
+            <Card size="sm" className="bg-muted/50">
+              <CardHeader><CardTitle className="text-base font-semibold"><h2>In short</h2></CardTitle></CardHeader>
+              <CardContent><p class="leading-relaxed">{data.tldr}</p></CardContent>
+            </Card>
           </section>
 
           {pillar && (
@@ -218,7 +222,7 @@ const components = { Callout, Chart, Mermaid, NotAdvice, Term, ToolLink }
                   const count = listed.filter((p) => p.subcategory === s.slug).length
                   return (
                     <li>
-                      <a href={withBase(subcategoryHref(cat.slug, s.slug))} class="inline-flex items-center gap-2 rounded-full border px-3 py-1 text-sm hover:bg-muted">
+                      <a href={withBase(subcategoryHref(cat.slug, s.slug))} class={badgeVariants({ variant: 'outline' }) + ' h-auto gap-2 px-3 py-1 text-sm'}>
                         {s.title}<span class="text-xs text-muted-foreground">{count}</span>
                       </a>
                     </li>
