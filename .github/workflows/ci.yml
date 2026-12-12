@@ -19,17 +19,24 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v7
-      # pnpm version comes from packageManager in package.json.
-      - uses: pnpm/action-setup@v6
+        with:
+          path: oriz-blog-tax
+      - uses: actions/checkout@v7
+        with:
+          repository: chirag127/oriz-kit
+          path: oriz-kit
       - uses: actions/setup-node@v7
         with:
           node-version: '24'
-          cache: pnpm
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm typecheck
-      - run: pnpm lint
-      - run: pnpm test
-      # Build also flattens RSC segment files, runs Pagefind and fails above 19,000 output files.
-      - run: pnpm build
-      - name: Speed budget (300 KB gzip first-load JS per page, blog sites)
-        run: pnpm check:budget
+      - run: npm install --legacy-peer-deps
+        working-directory: oriz-blog-tax
+      - run: npm run typecheck
+        working-directory: oriz-blog-tax
+      - run: npm run lint
+        working-directory: oriz-blog-tax
+      - run: npm test
+        working-directory: oriz-blog-tax
+      - run: npm run build
+        working-directory: oriz-blog-tax
+      - run: npm run check:budget
+        working-directory: oriz-blog-tax

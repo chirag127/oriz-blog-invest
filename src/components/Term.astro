@@ -1,0 +1,21 @@
+---
+import { GLOSSARY } from '@/lib/glossary'
+import { withBase } from '@/lib/url'
+
+interface Props {
+  id: string
+}
+const { id } = Astro.props
+const term = GLOSSARY.find((t) => t.id === id)
+const popoverId = `term-${id}`
+---
+{term ? (
+  <>
+    <button type="button" class="oriz-term-trigger" popovertarget={popoverId} aria-describedby={popoverId}><slot /></button>
+    <span id={popoverId} popover="auto" role="tooltip" class="oriz-term-popover">
+      <strong class="block">{term.term}</strong>
+      <span class="mt-1 block">{term.definition}</span>
+      <a class="mt-2 block text-sm underline underline-offset-4" href={withBase(`/glossary/#${term.id}`)}>Open the glossary</a>
+    </span>
+  </>
+) : (<slot />)}

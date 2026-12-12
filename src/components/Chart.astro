@@ -1,0 +1,10 @@
+---
+import type { ChartSpec } from './chart-spec'
+import ChartIsland from './ChartIsland.tsx'
+
+interface Props {
+  spec: ChartSpec
+}
+const { spec } = Astro.props
+---
+<ChartIsland client:visible spec={spec} />

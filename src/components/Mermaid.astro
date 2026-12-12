@@ -1,0 +1,9 @@
+---
+import MermaidIsland from './MermaidIsland.tsx'
+
+interface Props {
+  chart: string
+}
+const { chart } = Astro.props
+---
+<MermaidIsland client:visible chart={chart} />

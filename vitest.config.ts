@@ -1,15 +1,13 @@
-import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
   resolve: {
-    alias: {
-      '@': resolve(process.cwd()),
-    },
+    alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },
   test: {
-    include: ['tests/unit/**/*.test.ts', 'tests/unit/**/*.test.tsx'],
-    exclude: ['tests/e2e/**', 'node_modules/**', 'out/**', '.next/**'],
+    include: ['tests/unit/**/*.test.ts'],
+    exclude: ['node_modules/**', 'dist/**'],
     environment: 'node',
   },
 });

@@ -1,0 +1,53 @@
+---
+import { categoryHref, subcategoryHref } from '@/lib/routes'
+import { CATEGORIES } from '@/lib/taxonomy'
+import { withBase } from '@/lib/url'
+
+interface Props {
+  category?: string
+  subcategory?: string
+  toc?: { id: string; label: string; depth: number }[]
+}
+const { category = '', subcategory = '', toc = [] } = Astro.props
+---
+<button type="button" id="tax-drawer-open" class="lg:hidden mb-4 inline-flex items-center gap-2 rounded-lg border bg-card px-4 py-2 text-sm font-medium" aria-controls="tax-side" aria-expanded="false">Topics and contents</button>
+<div id="tax-backdrop" class="fixed inset-0 z-40 hidden bg-black/50 lg:hidden" aria-hidden="true"></div>
+<aside id="tax-side" aria-label="Tax topics" class="fixed inset-y-0 left-0 z-50 w-72 -translate-x-full overflow-y-auto border-r bg-background p-4 transition-transform lg:static lg:z-auto lg:max-h-[calc(100svh-2rem)] lg:w-64 lg:shrink-0 lg:translate-x-0 lg:self-start lg:overflow-y-auto lg:rounded-xl lg:border lg:bg-card">
+  <div class="mb-3 flex items-center justify-between lg:hidden">
+    <span class="font-semibold">Menu</span>
+    <button type="button" id="tax-drawer-close" class="rounded-md border px-3 py-1 text-sm">Close</button>
+  </div>
+  {toc.length > 0 && (
+    <nav aria-label="On this page" class="mb-5" data-toc>
+      <p class="mb-2 px-2 text-sm font-semibold text-muted-foreground">On this page</p>
+      <ul class="grid gap-1">
+        {toc.map((t) => (<li><a href={`#${t.id}`} class:list={['block rounded-md py-1.5 text-sm hover:bg-muted', t.depth > 2 ? 'pl-5 pr-2' : 'px-2']}>{t.label}</a></li>))}
+      </ul>
+    </nav>
+  )}
+  <nav aria-label="Tax categories">
+    <p class="mb-2 px-2 text-sm font-semibold text-muted-foreground"><a href={withBase('/')} class="hover:underline">All tax guides</a></p>
+    {CATEGORIES.map((c) => (
+      <details class="group mb-1" open={c.slug === category}>
+        <summary class="cursor-pointer rounded-md px-2 py-1.5 text-sm font-medium hover:bg-muted">{c.short}</summary>
+        <ul class="mb-2 ml-2 grid gap-0.5 border-l pl-2">
+          <li><a href={withBase(categoryHref(c.slug))} aria-current={c.slug === category && !subcategory ? 'page' : undefined} class:list={['block rounded-md px-2 py-1 text-sm hover:bg-muted', c.slug === category && !subcategory && 'bg-primary text-primary-foreground hover:bg-primary']}>All {c.short.toLowerCase()}</a></li>
+          {c.subcategories.map((s) => (
+            <li><a href={withBase(subcategoryHref(c.slug, s.slug))} aria-current={c.slug === category && s.slug === subcategory ? 'page' : undefined} class:list={['block rounded-md px-2 py-1 text-sm hover:bg-muted', c.slug === category && s.slug === subcategory && 'bg-primary text-primary-foreground hover:bg-primary']}>{s.title}</a></li>
+          ))}
+        </ul>
+      </details>
+    ))}
+  </nav>
+</aside>
+<script is:inline>
+  (function () {
+    var side = document.getElementById('tax-side'), bd = document.getElementById('tax-backdrop'), o = document.getElementById('tax-drawer-open'), c = document.getElementById('tax-drawer-close')
+    if (!side || !o) return
+    function set(v) { side.classList.toggle('-translate-x-full', !v); bd.classList.toggle('hidden', !v); o.setAttribute('aria-expanded', String(v)) }
+    o.addEventListener('click', function () { set(true) })
+    c.addEventListener('click', function () { set(false) })
+    bd.addEventListener('click', function () { set(false) })
+    side.querySelectorAll('[data-toc] a').forEach(function (a) { a.addEventListener('click', function () { set(false) }) })
+  })()
+</script>

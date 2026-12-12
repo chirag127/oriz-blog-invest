@@ -1,0 +1,17 @@
+---
+import { resolveToolLink } from '@/lib/tools'
+
+interface Props {
+  app: string
+  tool: string
+}
+const { app, tool } = Astro.props
+const info = resolveToolLink(app, tool)
+---
+<a href={info.href} class="group my-6 flex items-start gap-3 rounded-lg border bg-card p-4 text-card-foreground no-underline hover:bg-muted">
+  <span class="mt-0.5 grid size-8 shrink-0 place-items-center rounded-md bg-primary text-sm font-bold text-primary-foreground" aria-hidden="true">=</span>
+  <span class="flex-1">
+    <span class="block font-semibold">{info.title} <span aria-hidden="true" class="opacity-60">↗</span></span>
+    <span class="mt-1 block text-sm text-muted-foreground">{info.description}</span>
+  </span>
+</a>

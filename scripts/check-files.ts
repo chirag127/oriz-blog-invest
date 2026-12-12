@@ -6,10 +6,10 @@ import { join, resolve } from 'node:path';
 const args = process.argv.slice(2);
 const maxArg = args.find((arg) => arg.startsWith('--max='));
 const MAX = maxArg ? Number(maxArg.split('=')[1]) : 19000;
-const out = resolve(process.cwd(), args.find((arg) => !arg.startsWith('--')) ?? 'out');
+const out = resolve(process.cwd(), args.find((arg) => !arg.startsWith('--')) ?? 'dist');
 
 if (!existsSync(out)) {
-  console.error(`Missing ${out}. Run pnpm build first.`);
+  console.error(`Missing ${out}. Run npm run build first.`);
   process.exit(1);
 }
 
@@ -22,7 +22,7 @@ function count(dir: string): number {
 
 const files = count(out);
 if (files > MAX) {
-  console.error(`File count FAILED: ${files} files in out/ (limit ${MAX}; Workers allow 20,000).`);
+  console.error(`File count FAILED: ${files} files in dist/ (limit ${MAX}; Workers allow 20,000).`);
   process.exit(1);
 }
-console.log(`File count OK: ${files} files in out/ (limit ${MAX}).`);
+console.log(`File count OK: ${files} files in dist/ (limit ${MAX}).`);

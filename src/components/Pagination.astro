@@ -1,0 +1,23 @@
+---
+interface Props {
+  page: number
+  pages: number
+  hrefFor: (page: number) => string
+}
+const { page, pages, hrefFor } = Astro.props
+const numbers = Array.from({ length: pages }, (_, i) => i + 1)
+const link = 'rounded-md border px-3 py-1.5 text-sm hover:bg-muted'
+---
+{pages > 1 && (
+  <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+    {page > 1 && <a class={link} href={hrefFor(page - 1)} rel="prev">Previous</a>}
+    {numbers.map((n) =>
+      n === page ? (
+        <span aria-current="page" class={`${link} bg-primary text-primary-foreground`}>{n}</span>
+      ) : (
+        <a class={link} href={hrefFor(n)}>{n}</a>
+      ),
+    )}
+    {page < pages && <a class={link} href={hrefFor(page + 1)} rel="next">Next</a>}
+  </nav>
+)}

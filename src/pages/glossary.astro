@@ -1,0 +1,27 @@
+---
+import TopicSidebar from '@/components/TopicSidebar.astro'
+import BaseLayout from '@/layouts/BaseLayout.astro'
+import { GLOSSARY } from '@/lib/glossary'
+
+const sorted = [...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term))
+---
+<BaseLayout
+  title="Tax glossary"
+  description="Plain definitions of the Indian tax terms used in Oriz Tax guides: AIS, TDS, RNOR, LTCG, VDA and more."
+>
+  <div class="flex w-full flex-col px-4 py-6 sm:px-6 lg:flex-row lg:gap-8">
+    <TopicSidebar />
+    <article class="min-w-0 flex-1">
+      <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Tax glossary</h1>
+      <p class="mt-2 text-lg text-muted-foreground">Terms used across the guides. In a post, tap a dotted term to see its definition.</p>
+      <dl class="mt-8 grid gap-6 [grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))]">
+        {sorted.map((t) => (
+          <div id={t.id} class="scroll-mt-4 rounded-lg border bg-card p-4">
+            <dt class="text-lg font-semibold">{t.term}</dt>
+            <dd class="mt-1 text-sm text-muted-foreground">{t.definition}</dd>
+          </div>
+        ))}
+      </dl>
+    </article>
+  </div>
+</BaseLayout>
