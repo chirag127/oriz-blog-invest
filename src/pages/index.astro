@@ -1,0 +1,52 @@
+---
+import PostCard from '~/components/PostCard.astro';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import { getAllPosts, getCategoryCounts } from '~/lib/content';
+import { breadcrumbLd, webSiteLd } from '~/lib/jsonld';
+import { categoryHref, withBase } from '~/lib/routes';
+import { SITE } from '~/lib/seo';
+import { CATEGORIES } from '~/lib/taxonomy';
+
+const posts = getAllPosts();
+const pillars = posts.filter((p) => p.type === 'pillar');
+const latest = posts.slice(0, 6);
+const counts = getCategoryCounts();
+const jsonLd = [
+  webSiteLd({ name: SITE.name, url: SITE.url, description: SITE.description }),
+  breadcrumbLd([{ name: 'Oriz', url: 'https://oriz.in/' }, { name: 'Blog', url: 'https://oriz.in/blog/' }, { name: 'Invest', url: SITE.url }]),
+];
+const toc = [
+  { id: 'pillars', label: 'Pillar guides' },
+  { id: 'categories', label: 'Browse by category' },
+  { id: 'latest', label: 'Latest posts' },
+];
+const grid = 'grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))]';
+---
+<BaseLayout jsonLd={jsonLd} toc={toc}>
+  <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Investing and personal finance, explained</h1>
+  <p class="mt-2 max-w-3xl text-lg text-muted-foreground">India-first guides to mutual funds, stocks, gold, retirement products and global investing, with comparisons to the US, UK and EU. Every post names its official sources and the date its facts were last checked. Education only: no tips and no paid rankings.</p>
+  {pillars.length > 0 && (
+    <section id="pillars" class="mt-8 scroll-mt-4">
+      <h2 class="text-xl font-semibold">Start with the pillar guides</h2>
+      <ul class:list={['mt-3', grid]}>{pillars.map((p) => <li><PostCard post={p} /></li>)}</ul>
+    </section>
+  )}
+  <section id="categories" class="mt-10 scroll-mt-4">
+    <h2 class="text-xl font-semibold">Browse by category</h2>
+    <ul class:list={['mt-3', grid]}>
+      {CATEGORIES.map((c) => (
+        <li>
+          <a href={withBase(categoryHref(c.slug))} class="block h-full rounded-lg border bg-card p-4 hover:bg-muted">
+            <p class="text-sm text-muted-foreground">{counts.get(c.slug) ?? 0} posts · {c.subcategories.length} topics</p>
+            <h3 class="mt-1 text-lg font-semibold">{c.shortTitle}</h3>
+            <p class="mt-1 text-sm text-muted-foreground">{c.description}</p>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+  <section id="latest" class="mt-10 scroll-mt-4">
+    <div class="flex items-end justify-between gap-4"><h2 class="text-xl font-semibold">Latest posts</h2><a href={withBase('/posts/')} class="text-sm font-medium underline-offset-4 hover:underline">All posts</a></div>
+    <ul class:list={['mt-3', grid]}>{latest.map((p) => <li><PostCard post={p} /></li>)}</ul>
+  </section>
+</BaseLayout>

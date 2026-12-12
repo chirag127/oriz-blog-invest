@@ -1,0 +1,15 @@
+---
+import { withBase } from '~/lib/routes';
+
+interface Props {
+  id: string;
+  term: string;
+  definition: string;
+  category: string;
+}
+// Native popover attribute: no JavaScript. Each term is wrapped once per post, so the id is unique.
+const { id, term, definition, category } = Astro.props;
+const popoverId = `gloss-${id}`;
+const anchor = `--${popoverId}`;
+---
+<button type="button" popovertarget={popoverId} class="cursor-help rounded-sm underline decoration-dotted decoration-from-font underline-offset-4 hover:decoration-solid focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" style={`anchor-name: ${anchor}`} aria-label={`${term}: show definition`}><slot /></button><span id={popoverId} popover="auto" data-pagefind-ignore="all" class="glossary-popover not-prose block rounded-lg border bg-popover p-3 text-left text-sm font-normal leading-relaxed text-popover-foreground shadow-lg" style={`position-anchor: ${anchor}; position-area: bottom`}><span class="block font-semibold">{term}</span><span class="block text-xs text-muted-foreground">{category}</span><span class="mt-1 block">{definition}</span><a href={withBase(`/glossary/#${id}`)} class="mt-2 inline-block text-xs underline underline-offset-2">Open the glossary</a></span>

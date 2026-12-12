@@ -1,0 +1,23 @@
+---
+import { Info, Lightbulb, TriangleAlert } from 'lucide-react';
+
+interface Props {
+  type?: string;
+  title?: string;
+}
+const { type = 'info', title } = Astro.props;
+const styles = {
+  warning: { box: 'border-amber-500/50 bg-amber-50 dark:bg-amber-950/30', Icon: TriangleAlert, tone: 'text-amber-700 dark:text-amber-400', label: 'Warning' },
+  info: { box: 'border-sky-500/50 bg-sky-50 dark:bg-sky-950/30', Icon: Info, tone: 'text-sky-700 dark:text-sky-400', label: 'Note' },
+  tip: { box: 'border-emerald-500/50 bg-emerald-50 dark:bg-emerald-950/30', Icon: Lightbulb, tone: 'text-emerald-700 dark:text-emerald-400', label: 'Tip' },
+} as const;
+const style = styles[(type in styles ? type : 'info') as keyof typeof styles];
+const Icon = style.Icon;
+---
+<aside class={`not-prose my-6 flex gap-3 rounded-lg border p-4 leading-relaxed text-foreground ${style.box}`} aria-label={title ?? style.label}>
+  <span class="mt-0.5 shrink-0"><Icon className={`size-5 ${style.tone}`} aria-hidden="true" /></span>
+  <div class="min-w-0 space-y-2 [&_a]:underline [&_p]:m-0">
+    {title && <p class="font-semibold">{title}</p>}
+    <div class="space-y-2"><slot /></div>
+  </div>
+</aside>

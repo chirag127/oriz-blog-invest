@@ -1,0 +1,34 @@
+---
+import Breadcrumbs from '@chirag127/oriz-shell/Breadcrumbs.astro';
+import Pagination from '~/components/Pagination.astro';
+import PostCard from '~/components/PostCard.astro';
+import { type ListingData, listingMeta } from '~/lib/listing';
+import { paginate } from '~/lib/pagination';
+import { POSTS_PER_PAGE } from '~/lib/taxonomy';
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  listing: ListingData;
+  page: number;
+  placeholder?: boolean;
+}
+const { listing, page, placeholder = false } = Astro.props;
+const result = paginate(listing.posts, page, POSTS_PER_PAGE);
+const meta = listingMeta(listing, page);
+---
+<BaseLayout title={meta.title} description={meta.description} noindex={meta.noindex || placeholder}>
+  <Breadcrumbs items={listing.crumbs} />
+  <header class="space-y-2">
+    <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">{listing.title}{result.currentPage > 1 && <span class="ml-2 text-lg font-normal text-muted-foreground">page {result.currentPage}</span>}</h1>
+    <p class="max-w-3xl text-lg text-muted-foreground">{listing.description}</p>
+    <p class="text-sm text-muted-foreground">{result.totalItems} {result.totalItems === 1 ? 'post' : 'posts'}</p>
+  </header>
+  {result.items.length > 0 ? (
+    <ul class="mt-6 grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))]">
+      {result.items.map((post) => <li><PostCard post={post} /></li>)}
+    </ul>
+  ) : (
+    <p class="mt-6 rounded-lg border border-dashed p-6 text-muted-foreground">No posts here yet. New guides are added every week.</p>
+  )}
+  <Pagination basePath={listing.basePath} currentPage={result.currentPage} totalPages={result.totalPages} />
+</BaseLayout>

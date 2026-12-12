@@ -1,0 +1,10 @@
+---
+import { getAllPostSlugs } from '~/lib/content';
+import { resolveContentHref, withBase } from '~/lib/routes';
+
+const { href = '', ...rest } = Astro.props as { href?: string; [key: string]: unknown };
+const resolved = resolveContentHref(href, getAllPostSlugs());
+const url = resolved.kind === 'internal' ? withBase(resolved.href) : resolved.href;
+const ext = resolved.kind === 'external' ? { rel: 'noopener noreferrer', target: '_blank' } : {};
+---
+<a href={url} {...ext} {...rest}><slot /></a>

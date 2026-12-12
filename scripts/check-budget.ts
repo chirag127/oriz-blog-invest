@@ -4,10 +4,10 @@
 // Measurement rule (same as oriz-documents/scripts/check-budget.ts):
 // - First-load JS = every <script src="*.js"> plus every <link rel="preload|modulepreload" href="*.js">
 //   on the page, plus the static ES imports they pull in, followed recursively and deduplicated per page.
-// - URLs under /blog/invest/_next/ (the Next.js basePath) map to files under out/_next/.
+// - URLs under /blog/invest/_astro/ (the Next.js basePath) map to files under dist/_astro/.
 // - <script nomodule> is skipped: modern browsers never load it.
 // - Inline <script> bodies count too, except JSON (application/ld+json, JSON data) and the Next.js RSC
-//   payload (self.__next_f.push(...)). round18 listed the RSC payload separately, so it is printed as info
+//   payload (not used by Astro).
 //   and not counted.
 // - Each file is gzipped at level 9. Dynamic import() chunks (recharts, mermaid, Pagefind) load only when a
 //   chart or diagram scrolls near the viewport or search opens, so they are not counted.
@@ -19,8 +19,8 @@ import { gzipSync } from 'node:zlib';
 
 const BUDGET_BYTES = 300 * 1024;
 const BASE_PATH = '/blog/invest';
-const PREFIXES: readonly string[] = [`${BASE_PATH}/_next/`];
-const out = resolve(process.cwd(), process.argv[2] ?? 'out');
+const PREFIXES: readonly string[] = [`${BASE_PATH}/_astro/`];
+const out = resolve(process.cwd(), process.argv[2] ?? 'dist');
 
 if (!existsSync(out)) {
   console.error(`Missing ${out}. Run pnpm build first.`);

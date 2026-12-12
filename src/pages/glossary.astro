@@ -1,0 +1,22 @@
+---
+import Breadcrumbs from '@chirag127/oriz-shell/Breadcrumbs.astro';
+import BaseLayout from '~/layouts/BaseLayout.astro';
+import { GLOSSARY } from '~/lib/glossary';
+import { ROOT_CRUMBS } from '~/lib/listing';
+import { withBase } from '~/lib/routes';
+
+const entries = [...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term, 'en', { sensitivity: 'base' }));
+---
+<BaseLayout title="Investing glossary" description="Plain-language definitions of the investing and personal finance terms used in Oriz Invest guides.">
+  <Breadcrumbs items={[...ROOT_CRUMBS, { label: 'Glossary', href: withBase('/glossary/') }]} />
+  <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Investing glossary</h1>
+  <p class="mt-2 text-lg text-muted-foreground">The first use of each term in a post opens a short definition. This page lists them all.</p>
+  <dl class="mt-6 divide-y rounded-lg border bg-card">
+    {entries.map((e) => (
+      <div id={e.id} class="scroll-mt-4 p-4">
+        <dt class="font-semibold">{e.term}{e.aliases && e.aliases.length > 0 && <span class="ml-2 text-sm font-normal text-muted-foreground">({e.aliases.join(', ')})</span>}</dt>
+        <dd class="mt-1 text-muted-foreground"><span class="mr-2 rounded bg-secondary px-1.5 py-0.5 text-sm text-secondary-foreground">{e.category}</span>{e.short}</dd>
+      </div>
+    ))}
+  </dl>
+</BaseLayout>

@@ -1,0 +1,12 @@
+---
+import ListingPage from '~/layouts/ListingPage.astro';
+import { subcategoryListing } from '~/lib/listing';
+import { CATEGORIES } from '~/lib/taxonomy';
+
+export function getStaticPaths() {
+  return CATEGORIES.flatMap((c) => c.subcategories.map((s) => ({ params: { slug: c.slug, sub: s.slug } })));
+}
+const { slug, sub } = Astro.params;
+const listing = subcategoryListing(slug as string, sub as string)!;
+---
+<ListingPage listing={listing} page={1} />

@@ -1,0 +1,11 @@
+---
+import ListingPage from '~/layouts/ListingPage.astro';
+import { subcategoryListing, subcategoryPageParams } from '~/lib/listing';
+
+export function getStaticPaths() {
+  return subcategoryPageParams().map((params) => ({ params }));
+}
+const { slug, sub, n } = Astro.params;
+const listing = subcategoryListing(slug as string, sub as string)!;
+---
+<ListingPage listing={listing} page={Number(n)} placeholder={Number(n) === 1} />

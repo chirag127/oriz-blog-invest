@@ -1,0 +1,5 @@
+---
+import ListingPage from '~/layouts/ListingPage.astro';
+import { allPostsListing } from '~/lib/listing';
+---
+<ListingPage listing={allPostsListing()} page={1} />

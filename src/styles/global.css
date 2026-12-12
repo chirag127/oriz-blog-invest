@@ -1,0 +1,47 @@
+@import '@chirag127/oriz-design/globals.css';
+@plugin "@tailwindcss/typography";
+@source '../../node_modules/@chirag127/oriz-shell/src';
+@source '../../node_modules/@chirag127/oriz-shell/dist';
+
+html {
+  font-size: 18px;
+  scroll-padding-top: 1rem;
+}
+body {
+  line-height: 1.6;
+}
+
+/* Long tables scroll inside their wrapper, never the page. */
+.prose .table-wrap {
+  overflow-x: auto;
+}
+.prose .table-wrap table {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Glossary popovers use the native popover attribute (no JS) and CSS anchor positioning where supported. */
+.glossary-popover {
+  margin: 0;
+  inset: auto;
+  max-width: min(22rem, calc(100vw - 2rem));
+  position-try-fallbacks: flip-block, flip-inline;
+}
+@supports not (position-area: bottom) {
+  .glossary-popover {
+    inset: 0;
+    margin: auto;
+    height: fit-content;
+  }
+}
+
+.mermaid-figure svg {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

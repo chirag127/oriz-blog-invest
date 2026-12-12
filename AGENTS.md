@@ -13,24 +13,23 @@ Read `okf/index.md` first for content rules, frontmatter contract, migration sta
 
 ## Stack
 
-- Next.js 16.5.1 App Router with `output: 'export'`, `basePath: '/blog/invest'`, `trailingSlash: true`.
-- Shell from vendored `@chirag127/layout`, `@chirag127/seo`, `@chirag127/consent`, `@chirag127/ads` (`vendor/`).
-- Right-sidebar on-page TOC via `fumadocs-core/toc`, plus a zero-JS in-content TOC.
-- MDX compiled at build time (`@mdx-js/mdx`, `remark-gfm`, `rehype-slug`, custom Mermaid + glossary remark plugins).
-- Lazy-loaded Recharts (`Chart`) and Mermaid (`Mermaid`) on viewport entry; Pagefind search built in `scripts/postbuild.ts`.
-- Static-only Cloudflare Worker (`wrangler.jsonc`, `assets.base_path: "/blog/invest"`, `not_found_handling: "404-page"`, file count limit `< 19,000`).
+- Astro 7 static site (`output: 'static'`, `base: '/blog/invest'`, `trailingSlash: 'always'`), React islands for charts and Mermaid.
+- Look copied from oriz-finance: shared `@chirag127/oriz-shell` header, footer and breadcrumbs plus `@chirag127/oriz-design` tokens (`file:../oriz-kit/packages/...` links), left sidebar, 18px text, auto-fit card grid.
+- MDX compiled by `@astrojs/mdx` (custom Mermaid and glossary remark plugins in `src/lib/remark.ts`); components in `src/components/mdx/`.
+- Charts (Recharts) and Mermaid hydrate with `client:visible`; Pagefind search built in `scripts/postbuild.ts`.
+- Static-only Cloudflare Worker (`wrangler.jsonc`, `assets.directory: ./dist`, `base_path: /blog/invest`, file count limit < 19,000).
 
 ## Commands
 
 | Job | Command |
 | --- | --- |
-| Type-check | `pnpm typecheck` |
-| Lint and format | `pnpm lint` (`pnpm format` to fix) |
-| Unit tests | `pnpm test` |
-| Build + Pagefind + file-count check | `pnpm build` |
-| JS budget (300 KB gzip/page) | `pnpm check:budget` |
-| Local preview | `pnpm preview` |
-| Deploy | `pnpm deploy` |
+| Type-check | `npm run typecheck` |
+| Lint and format | `npm run lint` (`npm run format` to fix) |
+| Unit tests | `npm run test` |
+| Build + Pagefind + file-count check | `npm run build` |
+| JS budget (300 KB gzip/page) | `npm run check:budget` |
+| Local preview | `npm run preview` |
+| Deploy | `npm run deploy` |
 
 ## Rules
 

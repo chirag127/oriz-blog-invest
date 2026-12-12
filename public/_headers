@@ -1,4 +1,4 @@
-/blog/invest/_next/static/*
+/blog/invest/_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
 /blog/invest/pagefind/*
