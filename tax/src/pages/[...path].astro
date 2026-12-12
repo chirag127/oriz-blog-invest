@@ -1,0 +1,240 @@
+---
+import { render } from 'astro:content'
+import { badgeVariants } from '@chirag127/oriz-shell/ui/badge'
+import { Card, CardContent, CardTitle, CardHeader } from '@chirag127/oriz-shell/ui/card'
+import Callout from '@/components/Callout.astro'
+import Chart from '@/components/Chart.astro'
+import Mermaid from '@/components/Mermaid.astro'
+import NotAdvice from '@/components/NotAdvice.astro'
+import Pagination from '@/components/Pagination.astro'
+import PostList from '@/components/PostList.astro'
+import Term from '@/components/Term.astro'
+import ToolLink from '@/components/ToolLink.astro'
+import TopicSidebar from '@/components/TopicSidebar.astro'
+import BaseLayout from '@/layouts/BaseLayout.astro'
+import { estimateReadingMinutes, formatIsoDate } from '@/lib/format'
+import { crumbsFor, crumbsJsonLd } from '@/lib/nav'
+import { allMeta, getPost } from '@/lib/posts'
+import { pageCount, paginate, pillarFor, relatedPosts } from '@/lib/related'
+import { categoryHref, postHref, resolvePath, staticPaths, subcategoryHref } from '@/lib/routes'
+import { breadcrumbsJsonLd, postJsonLd } from '@/lib/seo'
+import { getCategory, getSubcategory } from '@/lib/taxonomy'
+import { withBase } from '@/lib/url'
+
+export async function getStaticPaths() {
+  const meta = await allMeta()
+  return staticPaths(meta).map((path) => ({ params: { path: path.join('/') } }))
+}
+
+const segments = (Astro.params.path ?? '').split('/').filter(Boolean)
+const meta = await allMeta()
+const view = resolvePath(segments, new Set(meta.map((p) => p.slug)))
+if (!view) throw new Error(`No view for ${Astro.params.path}`)
+
+const hostOf = (url: string): string => {
+  try {
+    return new URL(url).hostname.replace(/^www\./, '')
+  } catch {
+    return url
+  }
+}
+
+let title: string | undefined
+let description: string | undefined
+let jsonLd: Record<string, unknown>[] = []
+let sidebar: { category?: string; subcategory?: string; toc: { id: string; label: string; depth: number }[] } = {
+  toc: [],
+}
+
+// Post view data
+const post = view.kind === 'post' ? await getPost(view.slug) : undefined
+const rendered = post ? await render(post) : undefined
+const Content = rendered?.Content
+const data = post?.data
+const category = data ? getCategory(data.category) : undefined
+const sub = data ? getSubcategory(data.category, data.subcategory) : undefined
+const here = withBase(`/${Astro.params.path}/`)
+const crumbs =
+  view.kind === 'post' && data
+    ? crumbsFor({ current: here, category: data.category, subcategory: data.subcategory, post: { title: data.title } })
+    : crumbsFor({
+        current: here,
+        category: view.kind === 'post' ? undefined : view.category,
+        subcategory: view.kind === 'subcategory' ? view.subcategory : undefined,
+      })
+const faq = data?.faq ?? []
+const minutes = post ? estimateReadingMinutes(post.body ?? '') : 0
+const metaItem = data ? meta.find((m) => m.slug === data.slug) : undefined
+const related = metaItem ? relatedPosts(metaItem, meta, 4) : []
+const pillar = metaItem && data?.type === 'supporting' ? pillarFor(metaItem, meta) : undefined
+
+// Listing view data
+const cat = view.kind === 'post' ? undefined : getCategory(view.category)
+const lsub = view.kind === 'subcategory' ? getSubcategory(view.category, view.subcategory) : undefined
+const listed =
+  view.kind === 'post'
+    ? []
+    : meta.filter((p) => p.category === view.category && (view.kind === 'category' || p.subcategory === view.subcategory))
+const pages = pageCount(listed.length)
+const shown = view.kind === 'post' ? [] : paginate(listed, view.page)
+const listingTitle = lsub ? lsub.title : cat?.title
+const hrefFor = (n: number): string =>
+  cat ? withBase(lsub ? subcategoryHref(cat.slug, lsub.slug, n) : categoryHref(cat.slug, n)) : ''
+
+if (view.kind === 'post' && data) {
+  title = data.title
+  description = data.description
+  jsonLd = postJsonLd({
+    title: data.title,
+    description: data.description,
+    slug: data.slug,
+    published: data.published,
+    updated: data.updated,
+    author: data.author,
+    breadcrumbs: crumbsJsonLd(crumbs),
+    faq,
+  })
+  sidebar = {
+    category: data.category,
+    subcategory: data.subcategory,
+    toc: (rendered?.headings ?? [])
+      .filter((h) => h.depth === 2 || h.depth === 3)
+      .map((h) => ({ id: h.slug, label: h.text, depth: h.depth })),
+  }
+} else if (view.kind !== 'post' && cat) {
+  const suffix = view.page > 1 ? ` (page ${view.page})` : ''
+  title = lsub ? `${lsub.title}: ${cat.short}${suffix}` : `${cat.title}${suffix}`
+  description = lsub
+    ? `Plain, sourced guides on ${lsub.title.toLowerCase()} in Indian tax (${cat.short.toLowerCase()}).`
+    : cat.description
+  jsonLd = [breadcrumbsJsonLd(crumbsJsonLd(crumbs))]
+  sidebar = {
+    category: view.category,
+    subcategory: view.kind === 'subcategory' ? view.subcategory : undefined,
+    toc: [],
+  }
+}
+const components = { Callout, Chart, Mermaid, NotAdvice, Term, ToolLink }
+---
+<BaseLayout title={title} description={description} jsonLd={jsonLd}>
+  <div class="flex w-full flex-col px-4 py-6 sm:px-6 lg:flex-row lg:gap-8">
+    <TopicSidebar category={sidebar.category} subcategory={sidebar.subcategory} toc={sidebar.toc} />
+    <article class="min-w-0 flex-1">
+      <nav aria-label="Breadcrumb" class="mb-3">
+        <ol class="flex flex-wrap items-center gap-1.5 text-sm text-muted-foreground">
+          {crumbs.map((c, i) => (
+            <li class="inline-flex items-center gap-1.5">
+              {i > 0 && <span aria-hidden="true">/</span>}
+              {i === crumbs.length - 1 ? <span aria-current="page" class="font-medium text-foreground">{c.label}</span> : <a href={c.href} class="hover:text-foreground hover:underline">{c.label}</a>}
+            </li>
+          ))}
+        </ol>
+      </nav>
+
+      {view.kind === 'post' && data && Content && (
+        <>
+          <header class="space-y-2">
+            <p class="text-sm text-muted-foreground">
+              {category && <a class="hover:underline" href={withBase(categoryHref(category.slug))}>{category.short}</a>}
+              {category && sub && ' / '}
+              {category && sub && <a class="hover:underline" href={withBase(subcategoryHref(category.slug, sub.slug))}>{sub.title}</a>}
+            </p>
+            <h1 class="text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{data.title}</h1>
+            <p class="text-lg text-muted-foreground">{data.description}</p>
+            <p class="flex flex-wrap gap-x-3 gap-y-1 text-sm text-muted-foreground">
+              <span>By {data.author}</span>
+              <span aria-hidden="true">·</span>
+              <span>Updated <time datetime={data.updated}>{formatIsoDate(data.updated)}</time></span>
+              {data.taxYear && <><span aria-hidden="true">·</span><span>Tax year {data.taxYear}</span></>}
+              <span aria-hidden="true">·</span>
+              <span>{minutes} min read</span>
+            </p>
+          </header>
+
+          <section aria-label="In short" class="my-6">
+            <Card size="sm" className="bg-muted/50">
+              <CardHeader><CardTitle className="text-base font-semibold"><h2>In short</h2></CardTitle></CardHeader>
+              <CardContent><p class="leading-relaxed">{data.tldr}</p></CardContent>
+            </Card>
+          </section>
+
+          {pillar && (
+            <p class="mb-6 text-sm">
+              Part of the complete guide:{' '}
+              <a class="font-medium underline underline-offset-4" href={withBase(postHref(pillar.slug))}>{pillar.title}</a>
+            </p>
+          )}
+
+          <div class="post">
+            <Content components={components} />
+          </div>
+
+          {faq.length > 0 && (
+            <section aria-labelledby="faq" class="mt-10">
+              <h2 id="faq" class="text-2xl font-semibold">Frequently asked questions</h2>
+              <dl class="mt-4 grid gap-4">
+                {faq.map((item) => (
+                  <div>
+                    <dt class="font-semibold">{item.question}</dt>
+                    <dd class="mt-1 text-muted-foreground">{item.answer}</dd>
+                  </div>
+                ))}
+              </dl>
+            </section>
+          )}
+
+          <section aria-labelledby="sources" class="mt-10">
+            <h2 id="sources" class="text-xl font-semibold">Sources</h2>
+            <p class="mt-1 text-sm text-muted-foreground">Checked on <time datetime={data.lastChecked}>{formatIsoDate(data.lastChecked)}</time>.</p>
+            <ol class="mt-3 list-decimal space-y-1 ps-6 text-sm">
+              {data.sources.map((source) => (
+                <li class="break-words">
+                  <a class="underline underline-offset-4" href={source} rel="noopener">{hostOf(source)}</a>
+                  <span class="text-muted-foreground"> {source.replace(/^https?:\/\/(www\.)?/, '').slice(0, 90)}</span>
+                </li>
+              ))}
+            </ol>
+          </section>
+
+          {related.length > 0 && (
+            <section aria-labelledby="related" class="mt-10">
+              <h2 id="related" class="mb-4 text-xl font-semibold">Related guides</h2>
+              <PostList posts={related} />
+            </section>
+          )}
+        </>
+      )}
+
+      {view.kind !== 'post' && cat && (
+        <>
+          <header class="space-y-2">
+            <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">
+              {listingTitle}{view.page > 1 && <span class="text-muted-foreground"> (page {view.page})</span>}
+            </h1>
+            <p class="text-lg text-muted-foreground">
+              {lsub ? `Guides on ${lsub.title.toLowerCase()}, part of ${cat.short.toLowerCase()}.` : cat.description}
+            </p>
+          </header>
+          {!lsub && (
+            <nav aria-label={`${cat.short} subtopics`} class="mt-6">
+              <ul class="flex flex-wrap gap-2">
+                {cat.subcategories.map((s) => {
+                  const count = listed.filter((p) => p.subcategory === s.slug).length
+                  return (
+                    <li>
+                      <a href={withBase(subcategoryHref(cat.slug, s.slug))} class={badgeVariants({ variant: 'outline' }) + ' h-auto gap-2 px-3 py-1 text-sm'}>
+                        {s.title}<span class="text-xs text-muted-foreground">{count}</span>
+                      </a>
+                    </li>
+                  )
+                })}
+              </ul>
+            </nav>
+          )}
+          <div class="mt-6"><PostList posts={shown} /></div>
+          <Pagination page={view.page} pages={pages} hrefFor={hrefFor} />
+        </>
+      )}
+    </article>
+  </div>
+</BaseLayout>

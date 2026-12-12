@@ -1,0 +1,60 @@
+@import '@chirag127/oriz-design/globals.css';
+@source '../../node_modules/@chirag127/oriz-shell/src';
+
+html { font-size: 18px; }
+body { font-family: var(--font-sans); line-height: 1.6; }
+code, kbd, samp { font-family: var(--font-mono); }
+
+/* Post body: reading text keeps about 70 characters per line. */
+.post > * + * { margin-top: 1rem; }
+.post h2 { margin-top: 2.25rem; font-size: 1.5rem; font-weight: 700; line-height: 1.25; scroll-margin-top: 1rem; }
+.post h3 { margin-top: 1.75rem; font-size: 1.15rem; font-weight: 600; scroll-margin-top: 1rem; }
+.post h4 { margin-top: 1.25rem; font-weight: 600; }
+.post p, .post li { max-width: 70ch; }
+.post ul { list-style: disc; padding-left: 1.5rem; }
+.post ol { list-style: decimal; padding-left: 1.5rem; }
+.post li + li { margin-top: 0.35rem; }
+.post a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+.post strong { font-weight: 700; }
+.post blockquote { border-left: 3px solid var(--border); padding-left: 1rem; color: var(--muted-foreground); }
+.post hr { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
+.post :not(pre) > code { font-size: 0.875em; padding: 0.1em 0.35em; border-radius: 0.3rem; background: var(--muted); }
+.post pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--border); border-radius: 0.5rem; font-size: 0.875rem; }
+.post table { display: block; overflow-x: auto; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.post th, .post td { border-bottom: 1px solid var(--border); padding: 0.45rem 0.7rem; text-align: left; vertical-align: top; }
+.post th { font-weight: 600; background: var(--muted); }
+.post img { max-width: 100%; height: auto; }
+
+.dark .astro-code, .dark .astro-code span { color: var(--shiki-dark) !important; background-color: var(--shiki-dark-bg) !important; }
+
+/* Glossary popovers (native popover API, no JavaScript). */
+.oriz-term-trigger {
+  cursor: help;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 3px;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+.oriz-term-popover {
+  margin: auto;
+  max-width: min(28rem, calc(100vw - 2rem));
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--popover);
+  color: var(--popover-foreground);
+  padding: 1rem 1.25rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.18);
+}
+.oriz-term-popover::backdrop { background: rgb(0 0 0 / 0.25); }
+@media (prefers-reduced-motion: no-preference) {
+  .oriz-term-popover:popover-open { animation: oriz-fade-in 150ms ease-out; }
+}
+@keyframes oriz-fade-in { from { opacity: 0; transform: translateY(4px); } }
+
+.oriz-mermaid svg { max-width: 100%; height: auto; }

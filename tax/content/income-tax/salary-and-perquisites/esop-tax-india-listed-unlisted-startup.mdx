@@ -1,0 +1,143 @@
+---
+title: "ESOP tax in India for tax year 2026-27: the perquisite at exercise, capital gains at sale, FMV rules and the startup deferral"
+description: "How employee stock options are taxed in India under the Income-tax Act 2025: the salary perquisite on exercise (fair market value minus exercise price), how FMV is fixed for listed and unlisted shares, employer TDS under section 392, the cost base for the later sale, capital gains on listed and unlisted shares, the eligible-startup TDS deferral and a worked two-stage example."
+slug: esop-tax-india-listed-unlisted-startup
+hub: tax
+category: income-tax
+subcategory: salary-and-perquisites
+tags:
+  - esop
+  - perquisite
+  - salary
+  - startup
+  - capital-gains
+  - fmv
+  - section-392
+  - unlisted-shares
+type: supporting
+tldr: "ESOPs are taxed twice. On exercise, the fair market value of the shares minus the price you pay is salary, taxed at your slab rate, and your employer deducts TDS under section 392. On sale, the gain over that same fair market value is a capital gain. For listed shares FMV is the average of the opening and closing price on the exercise date; for unlisted shares it is a merchant banker's valuation on that date or up to 180 days before. Employees of an eligible startup can defer the TDS until 48 months after the year of allotment, sale or leaving, whichever comes first. You can owe tax on shares you cannot yet sell."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Taxation-of-Employee-Stock-Option-Plan-ESOP_2026-05-19_12-46-31_991211_en.pdf/96391c33-3a4d-f98f-cfc3-02ab71b58261?version=2.0&t=1780051139185&download=true
+  - https://wm.incometaxindia.gov.in/w/schedulde_esop
+  - https://www.incometaxindia.gov.in/web/guest/w/fair-market-value
+  - https://www.incometaxindia.gov.in//documents/d/guest/form-130-faqs
+  - https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf
+  - https://www.gov.uk/tax-employee-share-schemes
+migratedFrom:
+  - dhanpedia/src/content/taxation/tax-esop-stock-grants.mdx
+  - dhanpedia/src/content/taxation/tax-esop-vesting-tax-walkthrough.mdx
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+An employee stock option gives you the right to buy your employer's shares at a fixed price. Indian tax treats that right in two steps. When you **exercise** and get the shares, the discount is salary. When you **sell**, the rest of the rise is a capital gain. The first step is the one that surprises people: the tax is due even if you cannot sell the shares.
+
+This post covers ESOPs in Indian companies, listed or unlisted. RSUs and ESPP from a foreign parent are in the [foreign shares and RSU post](/foreign-shares-rsu-espp-tax-india/).
+
+## The lifecycle
+
+| Event | Tax? | What is taxed | Rate | Who deducts |
+| --- | --- | --- | --- | --- |
+| Grant | No | — | — | — |
+| Vesting | No (for options) | — | — | — |
+| Exercise | Yes | FMV on exercise date minus exercise price, as a salary perquisite | Your slab rate | Employer, as salary TDS under section 392 |
+| Sale | Yes | Sale price minus FMV on exercise date | Capital gains rates | You, through advance tax |
+
+The FMV on the exercise date is your **cost** for the sale. The part already taxed as salary is never taxed again. Using the exercise price as cost by mistake taxes the same rupee twice.
+
+## How FMV is fixed
+
+The department's ESOP note and its fair market value page set the method:
+
+- **Listed shares:** the average of the opening and closing price on the exercise date on a recognised exchange. If there was no trade that day, the closing price on the nearest earlier trading day.
+- **Unlisted shares:** the value set by a SEBI-registered Category I merchant banker on the exercise date or on any date up to 180 days before it.
+
+Ask HR for the valuation report on an unlisted exercise. You need it for your return and for the cost on a later sale.
+
+## Stage 1: the perquisite
+
+The perquisite is added to your salary in Form 130 (the new Form 16). Your employer deducts TDS on it at your slab rate, along with the rest of your salary. If the perquisite is large, ask payroll how they will recover the TDS: from that month's salary, from the following months or by asking you for cash.
+
+The new regime usually stays better in an exercise year, because a big perquisite pushes income into the 30% band where the old regime's deductions matter less. Re-run the comparison anyway; see the [income tax guide](/income-tax-india-2026-27-guide/).
+
+## Stage 2: the sale
+
+| Shares | Long-term after | Long-term rate | Short-term rate |
+| --- | --- | --- | --- |
+| Listed in India, STT paid on sale | 12 months from allotment | 12.5% above the 1.25 lakh yearly exemption (section 198) | 20% (section 196) |
+| Unlisted, or sold in a buyback or secondary sale | 24 months | 12.5% (section 197) | Slab rate |
+
+The holding period runs from the **allotment** of shares, not from the grant. Details are in the [capital gains guide](/capital-gains-tax-india-2026-27/). A company buyback is taxed differently from a sale; read the company's buyback note before tendering.
+
+## The startup deferral
+
+Employees of an **eligible startup** (DPIIT-recognised with the inter-ministerial board certificate for the startup tax holiday) can defer the tax on the perquisite. The employer does not deduct or pay it at exercise. The tax becomes due within 14 days after the **earliest** of:
+
+1. 48 months from the end of the year in which the shares were allotted,
+2. the date you sell the shares, or
+3. the date you leave the company.
+
+The department's "tax deferred on ESOP" schedule describes the 48-month trigger. The amount of tax is fixed at exercise; only the timing moves. Few startups hold the certificate, so confirm with your employer before planning around it. We could not confirm the 2025 Act section number for the deferral.
+
+## A worked example: listed company
+
+Rahul exercises 1,000 options at an exercise price of 500. The FMV on the exercise date is 1,500. His other salary is 20 lakh, new regime. He sells 15 months later at 1,800.
+
+**Stage 1.** Perquisite = (1,500 − 500) × 1,000 = **10,00,000**.
+
+| | Without the perquisite | With the perquisite |
+| --- | --- | --- |
+| Taxable salary (after 75,000 standard deduction) | 19,25,000 | 29,25,000 |
+| Slab tax | 1,85,000 | 4,57,500 |
+| Cess | 7,400 | 18,300 |
+| Total | 1,92,400 | 4,75,800 |
+
+The perquisite adds **2,83,400** of tax in the exercise year, all through salary TDS.
+
+**Stage 2.** Gain = (1,800 − 1,500) × 1,000 = 3,00,000, long-term. Taxable after the 1.25 lakh exemption: 1,75,000 at 12.5% = 21,875, plus cess = **22,750**.
+
+Total tax on the grant: about 3.06 lakh on a gross gain of 13 lakh (1,800 − 500, times 1,000).
+
+## A worked example: unlisted startup
+
+Ananya exercises 5,000 options at 10. The merchant banker's FMV is 200. Perquisite = 190 × 5,000 = **9,50,000**. The shares cannot be sold.
+
+- **Without the deferral**, her employer deducts TDS on 9.5 lakh of extra salary in the exercise year. She pays tax in cash on shares she cannot sell.
+- **With the deferral**, no TDS at exercise. If she stays and does not sell, the tax falls due after the 48-month window.
+- **If the company later fails**, the perquisite tax is not refunded. Her shares become a capital loss, which can only absorb capital gains. This is the main risk of exercising early in an unlisted company.
+
+## Practical checklist
+
+1. Before exercising, ask HR for the FMV method, the TDS recovery plan and whether the deferral applies.
+2. Keep the exercise statement, the FMV or valuation report and the allotment date.
+3. Check that Form 130 shows the perquisite and the TDS.
+4. On sale, use the exercise-date FMV as cost in Schedule CG.
+5. Pay advance tax on the gain in the instalment after the sale; employer TDS covers only the perquisite. See the [advance tax post](/advance-tax-tax-year-2026-27/).
+6. File ITR-2 in any year you sell shares; ITR-1 cannot hold most capital gains.
+
+## How other countries tax employee options
+
+| | India | United Kingdom | United States |
+| --- | --- | --- | --- |
+| Tax at exercise | Yes: discount is salary | None under approved EMI schemes; income tax for unapproved options | None for ISOs (but AMT may apply); income for non-qualified options |
+| Tax at sale | Capital gains on the rise after exercise | Capital gains, with possible Business Asset Disposal Relief | Capital gains; ISOs held long enough get long-term rates on the whole gain |
+| Startup relief | TDS deferral for eligible startups | EMI scheme | ISO rules and QSBS for shares |
+
+India taxes at exercise for almost everyone. The UK and US both have common schemes that move the tax to the sale.
+
+## Sources and how we checked
+
+- Income Tax Department note "Taxation of Employee Stock Option Plan (ESOP)" and the fair market value page.
+- Department schedule "Tax deferred on ESOP" for the 48-month trigger.
+- Form 130 FAQ and the 2025 Act for section 392 TDS on salary.
+- gov.uk guidance on employee share schemes.
+- Worked examples are our own arithmetic on the tax year 2026-27 new-regime slabs.
+
+Last checked on 11 December 2026.

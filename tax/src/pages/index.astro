@@ -1,0 +1,63 @@
+---
+import { Card, CardDescription, CardHeader, CardTitle } from '@chirag127/oriz-shell/ui/card'
+import PostList from '@/components/PostList.astro'
+import TopicSidebar from '@/components/TopicSidebar.astro'
+import BaseLayout from '@/layouts/BaseLayout.astro'
+import { allMeta } from '@/lib/posts'
+import { categoryHref } from '@/lib/routes'
+import { homeJsonLd } from '@/lib/seo'
+import { CATEGORIES, HUB } from '@/lib/taxonomy'
+import { withBase } from '@/lib/url'
+
+const all = await allMeta()
+const pillars = all.filter((p) => p.type === 'pillar')
+const latest = all.slice(0, 6)
+const toc = [
+  ...(pillars.length > 0 ? [{ id: 'start', label: 'Start here', depth: 2 }] : []),
+  { id: 'topics', label: 'Topics', depth: 2 },
+  { id: 'latest', label: 'Latest updates', depth: 2 },
+]
+---
+<BaseLayout jsonLd={homeJsonLd()}>
+  <div class="flex w-full flex-col px-4 py-6 sm:px-6 lg:flex-row lg:gap-8">
+    <TopicSidebar toc={toc} />
+    <article class="min-w-0 flex-1">
+      <div class="space-y-2">
+        <h1 class="text-3xl font-bold tracking-tight sm:text-4xl">Tax guides for India</h1>
+        <p class="text-lg text-muted-foreground">{HUB.description}</p>
+        <p class="text-sm text-muted-foreground">Every guide shows its official sources and the date they were last checked. General information, not tax advice.</p>
+      </div>
+      {pillars.length > 0 && (
+        <section id="start" class="mt-8 scroll-mt-4">
+          <h2 class="text-xl font-semibold">Start here</h2>
+          <div class="mt-3"><PostList posts={pillars} /></div>
+        </section>
+      )}
+      <section id="topics" class="mt-10 scroll-mt-4">
+        <h2 class="text-xl font-semibold">Topics</h2>
+        <ul class="mt-3 grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))]">
+          {CATEGORIES.map((c) => {
+            const count = all.filter((p) => p.category === c.slug).length
+            return (
+              <li>
+                <a href={withBase(categoryHref(c.slug))} class="block h-full no-underline">
+                  <Card size="sm" className="h-full transition-colors hover:bg-muted">
+                    <CardHeader>
+                      <p class="text-sm text-muted-foreground">{count} {count === 1 ? 'guide' : 'guides'}</p>
+                      <CardTitle className="text-lg font-semibold"><h3>{c.title}</h3></CardTitle>
+                      <CardDescription>{c.description}</CardDescription>
+                    </CardHeader>
+                  </Card>
+                </a>
+              </li>
+            )
+          })}
+        </ul>
+      </section>
+      <section id="latest" class="mt-10 scroll-mt-4">
+        <h2 class="text-xl font-semibold">Latest updates</h2>
+        <div class="mt-3"><PostList posts={latest} /></div>
+      </section>
+    </article>
+  </div>
+</BaseLayout>

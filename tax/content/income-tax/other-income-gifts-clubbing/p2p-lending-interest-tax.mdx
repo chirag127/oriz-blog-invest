@@ -1,0 +1,141 @@
+---
+title: "P2P lending tax in India for tax year 2026-27: slab-rate interest, defaults and why bad loans are hard to deduct"
+description: "How peer-to-peer lending interest is taxed under the Income-tax Act 2025: Income from other sources vs business income, why platforms usually deduct no TDS, advance tax obligations, why retail lenders struggle to write off borrower defaults, and post-tax return arithmetic."
+slug: p2p-lending-interest-tax
+hub: tax
+category: income-tax
+subcategory: other-income-gifts-clubbing
+tags:
+  - p2p-lending
+  - interest-tax
+  - other-income
+  - bad-debts
+  - advance-tax
+  - section-92
+  - nbfc-p2p
+type: supporting
+tldr: "Interest earned from RBI-regulated NBFC-P2P lending platforms is taxed at your normal slab rate under Income from other sources (section 92 of the Income-tax Act 2025). Borrowers are usually individuals who do not deduct TDS, so you must track gross interest yourself and pay advance tax if your net tax payable exceeds 10,000. The sharpest tax trap in P2P lending is defaults: if you report under Income from other sources, there is no bad-debt deduction for unpaid principal, meaning you can pay tax on interest received while absorbing capital losses with no tax relief."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://egazette.gov.in/WriteReadData/2025/265620.pdf
+  - https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=11137
+  - https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns
+  - https://www.gov.uk/guidance/peer-to-peer-lending
+  - https://www.irs.gov/taxtopics/tc453
+migratedFrom:
+  - content/blog/p2p-lending-india/part-5-tax-implications.mdx
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+Peer-to-peer (P2P) lending platforms advertise double-digit gross interest rates, often 10% to 14% a year. What actually lands in your pocket depends on two tax realities that brochures leave out: every rupee of interest is taxed at your top slab rate, and borrower defaults usually produce **zero** tax write-off for a retail lender.
+
+This supporting guide covers the tax rules for P2P lending under the Income-tax Act 2025 and links back to the [Income tax in India for tax year 2026-27 pillar guide](/income-tax-india-2026-27-guide/).
+
+## Head of income and tax rate
+
+For almost all salaried and retail lenders, interest received through an RBI-registered NBFC-P2P platform is taxed under **Income from other sources** (**section 92** of the Income-tax Act 2025, formerly section 56).
+
+- **Rate:** your normal income-tax slab rate plus 4% cess (and surcharge if applicable), in both the new regime (section 202) and the old regime.
+- **No special savings deduction:** P2P interest does not qualify for the savings-account interest deduction (old section 80TTA) or the senior-citizen bank/post-office deposit deduction (old section 80TTB), because an NBFC-P2P platform is neither a bank nor a post office.
+- **Rebate eligibility:** because P2P interest is normal slab-rate income (not special-rate income), it qualifies for the **section 156 rebate** if your total taxable income stays up to 12,00,000 under the new regime.
+
+### What counts as taxable interest
+
+Report the **gross interest** credited or received during the tax year (1 April to 31 March), not just the cash you transferred out of the escrow account to your bank.
+
+- **Principal repayments** returned by borrowers are your own capital coming back — they are not income.
+- **Platform fees** deducted from your payouts or charged by the NBFC-P2P platform: under Income from other sources, only expenses laid out wholly and exclusively for earning that income are deductible (section 93). Keep the platform's annual GST invoice if you claim direct collection or platform fees; many conservative filers report gross interest and do not claim incidental charges.
+
+## Why TDS is almost never deducted (and why that is a trap)
+
+Under **section 393(1), Table, Sl. No. 5(iii)** (formerly section 194A), TDS on non-bank interest is required only when the payer is a **specified person** (a company, firm, or an individual/HUF whose business turnover crossed the audit threshold in the previous year) and interest exceeds **10,000** in a year.
+
+In P2P lending, the platform is merely an intermediary operating escrow accounts. The actual borrowers are dozens or hundreds of individual consumers, each paying you a few hundred rupees of interest. Because individual non-business borrowers are not required to deduct TDS, **no TDS is withheld**, and the interest often does **not** appear in Form 26AS or Form 168 (AIS).
+
+That does not make it tax-free. Omitting it is still under-reporting income, and if your total tax liability after employer and bank TDS is **10,000 or more**, you must pay quarterly **advance tax** under section 404 or face interest under sections 424 and 425. See [Advance tax in tax year 2026-27](/advance-tax-tax-year-2026-27/).
+
+## The default trap: why bad loans rarely reduce your tax
+
+This is the single biggest asymmetry in P2P lending taxation.
+
+Suppose you lend 5,00,000 across 100 borrowers at 12% nominal interest. Over the year:
+
+- Performing borrowers pay you **55,000** of interest.
+- Five borrowers default permanently, costing you **25,000** of principal.
+- Your true economic profit is **30,000** (6% return).
+
+Now look at how the tax law treats that year if you report under **Income from other sources**:
+
+| Item | Economic reality | Tax computation (Other Sources) |
+| --- | --- | --- |
+| Interest earned | +55,000 | +55,000 taxable |
+| Principal lost to defaults | -25,000 | **0 deduction allowed** |
+| Net income | 30,000 | **55,000** |
+| Tax at 30% + 4% cess (31.2%) | — | **17,160** |
+| Net cash kept after tax | 12,840 (2.57% net return!) | Effective tax on real profit: **57.2%** |
+
+<Callout type="warning" title="You can pay tax on a P2P portfolio that lost money overall">
+Under Income from other sources, bad debt write-offs are not available. Bad-debt deductions exist under the business head (formerly section 36(1)(vii)) only when money-lending is carried on as a regular business and the debt was part of business stock-in-trade. A casual salaried lender cannot casually claim principal defaults as a tax deduction without risking disallowance during scrutiny.
+</Callout>
+
+<Chart
+  spec={{
+    type: "bar",
+    title: "Post-tax net return on a 12% gross P2P portfolio in the 30% slab as default rate rises",
+    xLabel: "Annual principal default rate, %",
+    yLabel: "Net post-tax return, %",
+    data: [
+      { x: "0% defaults", y: 8.26 },
+      { x: "2% defaults", y: 6.26 },
+      { x: "4% defaults", y: 4.26 },
+      { x: "6% defaults", y: 2.26 },
+      { x: "8% defaults", y: 0.26 }
+    ]
+  }}
+/>
+
+Look at how quickly the headline 12% yield collapses once 31.2% tax and even a 4% default rate combine: your post-tax yield falls to **4.26%**, below a tax-advantaged arbitrage fund or a safe bank FD after tax.
+
+## Can a lender report P2P lending as a business?
+
+A few large, full-time lenders ask whether they can report P2P lending under **Profits and gains of business or profession** so they can write off bad debts. That carries heavy conditions and compliance costs:
+
+- You must demonstrate genuine, organised, continuous money-lending activity (not passive clicks on a retail app).
+- State money-lending laws and RBI NBFC-P2P lender caps (RBI Master Directions cap aggregate exposure of an individual lender across all P2P platforms at 50 lakh, with net-worth certification required above 10 lakh) limit scale.
+- Moving to business income forces you off ITR-1/ITR-2 onto **ITR-3**, requires maintaining formal books of account, and restricts switching freely between the new and old tax regimes.
+
+For almost every salaried individual, Income from other sources is the right head — which means you should price **non-deductible default risk** into your decision before lending a rupee.
+
+## How to report P2P interest in your ITR
+
+1. Download the **annual tax statement** (interest and principal breakup) from every NBFC-P2P platform for 1 April to 31 March.
+2. Add up gross interest earned across all platforms.
+3. Report it in **ITR-1, ITR-2, ITR-3 or ITR-4** under **Schedule OS (Income from Other Sources) -> Interest from others**.
+4. In the rare case a corporate or audited borrower deducted TDS, verify the entry in Form 168 (AIS) and claim credit in Schedule TDS.
+5. Keep copies of the platform's annual interest summary and bank transfer proofs for at least six years.
+
+## India compared with the UK and US
+
+| Feature | India (2026-27) | United Kingdom (2026-27) | United States (2026) |
+| --- | --- | --- | --- |
+| Tax on P2P interest | Slab rate (up to 31.2% + surcharge) | Slab rate (within Personal Savings Allowance, or tax-free inside an Innovative Finance ISA) | Ordinary federal and state income tax |
+| Tax relief on P2P borrower defaults | **None** for retail lenders under Other Sources | **Yes** — HMRC explicitly allows P2P bad-debt relief to offset other P2P interest in the same year or carry forward | **Yes** — IRS allows non-business bad debts (when wholly worthless) to be claimed as a **short-term capital loss** |
+
+Both HMRC and the IRS updated their rules years ago to recognise that P2P defaults are real economic losses. Until Indian tax law creates a matching relief for retail P2P lenders, the tax asymmetry stays heavily tilted against high-bracket investors.
+
+<ToolLink app="money" tool="income-tax" />
+
+## Sources and how we checked
+
+- Income-tax Act 2025 (Gazette Act No. 30 of 2025): sections 92, 93, 393(1) Table Sl. No. 5(iii), 404, 424 and 425.
+- RBI Master Directions for NBFC – Peer to Peer Lending Platform (`rbi.org.in`).
+- HMRC guidance on peer-to-peer lending bad-debt relief (`gov.uk`) and IRS Topic 453 on bad debt deduction (`irs.gov`).
+
+Last checked on 11 December 2026. Download your platform's annual interest certificate before filing.

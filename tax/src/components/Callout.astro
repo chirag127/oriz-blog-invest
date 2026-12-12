@@ -1,0 +1,19 @@
+---
+import { Alert, AlertDescription, AlertTitle } from '@chirag127/oriz-shell/ui/alert'
+
+interface Props {
+  type?: 'info' | 'warning' | 'error' | 'success'
+  title?: string
+}
+const { type = 'info', title } = Astro.props
+const tone: Record<string, string> = {
+  info: 'border-sky-500/40 bg-sky-500/10',
+  warning: 'border-amber-500/50 bg-amber-500/10',
+  error: 'border-red-500/50 bg-red-500/10',
+  success: 'border-emerald-500/40 bg-emerald-500/10',
+}
+---
+<Alert role="note" className={`my-6 ${tone[type] ?? tone.info}`}>
+  {title && <AlertTitle className="font-semibold text-foreground">{title}</AlertTitle>}
+  <AlertDescription className="callout-body text-base text-foreground"><slot /></AlertDescription>
+</Alert>

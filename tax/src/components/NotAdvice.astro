@@ -1,0 +1,17 @@
+---
+import { Alert, AlertDescription, AlertTitle } from '@chirag127/oriz-shell/ui/alert'
+import { formatIsoDate } from '@/lib/format'
+
+interface Props {
+  lastChecked: string
+}
+const { lastChecked } = Astro.props
+---
+<Alert role="note" aria-label="Not tax advice" className="my-6 border-amber-500/40 bg-amber-500/10">
+  <AlertTitle className="font-semibold text-foreground">General information, not tax advice.</AlertTitle>
+  <AlertDescription className="text-[0.95rem] leading-relaxed text-foreground">
+    <p>
+      The author is not a chartered accountant or a registered tax adviser. Rules change every year, so check the official sources at the end of this post or ask a professional before you act. Last checked <time datetime={lastChecked}>{formatIsoDate(lastChecked)}</time>.
+    </p>
+  </AlertDescription>
+</Alert>

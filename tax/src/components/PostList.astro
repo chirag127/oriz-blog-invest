@@ -1,0 +1,45 @@
+---
+import { Badge } from '@chirag127/oriz-shell/ui/badge'
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@chirag127/oriz-shell/ui/card'
+import { formatIsoDate } from '@/lib/format'
+import type { PostMeta } from '@/lib/related'
+import { postHref } from '@/lib/routes'
+import { getCategory, getSubcategory } from '@/lib/taxonomy'
+import { withBase } from '@/lib/url'
+
+interface Props {
+  posts: readonly PostMeta[]
+  empty?: string
+}
+const { posts, empty = 'No posts here yet. New guides are added every week.' } = Astro.props
+---
+{posts.length === 0 ? (
+  <p class="text-muted-foreground">{empty}</p>
+) : (
+  <ul class="grid gap-4 [grid-template-columns:repeat(auto-fit,minmax(min(100%,24rem),1fr))]">
+    {posts.map((post) => {
+      const sub = getSubcategory(post.category, post.subcategory)
+      return (
+        <li>
+          <a href={withBase(postHref(post.slug))} class="block h-full no-underline">
+            <Card size="sm" className="h-full transition-colors hover:bg-muted">
+              <CardHeader>
+                <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-muted-foreground">
+                  {post.type === 'pillar' && <Badge variant="outline">Complete guide</Badge>}
+                  <span>{getCategory(post.category)?.short}</span>
+                  {sub && <span aria-hidden="true">/</span>}
+                  {sub && <span>{sub.title}</span>}
+                </p>
+                <CardTitle className="text-lg font-semibold leading-snug"><h3>{post.title}</h3></CardTitle>
+                <CardDescription>{post.description}</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <p class="text-xs text-muted-foreground">Updated {formatIsoDate(post.updated)}</p>
+              </CardContent>
+            </Card>
+          </a>
+        </li>
+      )
+    })}
+  </ul>
+)}

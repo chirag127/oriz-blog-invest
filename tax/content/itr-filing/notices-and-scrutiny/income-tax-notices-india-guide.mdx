@@ -1,0 +1,144 @@
+---
+title: "Income tax notices in India for tax year 2026-27: intimations, defective returns, scrutiny and how to respond"
+description: "How to read and answer Indian income tax notices under the Income-tax Act 2025: verifying DIN authenticity, section 270(1) intimations (old 143(1)), defective returns under section 263(7) (old 139(9)), inquiry under section 268(1), reassessment under sections 280 and 281 (old 148/148A), and the 30-day response checklist."
+slug: income-tax-notices-india-guide
+hub: tax
+category: itr-filing
+subcategory: notices-and-scrutiny
+tags:
+  - tax-notice
+  - section-270
+  - section-263
+  - section-280
+  - section-281
+  - defective-return
+  - faceless-assessment
+  - din-verification
+type: supporting
+tldr: "Most income tax emails are routine automated intimations under section 270(1) of the Income-tax Act 2025 (formerly section 143(1)), not audits. Never ignore a notice, and never pay a demand blindly. Step 1: verify the Document Identification Number (DIN) on incometax.gov.in to rule out phishing. Step 2: identify the exact section — a defective return under section 263(7) gives only 15 days; a processing adjustment gives 30 days; a reassessment notice under section 280 can now be answered with an updated return (ITR-U) plus 10% extra additional tax under Budget 2026 to avoid section 439 penalty. Respond exclusively through the e-Proceedings tab on the portal."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://egazette.gov.in/WriteReadData/2025/265620.pdf
+  - https://www.indiabudget.gov.in/doc/memo.pdf
+  - https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Finance_Bill.pdf
+  - https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns
+  - https://www.irs.gov/individuals/understanding-your-irs-notice-or-letter
+  - https://www.gov.uk/tax-compliance-checks
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+An email with the subject "Intimation" or "Notice under the Income-tax Act" causes instant panic — and panic leads to the two worst mistakes taxpayers make: either ignoring the email until the deadline passes, or paying an erroneous demand without checking why it arose.
+
+Under India's faceless processing and assessment system, almost every communication follows a predictable ladder. This supporting guide pairs with the [ITR filing pillar guide](/itr-filing-india-tax-year-2026-27-guide/) and [AIS and Form 168 reconciliation](/ais-form-168-26as-reconciliation/) to help you decode the notice and act calmly within the legal clock.
+
+## Step 0: Verify the notice is real (DIN check)
+
+Phishing emails impersonating the Income Tax Department peak every July to December. Before clicking any link or paying a rupee:
+
+1. **Do not click links inside the email.** Open `incometax.gov.in` directly in your browser.
+2. Check for a **Document Identification Number (DIN)** printed on the notice PDF. Every genuine communication from the department carries a unique DIN (subject to narrow statutory exceptions).
+3. On the portal home page, click **Authenticate Notice/Order issued by ITD**, enter the DIN (or PAN + document details), and confirm it matches.
+4. Log in and open **Pending Actions -> e-Proceedings** and **Pending Actions -> Worklist / Response to Outstanding Demand**. If nothing appears inside your logged-in portal account, the email is almost certainly fake.
+
+## The six notice types you may meet
+
+Remember the transition rule: notices relating to **FY 2025-26 and earlier years** cite **1961 Act** section numbers (143(1), 139(9), 142(1), 143(2), 148A, 148). Notices for **tax year 2026-27 onward** cite **2025 Act** numbers.
+
+| Notice | 1961 Act | 2025 Act | Severity | Usual trigger | Standard deadline |
+| --- | --- | --- | --- | --- | --- |
+| **Processing intimation** | 143(1) | **270(1)** (official) | Low (routine for every return) | Automated arithmetic check, AIS mismatch, disallowed deduction, or TDS difference | 30 days for proposed adjustments; rectification anytime within statutory window |
+| **Defective return notice** | 139(9) | **263(7)** (official) | Medium (return turns invalid if ignored!) | Wrong ITR form, TDS claimed without reporting income, missing profit-and-loss/balance sheet | **15 days** from receipt (extension can be requested) |
+| **Preliminary inquiry** | 142(1) | **268(1)** (official) | Medium | Non-filing of ITR despite AIS income, or request for specific bank/investment proofs | Date printed on notice |
+| **Refund adjustment notice** | 245 | Not confirmed in 2025 Act text | Low to Medium | Department proposes adjusting this year's refund against an old unpaid demand | **30 days** to agree or disagree |
+| **Scrutiny selection** | 143(2) | 270(8) (third-party map) | High (formal audit) | Computer-aided scrutiny selection (CASS): large unexplained cash, huge refund claim, high-value property/share discrepancy | Date printed on notice |
+| **Pre-reopening show-cause & reassessment** | 148A / 148 | **281 / 280** (official) | High (past year reopened) | Information from SFT, foreign exchange of information (AEOI), GST mismatch or third-party inquiry suggesting escaped income | Period printed on notice (7–30 days for s.281; 30+ days for s.280) |
+
+```mermaid
+flowchart TD
+  A[Received tax email or SMS] --> B[Log into incometax.gov.in directly and verify DIN]
+  B --> C{Notice exists in e-Proceedings / Worklist?}
+  C -- No --> D[Ignore as phishing; report to webmanager if needed]
+  C -- Yes --> E{Which type?}
+  E -- Defective s.263-7 --> F[Fix error and upload corrected JSON within 15 days]
+  E -- Intimation s.270-1 --> G{Agree with the adjustment?}
+  G -- Yes --> H[Pay demand or revise return]
+  G -- No --> I[File online Rectification or disagree with proofs]
+  E -- Reopening s.281 / s.280 --> J[Consult a CA immediately; evaluate reply vs Budget 2026 ITR-U option]
+```
+
+## Deep dive on the three most common notices
+
+### 1. Intimation under section 270(1) (old section 143(1))
+
+Every single taxpayer gets a section 270(1) intimation after processing. It shows two side-by-side columns: **"As provided by taxpayer"** and **"As computed under section 270(1)"**.
+
+- **Green / No demand, no refund (or Refund matches):** nothing to do. Save the PDF.
+- **Demand shown because of a real omission you made** (for example, you forgot 40,000 of FD interest or claimed 80C/123 in the new regime): pay the demand online via **Response to Outstanding Demand -> Agree with demand**, or file a **revised return** under section 263(5) if the window is still open and other figures also need fixing.
+- **Demand shown because CPC got it wrong** (for example, CPC missed a TDS credit that is clearly present in Form 168, or misread a foreign tax credit): do **not** pay blindly. Click **Disagree with demand** (selecting the exact reason) AND file an online **Rectification request** under Services -> Rectification.
+
+### 2. Defective return under section 263(7) (old section 139(9))
+
+Section 263(7)(a) gives you just **15 days** from the intimation date to cure the defect (you can request an extension online before the 15 days expire). Under section 263(7)(b), if you do not fix it in time, **the return is treated as invalid — as if you never filed at all**, which can wipe out loss carry-forward and trigger late fees.
+
+The three most frequent defects:
+
+- **TDS claimed in Schedule TDS, but no matching income reported** (for example, you claimed 10% freelance TDS under 393(1) Sl. No. 6(iii) on ITR-1 instead of reporting business/professional receipts on ITR-3 or ITR-4).
+- **Wrong ITR form used** (for example, filing ITR-4 when total income exceeded 50 lakh).
+- **Balance sheet or profit-and-loss fields left blank** on ITR-3 when books are required.
+
+**How to fix:** open **Pending Actions -> e-Proceedings -> Defective Notice**, download the fresh JSON for the right form, fix the flagged error, and upload the corrected return referencing the notice's **Communication Reference Number (CPC)**.
+
+### 3. Reassessment under sections 281 and 280 (old sections 148A and 148)
+
+Reopening a past year is a two-step legal process:
+
+1. **Show-cause notice under section 281 (old 148A):** the officer shares the specific information suggesting income escaped assessment and gives you a chance to reply with documentary evidence (bank statements, sale deeds, loan agreements, AIS explanations). If your explanation holds up, the officer passes an order under section 281(3) dropping the matter.
+2. **Formal reassessment notice under section 280 (old 148):** if the officer is not satisfied, a section 280 notice directs you to file a return for that past year.
+
+<Callout type="warning" title="Budget 2026 option: settle a section 280 notice with an updated return">
+Under the **Finance Act 2026** amendments to sections 263(6)(b)(ii) and 267 (effective 1 April 2026, with a parallel 1961 Act amendment for section 148 from 1 March 2026), if you receive a reassessment notice under section 280 and realise you genuinely omitted income, you can now file an **updated return (ITR-U)** within the period specified in the notice by paying an extra **10%** additional tax on top of the normal ITR-U tier. In exchange, the income covered by that payment **cannot be used to levy a misreporting/under-reporting penalty under section 439** (which can otherwise run 50% to 200% of tax). Discuss this trade-off with a chartered accountant before choosing between fighting the notice and settling via ITR-U.
+</Callout>
+
+## High-value transaction alerts (Compliance Portal)
+
+Before issuing a formal statutory notice, the department often sends a soft **e-Campaign / High-Value Transaction alert** visible on the **Compliance Portal** (accessed via Pending Actions -> Compliance Portal). Common triggers include:
+
+- Buying or selling property worth 30 lakh or more.
+- Cash deposits of 10 lakh+ in savings accounts or 50 lakh+ in current accounts.
+- Credit card bill payments of 10 lakh+ via banking modes (or 1 lakh+ in cash).
+- Large mutual fund purchases, share sales or LRS remittances reported in Form 168.
+
+Submitting a clear, truthful online response on the Compliance Portal within the stated window frequently closes the alert without ever escalating into a formal section 268(1) or 281 notice.
+
+## The 30-day response rules that keep you safe
+
+1. **Never miss the deadline.** If you need more time to collect bank statements or old property deeds, click **Seek Adjournment** inside e-Proceedings *before* the due date expires.
+2. **Answer strictly through the portal.** Under faceless proceedings, never email documents to personal email IDs or meet anyone privately unless an official video-conferencing hearing is scheduled via the portal.
+3. **Upload clean, indexed PDFs.** Combine bank extracts, highlight the exact entries, write a short one-page covering letter matching every rupee to your ITR schedule, and save the **acknowledgement receipt** of every submission.
+4. **Know when to hire a CA.** You can safely handle a routine section 270(1) TDS mismatch or a simple section 263(7) form error yourself. The moment you receive a **scrutiny notice**, a **section 281/280 reopening notice**, or a **foreign-asset / Black Money Act query**, engage a practising chartered accountant immediately.
+
+## India compared with the US and UK
+
+| Feature | India (2026-27) | United States (2026) | United Kingdom (2026-27) |
+| --- | --- | --- | --- |
+| Automated mismatch letter | Section 270(1) intimation (30 days to respond) | IRS CP2000 notice (30 days to agree or contest) | HMRC simple assessment / compliance check letter |
+| Audit style | **Faceless Assessment** (randomised digital units, no in-person officer visits) | Correspondence audit (most) or office/field audit | HMRC enquiry (written correspondence, usually within 12 months of filing) |
+| Authenticity check | Mandatory DIN verifiable online | Official postal mail first (IRS never initiates audits by email or SMS) | HMRC postal letter + Personal Tax Account |
+
+India's faceless assessment system eliminates local corruption and travel, but it makes **clear written documentation** critical because you are explaining your numbers to an anonymous officer reading your PDFs on a screen.
+
+## Sources and how we checked
+
+- Income-tax Act 2025 (Gazette Act No. 30 of 2025): sections 263(6), 263(7), 268(1), 270(1), 280, 281, 439.
+- Finance Bill 2026 memorandum (`indiabudget.gov.in/doc/memo.pdf`) and Finance Bill 2026 text: allowing updated returns in pursuance of section 280 notices with +10% additional tax and section 439 penalty immunity.
+- e-Filing portal help documentation (`incometax.gov.in`).
+- IRS notice guidance (`irs.gov`) and HMRC compliance checks guidance (`gov.uk`).
+
+Last checked on 11 December 2026. If you have an active scrutiny or reassessment notice, check the exact due date on your e-Proceedings dashboard today.

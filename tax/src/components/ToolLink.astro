@@ -1,0 +1,19 @@
+---
+import { Card, CardContent } from '@chirag127/oriz-shell/ui/card'
+import { resolveToolLink } from '@/lib/tools'
+
+interface Props {
+  app: string
+  tool: string
+}
+const { app, tool } = Astro.props
+const info = resolveToolLink(app, tool)
+---
+<a href={info.href} class="group my-6 block no-underline">
+  <Card size="sm" className="transition-colors hover:bg-muted">
+    <CardContent>
+      <span class="block font-semibold">{info.title} <span aria-hidden="true" class="opacity-60">↗</span></span>
+      <span class="block text-sm text-muted-foreground">{info.description}</span>
+    </CardContent>
+  </Card>
+</a>

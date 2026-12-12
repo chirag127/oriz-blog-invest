@@ -1,0 +1,128 @@
+---
+title: "NRE vs NRO account interest tax for NRIs in tax year 2026-27: exemptions, 30% TDS, FEMA status and return to India"
+description: "How NRE and NRO bank account interest is taxed under the Income-tax Act 2025: why NRE interest is exempt for FEMA non-residents, why NRO interest faces 30% plus cess TDS under section 393(2), what happens the day you return to India (RNOR and RFC accounts), and DTAA rates."
+slug: nre-nro-interest-tax-for-nris
+hub: tax
+category: nri-and-cross-border
+subcategory: nri-income-in-india
+tags:
+  - nre-account
+  - nro-account
+  - nri-tax
+  - section-393
+  - fema
+  - rnor
+  - rfc-account
+  - dtaa
+type: supporting
+tldr: "Interest on a Non-Resident External (NRE) account is completely exempt from Indian income tax under the Income-tax Act 2025 as long as you remain a 'person resident outside India' under FEMA, with zero TDS. Interest on a Non-Resident Ordinary (NRO) account is fully taxable in India and attracts 30% plus 4% cess (31.2%) TDS from the first rupee under section 393(2) Table Sl. No. 17 — unless you submit a Tax Residency Certificate and Form 41 to use a lower DTAA rate (often 10% or 15%). Returning NRIs must redesignate NRE/NRO accounts promptly; NRE interest loses its exemption as soon as FEMA residency flips back to India, even if you are still RNOR under income-tax law."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://egazette.gov.in/WriteReadData/2025/265620.pdf
+  - https://www.rbi.org.in/Scripts/FAQView.aspx?Id=65
+  - https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/non-resident
+  - https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Guide%20to%20IT%20Act%202025%20forms.pdf
+  - https://www.irs.gov/individuals/international-taxpayers/foreign-earned-income-and-tax-treaties
+migratedFrom:
+  - src/content/library/money-finance/nri/nri-money/01-nre-vs-nro-accounts-explained.md
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+Every Non-Resident Indian (NRI) meets two rupee accounts with almost identical names — **NRE** and **NRO** — and completely opposite tax rules. Putting Indian rent in the wrong account breaks FEMA rules; parking foreign savings in an NRO account hands 31.2% of your interest to the tax department needlessly.
+
+This guide focuses strictly on the **tax rules** under the Income-tax Act 2025 and links closely with the [NRI residential status and RNOR guide](/nri-residential-status-rnor-guide/) and [TDS on NRI NRO interest and rent](/tds-on-nri-income-nro-rent/). (Account features, fees and bank selection live in the Banking hub.)
+
+## NRE vs NRO: the tax comparison table
+
+| Tax rule | NRE account (Non-Resident External) | NRO account (Non-Resident Ordinary) | FCNR(B) deposit (Foreign Currency) |
+| --- | --- | --- | --- |
+| Source of funds allowed | Foreign income / inward remittances only | Indian income (rent, dividends, pension, pre-move savings) | Foreign currency remittances |
+| Indian income tax on interest | **Exempt** (Schedule IV / exemption schedule for FEMA non-residents) | **Taxable** at normal slab rates in your ITR | **Exempt** while non-resident or RNOR |
+| TDS deducted by Indian bank | **Nil** | **30% + 4% cess = 31.2%** (plus surcharge if applicable) under section 393(2) Sl. No. 17 | **Nil** while exempt |
+| Lower TDS via DTAA? | Not needed (already exempt) | **Yes**, commonly **10% to 15%** with TRC + Form 41 (check your treaty) | Not needed |
+| Can use Form 121 (15G/15H)? | Not needed | **No** (Form 121 is for resident individuals only) | Not needed |
+| Tax in your country of residence (US, UK, Canada, etc.) | **Usually taxable abroad** (worldwide income rule; UAE/Singapore often nil) | Taxable abroad with foreign tax credit for Indian tax paid | Usually taxable abroad |
+| Repatriation | Freely repatriable (principal + interest) | Up to USD 1 million per FY after tax payment (Forms 145/146, formerly 15CA/15CB) | Freely repatriable |
+
+## Why NRE interest exemption uses FEMA, not the 182-day tax rule
+
+Read the Gazette text of the Income-tax Act 2025 exemption schedule carefully. NRE interest is exempt for an individual who is a **"resident outside India" as defined in section 2(w) of the Foreign Exchange Management Act, 1999 (FEMA)** — or a person permitted by RBI to maintain the account.
+
+That distinction creates two important traps:
+
+1. **When you leave India for a job abroad (say on 1 December 2026):** under income-tax law (section 6), you spent more than 182 days in India, so you are still an Indian **tax resident** for tax year 2026-27. Yet under **FEMA**, you became a non-resident the day you left for employment abroad with intent to stay for an uncertain period. You can open an NRE account immediately, and its interest is exempt from that date.
+2. **When you return to India permanently (say on 1 May 2026):** under income-tax law, you may enjoy **RNOR** status for two or three years. Yet under **FEMA**, you became a resident of India **the day you returned permanently**. Your NRE account must be redesignated to a resident savings account or converted to an **RFC (Resident Foreign Currency)** account. Interest credited on an NRE FD **after** your permanent return date is **no longer exempt**. Under the 1961 Act, FCNR(B) and RFC interest stayed exempt while you were RNOR [LIKELY carried over; we have not matched the 2025 Act row].
+
+```mermaid
+flowchart TD
+  A[NRI holding NRE and NRO accounts] --> B{Still living abroad under FEMA?}
+  B -- Yes --> C[NRE interest: 0% Indian tax, 0% TDS]
+  B -- Yes --> D[NRO interest: 31.2% TDS default, or 10%-15% with TRC + Form 41]
+  B -- No: returned permanently to India --> E[Inform bank promptly under FEMA]
+  E --> F[Convert NRE to Resident or RFC account; NRE tax exemption ends on return date]
+  E --> G[Convert NRO to Resident savings account; future TDS drops to resident 10% rule]
+```
+
+<Callout type="warning" title="Do not assume 'NRE is tax-free' means tax-free in the US or UK">
+NRE interest is exempt **only from Indian income tax**. If you live in the United States, United Kingdom, Canada, Australia or Germany, your local tax authority taxes your worldwide income. A US resident must report NRE interest on Form 1040 (Schedule B) and disclose the account on FBAR/FATCA if aggregate foreign balances cross USD 10,000. Only residents of zero-tax or territorial-tax countries (such as the UAE or Singapore) keep NRE interest completely tax-free.
+</Callout>
+
+## The NRO tax trap: 31.2% TDS vs your real Indian slab
+
+Because section 393(2), Table, Sl. No. 17 has **no basic-exemption threshold**, banks deduct **31.2%** on every rupee of NRO savings or fixed-deposit interest.
+
+Look at how much cash gets over-withheld for an NRI whose **only** Indian income is NRO interest in tax year 2026-27 (opting for the new regime under section 202 — note that NRIs **do not** get the section 156 rebate, which is for residents only, though they do get the 4,00,000 nil slab):
+
+| Annual NRO interest | Default bank TDS (31.2%) | Real Indian tax (new regime, no rebate for NRIs) | Excess TDS you must claim as refund |
+| --- | --- | --- | --- |
+| 3,00,000 | 93,600 | **0** (within 4 lakh nil slab) | **93,600** |
+| 6,00,000 | 1,87,200 | **10,400** (5% on 2 lakh + 4% cess) | **1,76,800** |
+| 10,00,000 | 3,12,000 | **41,600** (20k + 20k + 4% cess) | **2,70,400** |
+| 15,00,000 | 4,68,000 | **1,09,200** (20k + 40k + 45k + 4% cess) | **3,58,800** |
+
+<Chart
+  spec={{
+    type: "bar",
+    title: "NRO interest: default bank TDS (31.2%) vs real new-regime tax for an NRI (lakh rupees)",
+    xLabel: "Annual NRO interest",
+    yLabel: "Amount, lakh",
+    data: [
+      { x: "3L TDS", y: 0.94 },
+      { x: "3L Tax", y: 0 },
+      { x: "6L TDS", y: 1.87 },
+      { x: "6L Tax", y: 0.1 },
+      { x: "10L TDS", y: 3.12 },
+      { x: "10L Tax", y: 0.42 },
+      { x: "15L TDS", y: 4.68 },
+      { x: "15L Tax", y: 1.09 }
+    ]
+  }}
+/>
+
+You have two legal ways to cut that 31.2% withholding down:
+
+1. **Use a Double Taxation Avoidance Agreement (DTAA):** submit a valid **Tax Residency Certificate (TRC)** from your country of residence, **Form 41** (formerly Form 10F, filed electronically on the Indian e-filing portal), a self-declaration of no permanent establishment and your PAN to your Indian bank before interest accrues. Treaty interest rates are commonly 10% to 15% (for example 12.5% with the UAE and 15% with the US and UK) [LIKELY; read the interest article of your own treaty before relying on a figure]. Once the papers are on file, the bank applies the treaty rate, and practitioners generally hold that surcharge and cess do not apply on top of a treaty ceiling.
+2. **File an Indian ITR to claim the refund:** even after 15% treaty TDS, an NRI with 3 lakh of NRO interest still owes zero Indian tax under domestic slabs and recovers the full 45,000 by filing ITR-2 by 31 July 2027.
+
+## Three compliance mistakes NRIs make with NRE and NRO accounts
+
+- **Keeping a resident savings account open after moving abroad.** FEMA requires converting resident accounts to NRO accounts upon becoming an NRI. Continuing to earn resident 10%-TDS interest hides your NRI status and violates FEMA regulations.
+- **Forgetting to move funds out of NRO.** If you let NRO balances pile up in a 7% FD, you lose 15% to 31.2% every year. Repatriate surplus post-tax NRO funds abroad (or into your NRE account within the USD 1 million annual limit using **Forms 145 and 146**, formerly Forms 15CA and 15CB) once taxes are settled.
+- **Not converting NRE FDs to RFC before permanent return.** If you return permanently to India with RNOR status, moving foreign savings into an **RFC account** has, under the 1961 Act rules, kept the interest outside Indian tax during the RNOR years [LIKELY], whereas leaving them in an NRE account makes post-return interest taxable.
+
+<ToolLink app="money" tool="income-tax" />
+
+## Sources and how we checked
+
+- Income-tax Act 2025 (Gazette Act No. 30 of 2025): NRE interest exemption schedule referencing section 2(w) of FEMA 1999, section 156 (resident-only rebate), section 159 (DTAA), section 202 (new regime slabs), section 393(2) Table Sl. No. 17.
+- Form Mapping Guide (`Guide to IT Act 2025 forms.pdf`): Form 41 (old Form 10F), Forms 145 and 146 (old Forms 15CA and 15CB).
+- RBI FAQ on Accounts in India by Non-Residents (`rbi.org.in`).
+
+Last checked on 11 December 2026. Check your bank's annual TRC renewal deadline every March so your DTAA rate does not silently revert to 31.2% on 1 April.

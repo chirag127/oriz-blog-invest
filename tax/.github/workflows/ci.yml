@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: oriz-blog-tax
+      - uses: actions/checkout@v7
+        with:
+          repository: chirag127/oriz-kit
+          path: oriz-kit
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - run: npm install --legacy-peer-deps
+        working-directory: oriz-blog-tax
+      - run: npm run typecheck
+        working-directory: oriz-blog-tax
+      - run: npm run lint
+        working-directory: oriz-blog-tax
+      - run: npm test
+        working-directory: oriz-blog-tax
+      - run: npm run build
+        working-directory: oriz-blog-tax
+      - run: npm run check:budget
+        working-directory: oriz-blog-tax

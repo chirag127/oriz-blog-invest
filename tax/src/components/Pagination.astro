@@ -1,0 +1,26 @@
+---
+import { buttonVariants } from '@chirag127/oriz-shell/ui/button'
+
+interface Props {
+  page: number
+  pages: number
+  hrefFor: (page: number) => string
+}
+const { page, pages, hrefFor } = Astro.props
+const numbers = Array.from({ length: pages }, (_, i) => i + 1)
+const link = buttonVariants({ variant: 'outline' })
+const current = buttonVariants({ variant: 'default' })
+---
+{pages > 1 && (
+  <nav aria-label="Pages" class="mt-8 flex flex-wrap items-center gap-2">
+    {page > 1 && <a class={link} href={hrefFor(page - 1)} rel="prev">Previous</a>}
+    {numbers.map((n) =>
+      n === page ? (
+        <span aria-current="page" class={current}>{n}</span>
+      ) : (
+        <a class={link} href={hrefFor(n)}>{n}</a>
+      ),
+    )}
+    {page < pages && <a class={link} href={hrefFor(page + 1)} rel="next">Next</a>}
+  </nav>
+)}

@@ -1,0 +1,133 @@
+---
+title: "TDS on NRI income in India for tax year 2026-27: NRO interest, rent, mutual funds, property sales and DTAA relief"
+description: "How section 393(2) of the Income-tax Act 2025 (formerly section 195) taxes NRI payments at source: NRO interest, residential rent, equity and mutual fund sales, property sales without buyer TAN from October 2026, DTAA with TRC and Form 41, and section 395 lower-TDS certificates."
+slug: tds-on-nri-income-nro-rent
+hub: tax
+category: nri-and-cross-border
+subcategory: nri-income-in-india
+tags:
+  - nri-tds
+  - section-393
+  - section-195
+  - nro-interest
+  - nri-rent
+  - nri-property-sale
+  - dtaa
+  - form-41
+  - section-395
+type: supporting
+tldr: "Almost every taxable payment to a Non-Resident Indian falls under section 393(2) of the Income-tax Act 2025 (replacing section 195), with zero basic-exemption threshold. NRO interest and rent default to 30% plus cess (31.2%), listed equity LTCG is 12.5% plus cess, equity STCG is 20% plus cess, and mutual fund IDCW is 20% (or treaty rate). From 1 October 2026, resident individual buyers purchasing property from an NRI no longer need a TAN. To avoid massive cash lock-up, NRIs should furnish a TRC and Form 41 for DTAA rates on interest/dividends, and obtain an electronic section 395 lower-TDS certificate for rent and property sales."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://egazette.gov.in/WriteReadData/2025/265620.pdf
+  - https://www.indiabudget.gov.in/doc/memo.pdf
+  - https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/non-resident
+  - https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Guide%20to%20IT%20Act%202025%20forms.pdf
+  - https://www.gov.uk/tax-uk-income-live-abroad/rent
+  - https://www.irs.gov/individuals/international-taxpayers/firpta-withholding
+migratedFrom:
+  - src/content/library/money-finance/nri/nri-money/03-tds-on-nro-interest-and-rent.md
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+For a resident Indian, TDS is a modest 1% to 10% after generous thresholds. For a **Non-Resident Indian (NRI)**, TDS applies from the very first rupee at rates up to **31.2%** (or higher with surcharge). Whether you earn NRO fixed-deposit interest, rent out a flat in Bengaluru or sell an apartment in Mumbai, managing TDS **before** payment is what stops lakh of rupees from sitting frozen with the tax department for a year.
+
+This post works alongside the [TDS and TCS under sections 392 to 397 pillar guide](/tds-under-new-act-section-392-393/), [NRI residential status and RNOR](/nri-residential-status-rnor-guide/), and [NRE vs NRO interest tax](/nre-nro-interest-tax-for-nris/).
+
+## Master NRI TDS rate table for tax year 2026-27
+
+All rows sit under **section 393(2)** of the Income-tax Act 2025. Unlike resident TDS, there is **no threshold** (no 50,000 bank limit, no 50,000 monthly rent limit, no 50 lakh property limit).
+
+| Income paid to NRI | 2025 Act provision | Domestic TDS rate (before surcharge) | Treaty / relief option |
+| --- | --- | --- | --- |
+| NRO savings and FD interest | Section 393(2) Sl. No. 17 | **30% + 4% cess = 31.2%** | DTAA (commonly **10%–15%**) with TRC + Form 41 |
+| NRE / FCNR(B) interest | Exempt (FEMA non-resident) | **Nil** | Already exempt |
+| Rent from Indian house property | Section 393(2) Sl. No. 17 | **30% + 4% cess = 31.2%** on gross rent (unless lower cert obtained) | **Section 395(1) lower-TDS certificate** (accounts for 30% deduction + actual slab) |
+| Dividends from Indian shares | Section 393(2) Sl. No. 17 | **20% + cess** (surcharge capped at 15%) | DTAA (often **10%–15%**) with TRC + Form 41 |
+| Mutual fund IDCW payouts | Section 393(2) Sl. No. 10 | **20%** (Note 2 explicitly allows lower treaty rate) | DTAA with TRC + Form 41 |
+| Listed equity / equity MF STCG (≤12m) | Section 393(2) Sl. No. 17 | **20% + cess** (section 196) | Depends on treaty capital gains article |
+| Listed equity / equity MF LTCG (>12m) | Section 393(2) Sl. No. 17 | **12.5% + cess** on gains (section 198; AMC often deducts without 1.25L exemption) | Claim 1.25L exemption in ITR if over-deducted |
+| Immovable property sale — LTCG (>24m) | Section 393(2) Sl. No. 17 | **12.5% + surcharge + cess** (buyers deduct on **full sale price** without s.395 cert!) | **Section 395(1) / 395(2) certificate** to restrict TDS to actual capital gain |
+| Immovable property sale — STCG (≤24m) | Section 393(2) Sl. No. 17 | **30% + surcharge + cess** | Section 395 certificate on actual gain |
+
+## Rent paid to an NRI landlord: the tenant's trap
+
+This is where Indian tenants and NRI landlords collide most often.
+
+- A tenant paying 35,000 a month to a **resident** landlord deducts **0% TDS** (below the 50,000 monthly threshold).
+- The exact same tenant paying 35,000 a month to an **NRI** landlord must deduct TDS under **section 393(2) Sl. No. 17** from the very first month, obtain a **TAN** (note: the Budget 2026 TAN waiver applies only to property *purchase*, not rent), file quarterly Form 27Q (or its 2025 Act equivalent statement) and issue a TDS certificate.
+
+### Why gross 31.2% on rent is usually way too high
+
+Suppose your Bengaluru flat earns 6,00,000 a year (50,000 a month) and you have no other Indian income:
+
+- After the flat 30% standard deduction under section 22(1)(a), your **net taxable rental income is 4,20,000**.
+- Under the new regime (section 202), the first 4,00,000 is nil and 20,000 is taxed at 5% + 4% cess = **1,040 of real Indian tax**.
+- Yet without a certificate, a cautious tenant deducts **31.2% on gross 6,00,000 = 1,87,200**!
+
+**The fix:** apply electronically under **section 395(1)** at the start of the tax year for a lower-deduction certificate naming the tenant's TAN. The certificate drops the tenant's deduction from 31.2% to roughly 0.2%–1%, keeping 1.86 lakh in your pocket all year.
+
+## Selling property as an NRI: the October 2026 TAN relief
+
+When a resident individual buys a flat from an NRI seller, two major 2026 rules matter:
+
+1. **No buyer TAN needed from 1 October 2026:** under **Clause 75 of Finance Bill 2026** (amending section 397(1)(c)), a resident individual or HUF buying immovable property from a non-resident under section 393(2) Sl. No. 17 is **no longer required to obtain a TAN** for that single purchase. That removes one of the biggest frictions that scared Indian buyers away from NRI-owned flats.
+2. **Always get a section 395 certificate before registration:** without a lower-deduction certificate under section 395(1) (applied by the seller) or a determination under section 395(2) (applied by the buyer), the buyer faces personal liability as an assessee in default under section 398 if they guess your capital gain wrong. So buyers insist on deducting **12.5% + surcharge + cess on the entire sale price**. On a 2 crore flat bought for 1.6 crore (40 lakh real gain), deducting on the sale price withholds **~29.9 lakh** (with 15% surcharge + cess) instead of **~5.2 lakh** on the actual gain!
+
+```mermaid
+flowchart TD
+  A[NRI selling Indian flat for 2 crore, real gain 40 lakh] --> B{Applied for section 395 certificate before sale?}
+  B -- No --> C[Buyer deducts 12.5%+ on full 2 crore = ~26L to 30L blocked]
+  C --> D[Wait 6 to 15 months for ITR refund]
+  B -- Yes --> E[Tax authority verifies purchase deed and issues certificate on 40L gain]
+  E --> F[Buyer deducts ~5.2L only; ~21L+ stays in seller's bank immediately]
+```
+
+<Callout type="warning" title="Never let a buyer use the 1% resident form (Form 141) when buying from an NRI">
+Some brokers still tell buyers to deduct 1% using the resident property form. That is legally wrong for an NRI seller. Section 393(2) Sl. No. 17 overrides Sl. No. 3(i), and the buyer becomes an assessee in default under section 398 for the entire unpaid tax plus interest and penalty.
+</Callout>
+
+## DTAA paperwork: TRC + Form 41 before credit
+
+To get lower treaty TDS (typically 10% to 15%) on NRO interest, dividends and mutual fund payouts under **section 159**:
+
+1. **Tax Residency Certificate (TRC):** obtain an official TRC for the relevant period from your country of residence's tax authority (IRS Form 6166 in the US, HMRC certificate in the UK, FTA certificate in the UAE, IRAS certificate in Singapore).
+2. **Form 41 (formerly Form 10F):** file Form 41 electronically on the Indian income-tax e-filing portal under section 159(8) (confirmed in the official Form Mapping Guide).
+3. **Self-declaration & PAN:** submit your PAN, no-PE declaration and beneficial-ownership declaration to your bank or RTA **before** the interest credit or dividend record date.
+4. **Annual renewal:** banks reset DTAA flags every **1 April**; submit fresh documents in March each year.
+
+## How to claim back over-deducted TDS
+
+Even if a bank or tenant deducted 31.2%, the money is not lost:
+
+- Check **Form 168 (AIS)** and ask the payer for **Form 131 / 132** (formerly Form 16A).
+- File **ITR-2** (or ITR-3 if you have business income) on the e-filing portal by **31 July 2027**, selecting residential status as **Non-Resident**.
+- Pre-validate an **Indian NRO or NRE bank account** (or an eligible foreign bank account where the portal permits non-resident refunds) to receive the refund directly, plus simple interest under section 437 if eligible.
+
+## India compared with the UK and US
+
+| Feature | India (2026-27) | United Kingdom (2026-27) | United States (2026) |
+| --- | --- | --- | --- |
+| Rent paid to non-resident landlord | 31.2% default TDS by tenant; reduce via section 395 certificate | **20%** under Non-Resident Landlord Scheme; apply to HMRC to receive rent **gross** and file Self Assessment | **30%** FDAP withholding on gross rent unless landlord elects net-basis taxation (Form W-8ECI) |
+| Sale of property by non-resident | 12.5%+ on full price without s.395 certificate; buyer TAN waived from Oct 2026 | No buyer withholding; seller files UK CGT return within **60 days** | **FIRPTA 15%** withholding on gross sale price unless IRS withholding certificate obtained |
+| Bank deposit interest to non-resident | 31.2% on NRO (0% on NRE) | 0% withholding | 0% withholding on US bank deposit interest for non-resident aliens (portfolio/bank interest exemption) |
+
+India's property-sale withholding mirrors America's FIRPTA system in requiring a pre-sale certificate to avoid gross-price withholding, while the UK puts the reporting burden directly on the non-resident seller after the sale.
+
+<ToolLink app="money" tool="income-tax" />
+
+## Sources and how we checked
+
+- Income-tax Act 2025 (Gazette Act No. 30 of 2025): section 159, section 393(2) Table Sl. Nos. 10 and 17 with Notes 2 and 3, section 395(1) and (2), section 397(1)(c), section 398.
+- Finance Bill 2026 memorandum (`indiabudget.gov.in/doc/memo.pdf`): Clause 74 (electronic lower-TDS certificates) and Clause 75 (TAN exemption for resident individuals buying property from NRIs effective 1 October 2026).
+- Form Mapping Guide (`Guide to IT Act 2025 forms.pdf`): Form 41 (old Form 10F).
+- HMRC Non-Resident Landlord Scheme (`gov.uk`) and IRS FIRPTA guidance (`irs.gov`).
+
+Last checked on 11 December 2026. Start a section 395 property-sale application at least 4 to 6 weeks before the planned registration date.

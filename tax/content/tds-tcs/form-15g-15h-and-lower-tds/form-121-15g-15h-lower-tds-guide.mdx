@@ -1,0 +1,141 @@
+---
+title: "Form 121 (formerly 15G and 15H) and lower TDS certificates under section 395: stop excess tax deduction"
+description: "How to stop banks, EPFO and companies from deducting TDS when your final tax is nil or lower: Form 121 under section 393(6), the under-60 vs senior-citizen eligibility split, depository-level filing from April 2027, and electronic lower-TDS certificates under section 395."
+slug: form-121-15g-15h-lower-tds-guide
+hub: tax
+category: tds-tcs
+subcategory: form-15g-15h-and-lower-tds
+tags:
+  - form-121
+  - form-15g
+  - form-15h
+  - lower-tds
+  - section-393
+  - section-395
+  - senior-citizens
+  - bank-fd
+type: supporting
+tldr: "Under the Income-tax Act 2025, Form 121 replaces both Form 15G and Form 15H for nil-TDS declarations under section 393(6). Resident individuals under 60 can file Form 121 only if both their final tax is nil AND their total covered interest/dividend income stays within the basic exemption limit (4 lakh in the new regime). Resident senior citizens (60+) can file Form 121 whenever their final tax is nil — even if FD interest is 10 lakh under the new regime's 12 lakh rebate. If you do not qualify for Form 121 (including NRIs and high-cost freelancers), apply electronically for a lower or nil TDS certificate under section 395."
+author: "Chirag Singhal"
+published: 2026-12-11
+updated: 2026-12-11
+lastChecked: 2026-12-11
+taxYear: "2026-27"
+ymyl: true
+sensitive: false
+sources:
+  - https://egazette.gov.in/WriteReadData/2025/265620.pdf
+  - https://www.indiabudget.gov.in/doc/memo.pdf
+  - https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Guide%20to%20IT%20Act%202025%20forms.pdf
+  - https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tds-compliance
+  - https://www.gov.uk/apply-tax-free-interest-on-savings
+---
+
+<NotAdvice lastChecked="2026-12-11" />
+
+A retired couple earning 9 lakh in fixed-deposit interest owes **zero income tax** under the new regime's section 156 rebate. Yet if they do nothing, their banks deduct 10% TDS once interest at any bank crosses 1,00,000, locking up tens of thousands of rupees until a refund arrives the following August.
+
+The Income-tax Act 2025 gives you two clean tools to prevent excess TDS up front: **Form 121** (which replaces Forms 15G and 15H) for nil-tax residents, and a **section 395 certificate** (replacing old Form 13 / section 197) for everyone else, including NRIs. This supporting post links directly to the [TDS and TCS pillar guide](/tds-under-new-act-section-392-393/).
+
+## Form 121: one form replaces 15G and 15H
+
+The official Form Mapping Guide published by the Income Tax Department maps old **Forms 15G and 15H** into a single declaration — **Form 121** — under **section 393(6)** of the Income-tax Act 2025.
+
+### Which payments can Form 121 stop TDS on?
+
+Section 393(6), Table lists the exact seven payment categories eligible for a resident individual:
+
+1. **Bank, co-operative bank, post-office and corporate FD/RD interest** — section 393(1) Sl. No. 5(i), 5(ii) and 5(iii).
+2. **Dividends** from domestic companies — section 393(1) Sl. No. 7.
+3. **Mutual fund IDCW payouts** — section 393(1) Sl. No. 4(i).
+4. **Early EPF withdrawals** — section 392(7).
+5. **Rent paid by a specified person (company/audited tenant)** — section 393(1) Sl. No. 2(ii).
+6. **Taxable life insurance maturity payouts** — section 393(1) Sl. No. 8(i).
+7. **Insurance commission** — section 393(1) Sl. No. 1(i).
+
+You **cannot** use Form 121 for salary TDS (section 392(1)), property sale TDS (Sl. No. 3(i)), freelance professional fees (Sl. No. 6(iii)), crypto TDS (Sl. No. 8(vi)) or any payment to a non-resident.
+
+## The critical age-60 split in section 393(6)
+
+Read the **Note to section 393(6)** carefully — this is the rule that catches people under 60 every year.
+
+| Eligibility condition | Resident individual under 60 (old 15G) | Resident senior citizen aged 60+ (old 15H) | Non-resident (NRI) |
+| --- | --- | --- | --- |
+| Estimated tax on total income for the tax year must be **nil** | Required | Required | Not eligible |
+| Aggregate covered income (interest, dividends, etc.) must NOT exceed the **basic exemption limit** (4,00,000 in new regime; 2,50,000 in old regime) | **Required** | **Not required** (exempt from this cap!) | Not eligible |
+| Can use the 12 lakh section 156 rebate to file Form 121 on 9 lakh of FD interest? | **No** (because 9 lakh exceeds the 4 lakh basic exemption limit) | **Yes** (final tax is nil after section 156 rebate) | Not eligible |
+
+Look at that third row. It surprises almost everyone:
+
+- **A 65-year-old resident** earning 10,00,000 purely from bank FDs owes **nil tax** in the new regime (after the section 156 rebate). Because the Note to section 393(6) carves out residents aged 60 or more, she **can** file Form 121 and pay zero TDS all year.
+- **A 35-year-old resident** on a sabbatical earning 6,00,000 purely from bank FDs also owes **nil tax** in the new regime. Yet because 6,00,000 exceeds the 4,00,000 basic exemption limit (the "maximum amount not chargeable to tax"), the Note bars him from filing Form 121. His bank will deduct 10% TDS, and he must either claim a refund in his ITR or apply for a nil-TDS certificate under section 395(1).
+
+```mermaid
+flowchart TD
+  A[Want to stop excess TDS] --> B{Are you a resident individual?}
+  B -- No: NRI --> C[Cannot use Form 121; apply for section 395 certificate or DTAA relief]
+  B -- Yes --> D{Will your final income tax for TY 2026-27 be nil?}
+  D -- No --> E[Cannot use Form 121; apply for section 395 lower-TDS certificate if TDS >> real tax]
+  D -- Yes --> F{Are you aged 60 or older during TY 2026-27?}
+  F -- Yes --> G[Eligible for Form 121 on covered incomes]
+  F -- No --> H{Total covered income <= basic exemption limit, e.g. 4L new regime?}
+  H -- Yes --> G
+  H -- No --> E
+```
+
+<Callout type="warning" title="Filing a false Form 121 is an offence">
+Every bank and company forwards your Form 121 declaration to the Income Tax Department (section 393(7)), and your full interest still appears in **Form 168 (AIS)**. Filing Form 121 when your final tax is not nil is a false declaration under the prosecution chapter (sections 478/482) and triggers advance tax interest under sections 424 and 425. Always run your full-year income estimate first.
+</Callout>
+
+## Depository-level Form 121 from 1 April 2027
+
+In the **Finance Bill 2026** memorandum (Clause 72, amending section 393(6)), Parliament approved a major simplification for equity and mutual fund investors effective **1 April 2027**:
+
+- If you hold listed shares, listed bonds or demat mutual fund units in a depository (**NSDL or CDSL**), you will be able to submit **one Form 121 declaration to the depository** instead of separately emailing 15 companies and RTAs every April.
+- The depository will forward your declaration to every issuer responsible for paying dividends or interest.
+- For tax year 2026-27 (April 2026 to March 2027), submit Form 121 directly on each bank's net-banking portal and each RTA portal (KFintech, CAMS, MUFG Intime) in **April**.
+
+## Section 395: lower or nil TDS certificates (formerly Form 13)
+
+When Form 121 is off limits — because you are an NRI, under 60 with 6 lakh FD interest, a low-margin freelancer paying 10% TDS on gross invoices, or a property seller with modest capital gains — **section 395(1)** lets you ask for a custom TDS rate.
+
+### Budget 2026 upgrade: electronic filing to a prescribed authority
+
+Historically, Form 13 applications went to your jurisdictional Assessing Officer and could sit for weeks. Under **Clause 74 of Finance Bill 2026** (effective **1 April 2026**), section 395(1) adds an option for small taxpayers to file the application **electronically before a prescribed income-tax authority**, which verifies conditions digitally and issues the lower or nil deduction certificate.
+
+### Who benefits most from a section 395 certificate?
+
+| Taxpayer | Default TDS pain | What a section 395 certificate does |
+| --- | --- | --- |
+| NRI selling an Indian flat bought years ago | Buyer deducts 12.5%+ on **full sale price** (e.g., 15 lakh on a 1.2 crore flat) even if real gain is 20 lakh | Directs the buyer to deduct tax only on the **real capital gain** (e.g., ~2.6 lakh) |
+| NRI renting out an Indian flat | Tenant deducts 31.2% on gross rent | Sets a lower effective rate matching the NRI's actual Indian slab after the 30% house-property deduction |
+| Low-margin consultant / contractor | Clients deduct 10% on gross revenue when real profit is 15% and real tax is 3% | Cuts client TDS to 2%–4% so working capital stays in the business |
+| Under-60 resident with 7 lakh FD interest and nil tax | Bank deducts 10% (70,000) because Form 121 is barred | Authorises nil TDS for the specified bank TAN |
+
+### Practical steps for a section 395 application
+
+1. Collect the **TAN** of every payer (bank branch, tenant, client or property buyer).
+2. Gather income projections for tax year 2026-27, last three years' ITR acknowledgements, and computation of estimated tax (for property sales, attach purchase deed, improvement bills and draft sale agreement).
+3. Submit the online application on the TRACES / e-filing portal under section 395.
+4. Once issued, download the certificate (which carries a unique certificate number, validity dates and monetary cap) and hand a copy to each payer. Payers verify it on TRACES and immediately switch to the certificate rate.
+
+## India compared with the UK and US
+
+In the **United Kingdom**, banks stopped deducting income tax from savings interest altogether in 2016 after the Personal Savings Allowance took effect — savers never file a Form 15G/121 equivalent. In the **United States**, domestic banks do not withhold tax on resident interest or dividends as long as you give a valid SSN on Form W-9. India keeps broad withholding and relies on Form 121 and section 395 to relieve low-tax recipients.
+
+<ToolLink app="money" tool="income-tax" />
+
+## April checklist
+
+- Submit Form 121 in **the first two weeks of April 2026** before Q1 FD interest or interim dividends are credited — a form filed in August cannot reverse TDS already deposited in June.
+- File one Form 121 per bank (net banking usually takes 60 seconds and applies across all FDs under that Customer ID).
+- Remember that **filing Form 121 does not exempt you from filing an ITR** if your gross total income before rebate exceeds the basic exemption limit (section 263(1)(a)(iii)).
+
+## Sources and how we checked
+
+- Income-tax Act 2025 (Gazette Act No. 30 of 2025): section 393(6) Table and Note, section 393(7), section 395(1) to (3).
+- Finance Bill 2026 memorandum (`indiabudget.gov.in/doc/memo.pdf`): Clause 72 (depository declaration from 1 April 2027) and Clause 74 (electronic lower-TDS certificates from 1 April 2026).
+- Form Mapping Guide (`Guide to IT Act 2025 forms.pdf`): Form 121 mapping for old Forms 15G and 15H.
+- HMRC savings interest rules (`gov.uk`).
+
+Last checked on 11 December 2026. Check your bank's online Form 121 acknowledgement receipt and verify zero TDS on your first quarterly interest credit.
